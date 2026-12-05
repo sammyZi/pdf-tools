@@ -99,6 +99,11 @@ class Nav(private val controller: NavHostController) {
     controller.navigate(ViewerRoute(path, name)) { launchSingleTop = true }
   }
 
+  /** Swaps the open viewer for another file (a marked-up copy), so back still leads where it did. */
+  fun replaceViewer(path: String, name: String) {
+    controller.navigate(ViewerRoute(path, name)) { popUpTo<ViewerRoute> { inclusive = true } }
+  }
+
   fun tool(id: String, resume: Boolean = false) {
     if (id == "scan") return scan()
     controller.navigate(ToolRoute(id, resume)) { launchSingleTop = true }

@@ -1,6 +1,7 @@
 package com.sammyi57.pdftools
 
 import android.content.ActivityNotFoundException
+import android.content.ComponentName
 import android.content.Intent
 import android.net.Uri
 import android.provider.DocumentsContract
@@ -71,6 +72,9 @@ fun renameFolder(path: String, newName: String) {
 }
 
 private fun insideRoot(path: String) = File(path).canonicalPath.startsWith(rootFolder().canonicalPath + File.separator)
+
+/** A file in the app's own Files (not a copy of something opened from another app or the phone's storage). */
+fun inFiles(path: String) = insideRoot(path)
 
 // Only ever deletes inside the app's "PDF Tools" folder: never a file the user picked from their own storage.
 fun removeFolder(path: String) {
@@ -194,8 +198,11 @@ fun openExternally(path: String, name: String = File(path).name) {
     addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
   }
   val ctx = hostActivity ?: appContext
+  // When PDF Tools is the default PDF app, a plain "view" would come straight back here: offer every other app instead.
+  val pick = if (mimeOf(name) != "application/pdf") view
+  else Intent.createChooser(view, null).putExtra(Intent.EXTRA_EXCLUDE_COMPONENTS, arrayOf(ComponentName(appContext, "com.sammyi57.pdftools.PdfHandler")))
   try {
-    ctx.startActivity(view.apply { if (ctx === appContext) addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) })
+    ctx.startActivity(pick.apply { if (ctx === appContext) addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) })
   } catch (_: ActivityNotFoundException) {
     share(path, name)
   }

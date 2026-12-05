@@ -111,6 +111,11 @@ object I {
   const val heartOutline = 0xF18A0
   const val star = 0xF04CE
   const val paperclip = 0xF03E2
+  const val toolboxOutline = 0xF09AD
+  const val marker = 0xF0652
+  const val formatUnderline = 0xF0287
+  const val formatStrikethrough = 0xF0281
+  const val printerOutline = 0xF1786
   const val pinOffOutline = 0xF0930
   const val pinOutline = 0xF0931
   const val pencilOutline = 0xF0CB6

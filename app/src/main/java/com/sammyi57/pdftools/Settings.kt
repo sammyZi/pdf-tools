@@ -71,6 +71,11 @@ fun SettingsTab() {
       )
     }
 
+    if (Viewer.supported) {
+      GroupLabel("Opening PDFs")
+      Group { DefaultPdfRow() }
+    }
+
     GroupLabel("Scanning")
     Group {
       ListRow(

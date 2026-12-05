@@ -37,6 +37,7 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -50,6 +51,9 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.pdf.ExperimentalPdfApi
 import androidx.pdf.view.Highlight
 import androidx.pdf.PdfDocument
@@ -101,9 +105,12 @@ fun PdfViewerScreen(path: String, name: String) {
   var asking by remember { mutableStateOf(false) }
   var wrong by remember { mutableStateOf(false) }
 
-  LaunchedEffect(password) {
+  var rev by remember { mutableIntStateOf(0) } // bumped after markup is saved into this file, to show it
+  LaunchedEffect(password, rev) {
     try {
+      val old = doc
       doc = loader.openDocument(Uri.fromFile(File(path)), password)
+      runCatching { old?.close() }
       asking = false
     } catch (_: PdfPasswordException) {
       wrong = password != null
@@ -149,13 +156,62 @@ fun PdfViewerScreen(path: String, name: String) {
 
   var thumbs by remember { mutableStateOf(false) }
   var jumping by remember { mutableStateOf(false) }
+  var tools by remember { mutableStateOf(false) }
+  var more by remember { mutableStateOf(false) }
   val pages = doc?.pageCount ?: 0
   val page = (state.firstVisiblePage + 1).coerceIn(1, maxOf(1, pages))
 
+  // Markup: marks collect on screen, then Save writes them into the PDF (this file if it's in Files, else a copy there).
+  var marking by remember { mutableStateOf(false) }
+  val marks = remember { mutableStateListOf<Mark>() }
+  var pen by remember { mutableStateOf(false) }
+  var ink by remember { mutableIntStateOf(INKS[1]) }
+  var live by remember { mutableStateOf<InkMark?>(null) }
+  var saving by remember { mutableStateOf(false) }
+  var leaving by remember { mutableStateOf(false) }
+  var markError by remember { mutableStateOf("") }
+  val stopMarking = { marking = false; pen = false; marks.clear(); markError = "" }
+  BackHandler(marking) { if (marks.isEmpty()) stopMarking() else leaving = true }
+  val markSelection = { kind: MarkKind ->
+    state.currentSelection?.bounds?.groupBy { it.pageNum }?.forEach { (p, rects) ->
+      marks += TextMark(kind, p, rects.map { android.graphics.RectF(it.left, it.top, it.right, it.bottom) }, if (kind == MarkKind.Highlight) HIGHLIGHT else ink)
+    }
+    state.clearCurrentSelection()
+  }
+  val saveMarks = {
+    saving = true
+    markError = ""
+    scope.launch {
+      try {
+        val tmp = File(appContext.cacheDir, "marked-${System.nanoTime()}.pdf")
+        withContext(Dispatchers.IO) { writeMarks(File(path), password, marks.toList(), tmp) }
+        if (inFiles(path)) {
+          withContext(Dispatchers.IO) { tmp.copyTo(File(path), overwrite = true); tmp.delete() }
+          Store.changed()
+          stopMarking()
+          rev++
+        } else {
+          val saved = adoptTemp(tmp, stem(name), "pdf")
+          stopMarking()
+          nav.replaceViewer(saved.path, saved.name)
+        }
+      } catch (e: Exception) {
+        markError = "Couldn't save the markup: ${e.message ?: "unknown error"}"
+      }
+      saving = false
+    }
+    Unit
+  }
+
   Column(Modifier.fillMaxSize().background(c.bg)) {
-    AnimatedContent(searching, Modifier.statusBarsPadding(), label = "viewerBar", transitionSpec = { fadeIn(tween(160)) togetherWith fadeOut(tween(120)) }) { s ->
+    AnimatedContent(if (marking) 2 else if (searching) 1 else 0, Modifier.statusBarsPadding(), label = "viewerBar", transitionSpec = { fadeIn(tween(160)) togetherWith fadeOut(tween(120)) }) { bar ->
       Row(Modifier.fillMaxWidth().height(56.dp).padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-        if (s) {
+        if (bar == 2) {
+          IconBtn(I.close, label = "Close markup") { if (marks.isEmpty()) stopMarking() else leaving = true }
+          T(if (marks.isEmpty()) "Select text or draw" else plural(marks.size, "mark"), Type.bold, c.ink, Modifier.weight(1f).padding(horizontal = 4.dp), maxLines = 1)
+          IconBtn(I.undo, label = "Undo", enabled = marks.isNotEmpty() && !saving) { marks.removeAt(marks.lastIndex) }
+          Btn("Save", icon = I.check, busy = saving, enabled = marks.isNotEmpty(), height = 40.dp, onClick = saveMarks)
+        } else if (bar == 1) {
           IconBtn(I.arrowLeft, label = "Close search") { searching = false; query = "" }
           Field(query, { query = it }, Modifier.weight(1f), "Search in this PDF", focus = searchFocus)
           T(
@@ -168,8 +224,9 @@ fun PdfViewerScreen(path: String, name: String) {
           IconBtn(I.arrowLeft, label = "Back") { nav.back() }
           Marquee(stem(name), Type.bold.copy(fontSize = Type.bold.fontSize * 1.1f), c.ink, Modifier.weight(1f).padding(horizontal = 4.dp))
           IconBtn(I.magnify, label = "Search", enabled = doc != null) { searching = true }
-          IconBtn(I.shareVariantOutline, label = "Share") { share(path, name) }
-          IconBtn(I.openInNew, label = "Open in another app") { openExternally(path, name) }
+          IconBtn(I.pencilOutline, label = "Mark up", enabled = doc != null) { marking = true }
+          IconBtn(I.toolboxOutline, label = "Tools for this PDF") { tools = true }
+          IconBtn(I.dotsVertical, label = "More") { more = true }
         }
       }
     }
@@ -185,7 +242,14 @@ fun PdfViewerScreen(path: String, name: String) {
         onUrlLinkClicked = { uri -> openUrl(uri.toString()); true },
       )
       SelectionHandles(state, c.accent)
-      if (doc != null) {
+      if (marking) {
+        MarksOverlay(state, marks, live)
+        if (pen) Box(Modifier.fillMaxSize().penInput(state, ink, { live = it }) { marks += it })
+        Column(Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 16.dp, start = 16.dp, end = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+          if (markError.isNotEmpty()) T(markError, Type.small, c.accent, Modifier.padding(bottom = 8.dp).background(c.surface, RoundedCornerShape(Radius.tile)).padding(8.dp))
+          MarkupBar(state.currentSelection != null, pen, ink, onMark = markSelection, onPen = { pen = !pen }, onColor = { ink = it })
+        }
+      } else if (doc != null) {
         // The page you're on, and the way to every other: tap the number to jump, the grid for thumbnails.
         Row(
           Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 16.dp)
@@ -205,12 +269,46 @@ fun PdfViewerScreen(path: String, name: String) {
     }
   }
 
+  if (leaving) ConfirmDialog(
+    "Discard markup?", "${plural(marks.size, "mark")} you haven't saved will be lost.", "Discard", danger = true,
+    onDismiss = { leaving = false },
+  ) { leaving = false; stopMarking() }
+
   if (jumping) PromptDialog(
     "Go to page", "$page", "1 to $pages", "Page number", "Go", keyboard = KeyboardType.Number, onClose = { jumping = false },
   ) { typed -> typed.toIntOrNull()?.let { n -> scope.launch { state.scrollToPage((n - 1).coerceIn(0, pages - 1)) } } }
 
   if (thumbs) ModalBottomSheet({ thumbs = false }, containerColor = c.surface) {
     Thumbnails(path, pages, page - 1) { i -> thumbs = false; scope.launch { state.scrollToPage(i) } }
+  }
+
+  // Every tool that takes a PDF, with this one already picked.
+  // Opens all the way up, so a swipe scrolls the list instead of first dragging the sheet taller.
+  if (tools) ModalBottomSheet({ tools = false }, sheetState = androidx.compose.material3.rememberModalBottomSheetState(skipPartiallyExpanded = true), containerColor = c.surface) {
+    Column(Modifier.padding(horizontal = 14.dp).padding(bottom = 18.dp).navigationBarsPadding().verticalScroll(rememberScrollState())) {
+      T("Use a tool on this PDF", Type.bold, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp))
+      pdfTools().forEach { t ->
+        Row(
+          Modifier.fillMaxWidth().tap(pressed = c.sunken, shape = RoundedCornerShape(Radius.tile), label = t.title) { tools = false; nav.toolWith(t.id, path, name) }
+            .padding(horizontal = 10.dp, vertical = 8.dp),
+          verticalAlignment = Alignment.CenterVertically,
+        ) {
+          ArtTile(t.id, 40.dp)
+          Column(Modifier.weight(1f).padding(start = 12.dp)) {
+            T(t.title, Type.item, maxLines = 1)
+            T(t.desc, Type.small.copy(fontSize = 12.sp, lineHeight = 16.sp), c.sub, maxLines = 1)
+          }
+        }
+      }
+    }
+  }
+
+  if (more) ModalBottomSheet({ more = false }, containerColor = c.surface) {
+    Column(Modifier.padding(horizontal = 14.dp).padding(bottom = 18.dp).navigationBarsPadding()) {
+      MenuRow(I.shareVariantOutline, "Share") { more = false; share(path, name) }
+      MenuRow(I.printerOutline, "Print") { more = false; printPdf(path, name) }
+      MenuRow(I.openInNew, "Open in another app") { more = false; openExternally(path, name) }
+    }
   }
 
   if (asking) PasswordPrompt(name, wrong, onCancel = { nav.back() }) { password = it }

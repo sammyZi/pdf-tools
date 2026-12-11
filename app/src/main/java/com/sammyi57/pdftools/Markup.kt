@@ -124,7 +124,7 @@ fun MarkupBar(hasSelection: Boolean, pen: Boolean, color: Int, onMark: (MarkKind
     Row(verticalAlignment = Alignment.CenterVertically) {
       MarkKind.entries.forEach { k -> IconBtn(k.glyph, 22.dp, if (hasSelection) c.onPanel else c.onPanel.copy(alpha = 0.35f), k.label, enabled = hasSelection) { onMark(k) } }
       Box(Modifier.padding(horizontal = 4.dp).size(1.dp, 24.dp).background(c.onPanel.copy(alpha = 0.2f)))
-      Box(Modifier.background(if (pen) c.accent else Color.Transparent, CircleShape)) { IconBtn(I.draw, 22.dp, if (pen) Brand.cherry else c.onPanel, if (pen) "Stop drawing" else "Draw") { onPen() } }
+      Box(Modifier.background(if (pen) c.accent else Color.Transparent, CircleShape)) { IconBtn(I.draw, 22.dp, if (pen) c.onAccent else c.onPanel, if (pen) "Stop drawing" else "Draw") { onPen() } }
     }
     if (pen) Row(
       Modifier.padding(top = 4.dp, start = 6.dp).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp),

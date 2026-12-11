@@ -1,5 +1,12 @@
 package com.sammyi57.pdftools
 
+import android.os.Build
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.Shapes
+import androidx.compose.material3.Typography
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.getValue
@@ -38,6 +45,9 @@ data class Palette(
   val accent: Color,
   val accentSoft: Color,
   val accentInk: Color,
+  val onAccent: Color, // text and icons on an accent fill (chips, the open tab, accent buttons)
+  val quiet: Color, // the quiet second surface: the Recent card, words on the hero
+  val onQuiet: Color,
   val onInk: Color, // text on primary buttons
   val hero: List<Color>, // the loud surface: base, middle, glow
   val panel: Color, // the floating tab bar's glass
@@ -50,7 +60,7 @@ val LightPalette = Palette(
   bg = Color(0xFFF6F2EE), surface = Color(0xFFFFFFFF), sunken = Color(0xFFEFE9E4), page = Color(0xFFFFFFFF),
   ink = Brand.cherry, sub = Color(0xFF7B6870), faint = Color(0xFFB4A6AC), line = Color(0xFFE9E1DC),
   lineStrong = Color(0xFFD9CEC9), accent = Brand.tangerine, accentSoft = Color(0xFFFFE4DB), accentInk = Color(0xFFB83A1C),
-  onInk = Color(0xFFFFFFFF),
+  onAccent = Brand.cherry, quiet = Brand.cool, onQuiet = Brand.cherry, onInk = Color(0xFFFFFFFF),
   hero = listOf(Brand.cherry, Color(0xFF8C2F2A), Brand.tangerine),
   panel = Brand.cherry, onPanel = Color(0xFFFFFFFF), onPanelSub = Color(0xFFCDB9C2),
   dark = false,
@@ -61,10 +71,41 @@ val DarkPalette = Palette(
   bg = Color(0xFF111110), surface = Color(0xFF1A1A18), sunken = Color(0xFF232321), page = Color(0xFF262624),
   ink = Color(0xFFEDEDEB), sub = Color(0xFF9C9C99), faint = Color(0xFF6B6A66), line = Color(0xFF2A2A27),
   lineStrong = Color(0xFF383834), accent = Color(0xFFFF6A45), accentSoft = Color(0xFF2B231F), accentInk = Color(0xFFFFB7A2),
-  onInk = Color(0xFF111110),
+  onAccent = Brand.cherry, quiet = Brand.cool, onQuiet = Brand.cherry, onInk = Color(0xFF111110),
   hero = listOf(Color(0xFF1C1B19), Color(0xFF6B2A1E), Brand.tangerine), // near-black, the glow alone carries the colour
   panel = Color(0xFF1A1A18), onPanel = Color(0xFFEDEDEB), onPanelSub = Color(0xFF9C9C99),
   dark = true,
+)
+
+// Material You: the same roles filled from the wallpaper's scheme (Android 12+). The hero and the quiet card use the
+// "fixed" colours, which keep one tone in light and dark, so white words on the hero and dark words on the quiet card
+// always read.
+fun wallpaperPalette(s: ColorScheme, dark: Boolean) = Palette(
+  bg = if (dark) s.surface else s.surfaceContainerLow,
+  surface = if (dark) s.surfaceContainer else s.surfaceContainerLowest,
+  sunken = s.surfaceContainerHigh, page = if (dark) s.surfaceContainerHighest else s.surfaceContainerLowest,
+  ink = s.onSurface, sub = s.onSurfaceVariant, faint = s.outline, line = s.surfaceContainerHighest, lineStrong = s.outlineVariant,
+  accent = s.primary, accentSoft = s.primaryContainer, accentInk = s.onPrimaryContainer, onAccent = s.onPrimary,
+  quiet = s.secondaryFixed, onQuiet = s.onSecondaryFixed, onInk = s.surface,
+  hero = listOf(s.onPrimaryFixed, s.onPrimaryFixedVariant, s.primaryFixedDim),
+  panel = if (dark) s.surfaceContainerHigh else s.inverseSurface,
+  onPanel = if (dark) s.onSurface else s.inverseOnSurface,
+  onPanelSub = if (dark) s.onSurfaceVariant else s.inverseOnSurface.copy(alpha = 0.7f),
+  dark = dark,
+)
+
+/** The palette as a full Material 3 scheme, so stock components (sheets, switches, menus, selection) match the app. */
+fun Palette.scheme(): ColorScheme = (if (dark) darkColorScheme() else lightColorScheme()).copy(
+  primary = accent, onPrimary = onAccent, primaryContainer = accentSoft, onPrimaryContainer = accentInk,
+  inversePrimary = accentInk,
+  secondary = ink, onSecondary = onInk, secondaryContainer = sunken, onSecondaryContainer = ink,
+  tertiary = accentInk, onTertiary = onInk, tertiaryContainer = quiet, onTertiaryContainer = onQuiet,
+  background = bg, onBackground = ink, surface = bg, onSurface = ink, surfaceVariant = sunken, onSurfaceVariant = sub,
+  surfaceTint = accent, surfaceBright = surface, surfaceDim = sunken,
+  surfaceContainerLowest = surface, surfaceContainerLow = surface, surfaceContainer = surface,
+  surfaceContainerHigh = surface, surfaceContainerHighest = sunken,
+  inverseSurface = panel, inverseOnSurface = onPanel,
+  outline = faint, outlineVariant = line, scrim = Color.Black,
 )
 
 // The scanner is its own dark, camera-style surface in both themes: the dark palette's near-blacks, with Tangerine for
@@ -144,4 +185,32 @@ object ThemeState {
     pref = p
     try { file.writeText(p.name.lowercase()) } catch (_: Exception) {}
   }
+
+  // Material You colours from the wallpaper instead of the brand palette. Android 12+ only; the file's presence is the flag.
+  val wallpaperSupported = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+  private val wallpaperFile get() = File(appContext.filesDir, "theme_wallpaper")
+  var wallpaper by mutableStateOf(wallpaperSupported && wallpaperFile.exists())
+    private set
+
+  fun useWallpaper(on: Boolean) {
+    wallpaper = on && wallpaperSupported
+    try { if (wallpaper) wallpaperFile.createNewFile() else wallpaperFile.delete() } catch (_: Exception) {}
+  }
 }
+
+// Material's type roles in Poppins, so stock components (menus, sheets, snackbars) use the app's type.
+val MaterialType = Typography().run {
+  fun TextStyle.p() = copy(fontFamily = Poppins)
+  Typography(
+    displayLarge.p(), displayMedium.p(), displaySmall.p(),
+    headlineLarge = Type.largeTitle, headlineMedium = Type.title, headlineSmall = headlineSmall.p(),
+    titleLarge = titleLarge.p(), titleMedium = Type.item, titleSmall = Type.bold,
+    bodyLarge = Type.body, bodyMedium = Type.small, bodySmall = Type.small.copy(fontSize = 12.sp, lineHeight = 17.sp),
+    labelLarge = Type.button, labelMedium = Type.label, labelSmall = Type.num,
+  )
+}
+
+val MaterialShape = Shapes(
+  extraSmall = RoundedCornerShape(6.dp), small = RoundedCornerShape(Radius.tile), medium = RoundedCornerShape(Radius.control),
+  large = RoundedCornerShape(Radius.group), extraLarge = RoundedCornerShape(Radius.card),
+)

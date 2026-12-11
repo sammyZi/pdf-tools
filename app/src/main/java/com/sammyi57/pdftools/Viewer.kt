@@ -263,7 +263,7 @@ fun PdfViewerScreen(path: String, name: String) {
           Box(
             Modifier.size(36.dp).tap(shape = CircleShape, scaleTo = 0.9f, label = "Page thumbnails") { thumbs = true }.background(c.accent, CircleShape),
             contentAlignment = Alignment.Center,
-          ) { Icon(I.viewGridOutline, 18.dp, Brand.cherry) }
+          ) { Icon(I.viewGridOutline, 18.dp, c.onAccent) }
         }
       }
     }

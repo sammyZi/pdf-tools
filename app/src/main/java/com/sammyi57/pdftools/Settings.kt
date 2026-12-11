@@ -60,6 +60,13 @@ fun SettingsTab() {
 
     GroupLabel("Appearance", first = true)
     ThemePicker()
+    if (ThemeState.wallpaperSupported) Group(Modifier.padding(top = 14.dp)) {
+      ListRow(
+        "Wallpaper colours", first = true, lead = { Lead(I.paletteOutline) },
+        subtitle = "Take the app's colours from your wallpaper instead of Tangerine and Black Cherry.",
+        onClick = { ThemeState.useWallpaper(!ThemeState.wallpaper) },
+      ) { Toggle(ThemeState.wallpaper) { ThemeState.useWallpaper(it) } }
+    }
 
     GroupLabel("Storage")
     Group {

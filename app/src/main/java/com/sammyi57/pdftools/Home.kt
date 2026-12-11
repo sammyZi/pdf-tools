@@ -116,7 +116,10 @@ fun Home() {
     }
 
     if (tools.isEmpty() && found.isEmpty()) {
-      T("No tools or files match \"${q.trim()}\". Try \"merge\", \"split\" or \"compress\".", Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 40.dp, start = 24.dp, end = 24.dp), align = TextAlign.Center)
+      Empty(
+        { Illustration(R.drawable.illo_file_searching, Modifier.fillMaxWidth(0.6f)) },
+        "Nothing matches \"${q.trim()}\"", "No tool or saved file has that name. Try \"merge\", \"split\" or \"compress\".",
+      )
     }
   }
 }
@@ -133,7 +136,7 @@ private fun Hero(files: List<Saved>, onScan: () -> Unit) {
   val shape = RoundedCornerShape(Radius.hero)
   val today = files.count { dayLabel(it.modified).startsWith("Today") }
   val bytes = files.sumOf { it.size }
-  val soft = Brand.cool
+  val soft = c.quiet
   // Short on purpose: the numbers sit in the stats row below, so the sentence only says hello and points at the camera.
   val sentence = buildAnnotatedString {
     withStyle(SpanStyle(color = Color.White)) { append(greeting()) }
@@ -177,12 +180,12 @@ private fun Hero(files: List<Saved>, onScan: () -> Unit) {
         Stat("On phone", fmtSize(bytes).ifEmpty { "0 KB" })
       }
       Row(
-        Modifier.background(Brand.cool, CircleShape).padding(start = 14.dp, end = 10.dp, top = 9.dp, bottom = 9.dp),
+        Modifier.background(c.quiet, CircleShape).padding(start = 14.dp, end = 10.dp, top = 9.dp, bottom = 9.dp),
         verticalAlignment = Alignment.CenterVertically,
       ) {
-        T("Open camera", Type.label, Brand.cherry)
+        T("Open camera", Type.label, c.onQuiet)
         Spacer(Modifier.size(4.dp))
-        Icon(I.arrowRight, 16.dp, Brand.cherry)
+        Icon(I.arrowRight, 16.dp, c.onQuiet)
       }
     }
   }
@@ -234,9 +237,9 @@ private fun Stat(label: String, value: String) {
 @Composable
 private fun RecentPanel(recent: List<Saved>, onAll: () -> Unit) {
   val shape = RoundedCornerShape(Radius.card)
-  val ink = Brand.cherry
+  val ink = c.onQuiet
   val dim = ink.copy(alpha = 0.62f)
-  Column(Modifier.padding(top = 12.dp).fillMaxWidth().clip(shape).background(Brand.cool, shape).grain().padding(start = 16.dp, end = 10.dp, top = 12.dp, bottom = 6.dp)) {
+  Column(Modifier.padding(top = 12.dp).fillMaxWidth().clip(shape).background(c.quiet, shape).grain().padding(start = 16.dp, end = 10.dp, top = 12.dp, bottom = 6.dp)) {
     Row(verticalAlignment = Alignment.CenterVertically) {
       T("RECENT", Type.caption, dim, Modifier.weight(1f))
       T("All files", Type.small, dim, Modifier.tap(scaleTo = 0.92f, onClick = onAll).padding(horizontal = 6.dp, vertical = 2.dp))
@@ -251,7 +254,7 @@ private fun RecentPanel(recent: List<Saved>, onAll: () -> Unit) {
           T("${kindOf(f.name).name.uppercase()} · ${fmtSize(f.size)} · ${fmtDate(f.modified)}", Type.small.copy(fontSize = 11.5.sp, lineHeight = 15.sp), dim, maxLines = 1)
         }
         Spacer(Modifier.size(8.dp))
-        RoundBtn(I.shareVariantOutline, ink, Brand.cool, 34.dp, "Share") { share(f.path, f.name) }
+        RoundBtn(I.shareVariantOutline, ink, c.quiet, 34.dp, "Share") { share(f.path, f.name) }
       }
     }
   }

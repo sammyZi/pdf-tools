@@ -44,9 +44,10 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import android.os.Build
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.lightColorScheme
+import androidx.compose.material3.dynamicDarkColorScheme
+import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
@@ -158,9 +159,12 @@ fun App() {
     ThemePref.Light -> false
     ThemePref.Dark -> true
   }
-  val palette = if (dark) DarkPalette else LightPalette
   val view = LocalView.current
-  LaunchedEffect(dark) {
+  val palette = if (ThemeState.wallpaper && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+    val ctx = view.context
+    remember(dark, ctx) { wallpaperPalette(if (dark) dynamicDarkColorScheme(ctx) else dynamicLightColorScheme(ctx), dark) }
+  } else if (dark) DarkPalette else LightPalette
+  LaunchedEffect(palette) {
     val window = (view.context as Activity).window
     window.decorView.setBackgroundColor(palette.bg.toArgb()) // what shows between screens follows the theme
     WindowCompat.getInsetsController(window, view).apply {
@@ -169,9 +173,8 @@ fun App() {
     }
   }
   CompositionLocalProvider(LocalPalette provides palette) {
-    val scheme = if (dark) darkColorScheme(primary = palette.accent, background = palette.bg, surface = palette.surface, onSurface = palette.ink, surfaceContainerLow = palette.surface)
-    else lightColorScheme(primary = palette.accent, background = palette.bg, surface = palette.surface, onSurface = palette.ink, surfaceContainerLow = palette.surface)
-    MaterialTheme(colorScheme = scheme) { Root() }
+    // Every Material role filled from the palette, with Poppins and the app's radii, so stock components match.
+    MaterialTheme(remember(palette) { palette.scheme() }, MaterialShape, MaterialType) { Root() }
   }
 }
 
@@ -311,7 +314,7 @@ private fun NavPill(haze: HazeState) {
   val glass = c.panel
   // Black Cherry glass: enough colour to read over warm paper, see-through enough to show the blur.
   val glassAlpha = if (c.dark) 0.55f else 0.68f
-  val onActive = Brand.cherry
+  val onActive = c.onAccent
   // A light rim catching the edge of the glass, brighter at the top-left.
   val rim = androidx.compose.ui.graphics.Brush.linearGradient(listOf(Color.White.copy(alpha = 0.38f), Color.White.copy(alpha = 0.06f), Color.White.copy(alpha = 0.16f)))
   BoxWithConstraints(

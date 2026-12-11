@@ -214,19 +214,20 @@ fun ToolScreen(id: String, resume: Boolean) {
     // so it reads on the dark card), the name in white and the description in Cool Blue.
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(Radius.card)).glow(c.hero, 0.95f, 1.15f).padding(18.dp)) {
       Row(verticalAlignment = Alignment.CenterVertically) {
-        CompositionLocalProvider(LocalPalette provides LightPalette) { ArtTile(tool.id, 64.dp, Modifier.sharedArt(tool.id), bg = Brand.cool) }
+        val quiet = c.quiet
+        CompositionLocalProvider(LocalPalette provides LightPalette) { ArtTile(tool.id, 64.dp, Modifier.sharedArt(tool.id), bg = quiet) }
         Spacer(Modifier.size(14.dp))
         T(tool.title, Type.title.copy(fontSize = 23.sp, lineHeight = 30.sp), Color.White, Modifier.weight(1f))
         val pinned = tool.id in Pins.ids
-        IconBtn(if (pinned) I.pin else I.pinOutline, 22.dp, if (pinned) Brand.tangerine else Color.White, if (pinned) "Unpin from Home" else "Pin to top of Home") { Pins.toggle(tool.id) }
+        IconBtn(if (pinned) I.pin else I.pinOutline, 22.dp, if (pinned) c.hero.last() else Color.White, if (pinned) "Unpin from Home" else "Pin to top of Home") { Pins.toggle(tool.id) }
       }
-      T(tool.desc, Type.body, Brand.cool.copy(alpha = 0.9f), Modifier.padding(top = 14.dp))
+      T(tool.desc, Type.body, c.quiet.copy(alpha = 0.9f), Modifier.padding(top = 14.dp))
     }
 
     StepHead(1, if (multi) "Choose PDFs" else "Choose a PDF")
     if (files.isEmpty()) {
       Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        PickerCard("Device Storage", "Drive, Downloads, Phone", I.fileDocumentOutline, Brand.cool, Brand.cherry, Modifier.weight(1f), pickDevice)
+        PickerCard("Device Storage", "Drive, Downloads, Phone", I.fileDocumentOutline, c.quiet, c.onQuiet, Modifier.weight(1f), pickDevice)
         PickerCard("App Files", if (Backup.state.enabled) "Saved here or in Drive" else "Saved in PDF Tools", I.folderOutline, c.accentSoft, c.accent, Modifier.weight(1f)) { appFiles = true }
       }
     } else {

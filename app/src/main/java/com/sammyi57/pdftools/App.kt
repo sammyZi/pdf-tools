@@ -244,6 +244,7 @@ private fun MainShell() {
   val draftTool = draft?.let { toolById(it.tool) }
   val holder = rememberSaveableStateHolder()
   val haze = rememberHazeState() // the tabs are what the bar blurs as they scroll under it
+  LaunchedEffect(Unit) { Updates.check() } // a newer GitHub release puts a dot on Settings
   Box(Modifier.fillMaxSize().background(c.bg)) {
     CompositionLocalProvider(LocalBottomRoom provides if (draftTool != null) 180.dp else 112.dp) {
       AnimatedContent(
@@ -347,7 +348,11 @@ private fun NavPill(haze: HazeState) {
         Box(
           Modifier.width(slot).fillMaxSize().tap(shape = CircleShape, scaleTo = 0.86f, label = labels[i]) { if (tab == null) nav.scan() else nav.show(tab) },
           contentAlignment = Alignment.Center,
-        ) { Icon(glyph, if (on) 19.dp else 18.dp, tint, label = labels[i]) }
+        ) {
+          Icon(glyph, if (on) 19.dp else 18.dp, tint, label = labels[i])
+          // An update waiting on GitHub: a small accent dot on the cog, like a badge.
+          if (tab == Tab.Settings && Updates.latest != null && !on) Box(Modifier.offset(9.dp, (-9).dp).size(7.dp).background(c.accent, CircleShape))
+        }
       }
     }
   }

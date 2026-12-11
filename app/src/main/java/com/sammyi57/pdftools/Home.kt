@@ -227,15 +227,11 @@ private fun ToolGrid(items: List<Tool>, pinnedGrid: Boolean = false, onOpen: (To
   }
 }
 
-// A Material outlined card: outline-variant edge, 16dp inside, the picture and pin sharing the top row so the title
-// and description get the card's full width.
 @Composable
 private fun ToolCard(t: Tool, modifier: Modifier, pinnedGrid: Boolean, onClick: () -> Unit) {
   val shape = RoundedCornerShape(Radius.group)
   val pinned = t.id in Pins.ids
   val haptics = LocalHapticFeedback.current
-  // Pinned cards keep a warm edge, so the grid shows what's pinned; the change eases rather than snaps.
-  val edge by animateColorAsState(if (pinned) c.accent.copy(alpha = 0.55f) else c.line, tween(260), label = "pinEdge")
   val pinTint by animateColorAsState(if (pinned) c.accent else c.faint, tween(200), label = "pinTint")
   // The pin pops on a toggle: squashed small and tilted, then springing back with a little overshoot.
   val pop = remember { Animatable(1f) }
@@ -248,24 +244,23 @@ private fun ToolCard(t: Tool, modifier: Modifier, pinnedGrid: Boolean, onClick: 
   }
   val shown = remember { Animatable(if (pinnedGrid) 0f else 1f) }
   LaunchedEffect(Unit) { shown.animateTo(1f, spring(0.7f, Spring.StiffnessMediumLow)) }
-  Column(
+  Box(
     modifier.fillMaxHeight().graphicsLayer { alpha = shown.value; scaleX = 0.85f + 0.15f * shown.value; scaleY = scaleX }
       .tap(shape = shape, scaleTo = 0.96f, label = t.title, onClick = onClick)
-      .background(c.surface, shape).border(1.dp, edge, shape).padding(start = 16.dp, top = 16.dp, end = 6.dp, bottom = 16.dp),
+      .background(c.surface, shape).border(0.6.dp, c.lineStrong, shape),
   ) {
-    Row {
-      ArtTile(t.id, 48.dp, if (pinnedGrid) Modifier else Modifier.sharedArt(t.id))
-      Spacer(Modifier.weight(1f))
-      // Always there, so pinning is found without a hidden long-press: faint outline off, solid accent on.
-      Box(Modifier.offset(y = (-8).dp).graphicsLayer { scaleX = pop.value; scaleY = pop.value; rotationZ = (1f - pop.value) * -50f }) {
-        IconBtn(if (pinned) I.pin else I.pinOutline, 18.dp, pinTint, if (pinned) "Unpin ${t.title}" else "Pin ${t.title} to the top") {
-          haptics.performHapticFeedback(if (pinned) HapticFeedbackType.ToggleOff else HapticFeedbackType.ToggleOn)
-          Pins.toggle(t.id)
-        }
+    Column(Modifier.padding(14.dp)) {
+      ArtTile(t.id, 46.dp, if (pinnedGrid) Modifier else Modifier.sharedArt(t.id))
+      T(t.title, Type.bold, modifier = Modifier.padding(top = 12.dp), maxLines = 2)
+      T(t.desc, Type.small.copy(fontSize = 12.sp, lineHeight = 17.sp), c.sub, Modifier.padding(top = 4.dp), maxLines = 2)
+    }
+    // Always there, so pinning is found without a hidden long-press: faint outline off, solid accent on.
+    Box(Modifier.align(Alignment.TopEnd).padding(4.dp).graphicsLayer { scaleX = pop.value; scaleY = pop.value; rotationZ = (1f - pop.value) * -50f }) {
+      IconBtn(if (pinned) I.pin else I.pinOutline, 18.dp, pinTint, if (pinned) "Unpin ${t.title}" else "Pin ${t.title} to the top") {
+        haptics.performHapticFeedback(if (pinned) HapticFeedbackType.ToggleOff else HapticFeedbackType.ToggleOn)
+        Pins.toggle(t.id)
       }
     }
-    T(t.title, Type.bold, modifier = Modifier.padding(top = 14.dp, end = 10.dp), maxLines = 2)
-    T(t.desc, Type.small.copy(fontSize = 12.sp, lineHeight = 17.sp), c.sub, Modifier.padding(top = 4.dp, end = 10.dp), maxLines = 2)
   }
 }
 

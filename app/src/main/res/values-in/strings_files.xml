@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">File</string>
+  <string name="files_all_files">Semua File</string>
+  <string name="files_in_drive">Di Google Drive</string>
+  <string name="files_sub_drive">Tersinkron dengan Google Drive</string>
+  <string name="files_sub_phone">Setiap PDF di ponsel ini</string>
+  <string name="files_place_saved">Tersimpan</string>
+  <string name="files_place_phone">Ponsel</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">Cari file…</string>
+  <string name="files_search_phone">Cari PDF di ponsel ini…</string>
+  <string name="files_folders">Folder</string>
+  <string name="files_folders_n">Folder · %1$d</string>
+  <string name="files_outside_folder">File yang Anda simpan di luar folder muncul di sini.</string>
+  <string name="files_folder_empty">Folder ini kosong</string>
+  <string name="files_no_files_yet">Belum ada file</string>
+  <string name="files_folder_empty_hint">Pindahkan file ke folder ini atau buat PDF baru.</string>
+  <string name="files_no_files_hint">PDF yang Anda gabung, pisah, kompres, atau pindai disimpan di sini, jadi Anda bisa membagikannya lagi nanti.</string>
+  <string name="files_back_to_all">Kembali ke Semua File</string>
+  <string name="files_create_folder">Buat folder</string>
+  <string name="files_scan_document">Pindai dokumen</string>
+  <string name="files_browse_tools">Jelajahi alat</string>
+  <string name="files_no_match">Tidak ada file yang cocok dengan \"%1$s\".</string>
+
+  <string name="files_filter_all">Semua</string>
+  <string name="files_filter_recent">Terbaru</string>
+  <string name="files_filter_on_phone">Di ponsel ini</string>
+  <string name="files_filter_drive_only">Hanya di Drive</string>
+  <string name="files_filter_large">5 MB+</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">Tidak ada file yang cocok</string>
+  <string name="files_sub_empty_folder">Folder kosong</string>
+  <string name="files_sub_across">%1$s di %2$s · %3$s di ponsel ini</string>
+  <string name="files_sub_on_phone">%1$s · %2$s di ponsel ini</string>
+  <plurals name="files_n_files">
+    <item quantity="other">%d file</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="other">%d folder</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="other">%d PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="other">%d PDF ditemukan</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="other">%d PDF dipilih</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="other">%d file dipilih</item>
+  </plurals>
+
+  <string name="files_more">Lainnya</string>
+  <string name="files_edit_scan">Edit pindaian</string>
+  <string name="files_share">Bagikan</string>
+  <string name="files_save_word">Simpan sebagai dokumen Word</string>
+  <string name="files_save_jpeg">Simpan sebagai JPEG</string>
+  <string name="files_rename">Ganti nama</string>
+  <string name="files_move_to_folder">Pindahkan ke folder</string>
+  <string name="files_delete">Hapus</string>
+  <string name="files_cancel">Batal</string>
+  <string name="files_ok">OK</string>
+  <string name="files_save">Simpan</string>
+  <string name="files_create">Buat</string>
+  <string name="files_new_folder_title">Folder Baru</string>
+  <string name="files_new_folder_msg">Masukkan nama untuk folder ini</string>
+  <string name="files_folder_name">Nama folder</string>
+  <string name="files_file_name">Nama file</string>
+  <string name="files_rename_file_title">Ganti Nama File</string>
+  <string name="files_rename_folder_title">Ganti Nama Folder</string>
+  <string name="files_rename_quoted">Ganti nama \"%1$s\"</string>
+  <string name="files_delete_file_q">Hapus file ini?</string>
+  <string name="files_delete_file_msg">\"%1$s\" akan dihapus dari ponsel ini. Salinan yang sudah Anda bagikan tidak terpengaruh.</string>
+  <string name="files_delete_folder_q">Hapus folder?</string>
+  <string name="files_folder_and_files">\"%1$s\" dan %2$s di dalamnya</string>
+  <string name="files_delete_folder_msg">\"%1$s\" dan %2$s di dalamnya akan dihapus permanen.</string>
+  <string name="files_delete_folder_msg_empty">\"%1$s\" dan semua file di dalamnya akan dihapus permanen.</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="other">%1$s juga ada di Google Drive Anda.</item>
+  </plurals>
+  <string name="files_delete_phone_only">Hapus dari ponsel ini saja</string>
+  <string name="files_delete_phone_and_drive">Hapus dari ponsel dan Drive</string>
+  <string name="files_delete_explain">Hanya ponsel yang menyimpan salinan Drive; Anda bisa mengunduhnya lagi dari File → Google Drive. Ponsel dan Drive memindahkan salinan Drive ke Sampah Drive selama 30 hari.</string>
+  <string name="files_move_file">Pindahkan File</string>
+  <string name="files_move_root">Semua File (Root)</string>
+  <string name="files_move_out">Keluarkan dari folder ini</string>
+  <string name="files_no_folders">Belum ada folder. Buat folder dulu untuk mengatur file.</string>
+  <string name="files_new_folder_card">Folder baru</string>
+  <string name="files_open_folder">Buka %1$s</string>
+
+  <string name="files_export_failed">PDF ini tidak bisa dikonversi</string>
+  <string name="files_export_failed_hint">Mungkin dilindungi kata sandi atau rusak.</string>
+  <string name="files_saving_word">Menyimpan sebagai dokumen Word…</string>
+  <string name="files_saving_jpeg">Menyimpan sebagai JPEG…</string>
+  <string name="files_saving_hint">Setiap halaman dikonversi di ponsel ini.</string>
+  <string name="files_word_saved">Dokumen Word tersimpan</string>
+  <string name="files_jpegs_saved">JPEG tersimpan</string>
+  <string name="files_jpeg_saved">JPEG tersimpan</string>
+  <string name="files_saved_sub">%1$s · %2$s · di File</string>
+  <string name="files_open">Buka</string>
+  <string name="files_open_word_sub">Di aplikasi Word atau dokumen Anda</string>
+  <string name="files_open_zip_sub">ZIP berisi satu JPEG per halaman</string>
+  <string name="files_open_jpeg_sub">Di galeri atau aplikasi foto Anda</string>
+  <string name="files_save_device">Simpan ke perangkat</string>
+  <string name="files_save_device_sub">Pilih folder, misalnya Unduhan</string>
+  <string name="files_saved_to">Tersimpan di %1$s</string>
+  <string name="files_save_drive">Simpan ke Google Drive</string>
+  <string name="files_save_drive_sub">Folder PDF Tools · %1$s</string>
+  <string name="files_save_drive_off">Aktifkan sinkronisasi Drive di Pengaturan terlebih dahulu</string>
+  <string name="files_uploaded_drive">Diunggah ke PDF Tools di Drive Anda</string>
+  <string name="files_share_sub">Kirim ke aplikasi atau kontak</string>
+  <string name="files_something_wrong">Terjadi kesalahan.</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Sinkronisasi Google Drive mati</string>
+  <string name="files_drive_off_hint">Aktifkan untuk menjaga PDF dan folder Anda tetap sama di ponsel ini dan di Google Drive Anda.</string>
+  <string name="files_turn_on_settings">Aktifkan di Pengaturan</string>
+  <string name="files_cancel_selection">Batalkan pilihan</string>
+  <string name="files_to_download">%1$s untuk diunduh</string>
+  <string name="files_to_download_some">%1$s untuk diunduh · %2$d sudah ada di sini</string>
+  <string name="files_already_on_phone">Sudah ada di ponsel ini</string>
+  <string name="files_download">Unduh</string>
+  <string name="files_downloading">Mengunduh…</string>
+  <string name="files_downloading_n">Mengunduh %1$d dari %2$d…</string>
+  <string name="files_syncing">Menyinkronkan…</string>
+  <string name="files_sync_now">Sinkronkan sekarang</string>
+  <string name="files_deselect">Batalkan pilihan</string>
+  <string name="files_select_all">Pilih semua</string>
+  <string name="files_none_here">Tidak ada file %1$s di sini.</string>
+  <string name="files_drive_no_match">Tidak ada file Drive yang cocok dengan \"%1$s\".</string>
+  <string name="files_drive_folder_empty">Folder ini belum punya PDF di Drive.</string>
+  <string name="files_drive_empty">Belum ada PDF di folder Drive Anda.</string>
+  <string name="files_download_all">Unduh semua</string>
+  <string name="files_renamed_in_drive">Diganti namanya di Drive dan di ponsel ini.</string>
+  <string name="files_delete_drive_folder_msg">\"%1$s\" dan %2$s di dalamnya masuk ke Sampah Drive selama 30 hari, dan dihapus dari ponsel ini.</string>
+  <string name="files_hint_selecting">Ketuk file untuk menambah atau menghapusnya dari pilihan.</string>
+  <string name="files_hint_hold">Tekan lama file untuk memilih beberapa.</string>
+
+  <string name="files_getting_from_drive">Mengambil “%1$s” dari Drive…</string>
+  <string name="files_back">Kembali</string>
+  <string name="files_close">Tutup</string>
+  <string name="files_select_pdfs">Pilih PDF</string>
+  <string name="files_select_pdf">Pilih PDF</string>
+  <string name="files_search_in_app">Cari di File Aplikasi</string>
+  <string name="files_pick_sub_drive">Google Drive · Folder PDF Tools</string>
+  <string name="files_pick_sub_app">File Aplikasi · Dokumen tersimpan</string>
+  <string name="files_this_phone">Ponsel ini</string>
+  <string name="files_search_drive_pdfs">Cari PDF di Drive…</string>
+  <string name="files_search_saved_pdfs">Cari PDF tersimpan…</string>
+  <string name="files_browse_storage">Jelajahi penyimpanan ponsel</string>
+  <string name="files_browse_storage_sub">Unduhan, dokumen, dan folder lain</string>
+  <string name="files_in_root">File di Root</string>
+  <string name="files_all_saved_pdfs">Semua PDF Tersimpan</string>
+  <string name="files_deselect_all">Batalkan semua pilihan</string>
+  <string name="files_no_matching_pdfs">Tidak ada PDF yang cocok</string>
+  <string name="files_no_saved_pdfs">Tidak ada PDF tersimpan ditemukan</string>
+  <string name="files_pdfs_none_match">Tidak ada file PDF yang cocok dengan \"%1$s\".</string>
+  <string name="files_pdfs_will_appear_folder">PDF yang disimpan atau dipindahkan ke folder ini akan muncul di sini.</string>
+  <string name="files_pdfs_will_appear_drive">PDF di folder PDF Tools Google Drive Anda akan muncul di sini.</string>
+  <string name="files_pdfs_will_appear">PDF yang disimpan dari alat Anda akan muncul di sini.</string>
+  <string name="files_none_selected">Tidak ada yang dipilih</string>
+  <string name="files_clear_all">Hapus semua</string>
+  <string name="files_add_n">Tambah (%1$d)</string>
+
+  <string name="files_phone_title">Lihat setiap PDF di ponsel ini</string>
+  <string name="files_phone_legacy">Pilih PDF dari file ponsel Anda dan langsung terbuka di sini.</string>
+  <string name="files_phone_allow_hint">Izinkan akses ke file Anda sekali, dan setiap PDF di ponsel ini (Unduhan, WhatsApp, Dokumen) akan muncul di sini dan bisa dicari. Tidak ada yang keluar dari ponsel Anda.</string>
+  <string name="files_browse_pdf">Jelajahi PDF</string>
+  <string name="files_allow_access">Izinkan akses</string>
+  <string name="files_looking">Mencari PDF…</string>
+  <string name="files_phone_none">Tidak ada PDF di ponsel ini.</string>
+  <string name="files_phone_no_match">Tidak ada PDF yang cocok dengan \"%1$s\".</string>
+  <string name="files_scanning">Memindai…</string>
+  <string name="files_rescan">Pindai ulang</string>
+  <string name="files_showing_newest">Menampilkan %1$d terbaru dari %2$d. Cari untuk mempersempit.</string>
+
+  <string name="files_cant_save_there">Tidak bisa menyimpan di sana. Pilih folder lain.</string>
+  <string name="files_your_folder">folder Anda</string>
+
+  <string name="files_err_signin_expired">Masuk Google sudah kedaluwarsa. Matikan lalu aktifkan lagi sinkronisasi di Pengaturan.</string>
+  <string name="files_err_rate_limit">Google Drive sedang membatasi permintaan. Sinkronisasi akan dicoba lagi nanti.</string>
+  <string name="files_err_drive">Google Drive mengalami masalah (kesalahan %1$d). Sinkronisasi akan dicoba lagi nanti.</string>
+  <string name="files_err_offline">Tidak bisa terhubung ke Google Drive. Periksa koneksi Anda; sinkronisasi dicoba lagi saat Anda membuka File atau menyimpan file.</string>
+  <string name="files_err_sync_off">Sinkronisasi Google Drive mati.</string>
+  <string name="files_err_bad_folder_name">Nama itu tidak bisa dipakai untuk folder.</string>
+  <string name="files_err_folder_exists">Folder bernama \"%1$s\" sudah ada.</string>
+  <string name="files_err_folder_gone">Folder ini tidak lagi ada di Drive.</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="other">%d PDF tidak ada di Google Drive, jadi disimpan di ponsel ini. Pulihkan dari Sampah Drive, atau hapus di sini untuk menyelesaikan sinkronisasi.</item>
+  </plurals>
+
+  <string name="files_signin_failed">Masuk Google gagal.</string>
+  <string name="files_signin_cancelled">Masuk Google dibatalkan.</string>
+  <string name="files_no_account">Tidak ada akun yang dipilih.</string>
+  <string name="files_needs_consent">Akses Google Drive untuk %1$s perlu diizinkan lagi.</string>
+  <string name="files_signin_not_setup">Masuk Google belum disiapkan untuk build aplikasi ini. Tambahkan klien OAuth Android dengan nama paket dan SHA-1 penandatanganan ini di Google Cloud.</string>
+</resources>

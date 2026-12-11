@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">বিকল্প</string>
+  <string name="screen_back">ফিরে যান</string>
+  <string name="screen_save">সেভ</string>
+  <string name="screen_discard">বাদ দিন</string>
+  <string name="screen_cancel">বাতিল</string>
+  <string name="screen_open">খুলুন</string>
+  <string name="screen_share">শেয়ার</string>
+  <string name="screen_undo">ফিরিয়ে আনুন</string>
+  <string name="screen_remove">সরান</string>
+  <string name="screen_password">পাসওয়ার্ড</string>
+  <string name="screen_err_read">এই PDF পড়া যায়নি।</string>
+  <string name="screen_pw_title">পাসওয়ার্ড-সুরক্ষিত PDF</string>
+  <string name="screen_pw_wrong">এই পাসওয়ার্ডে ফাইলটি খোলেনি। আবার চেষ্টা করুন।</string>
+  <string name="screen_show_password">পাসওয়ার্ড দেখান</string>
+  <string name="screen_hide_password">পাসওয়ার্ড লুকান</string>
+  <string name="screen_go_to_page">পেজে যান</string>
+  <string name="screen_page_number">পেজ নম্বর</string>
+  <string name="screen_go">যান</string>
+  <string name="screen_page_range">1 থেকে %1$d</string>
+  <string name="screen_page_n">পেজ %1$d</string>
+  <string name="screen_page_of">পেজ %1$d / %2$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="one">%dটি পেজ</item>
+    <item quantity="other">%dটি পেজ</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="one">%dটি এলাকা</item>
+    <item quantity="other">%dটি এলাকা</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="one">%dটি চিহ্ন</item>
+    <item quantity="other">%dটি চিহ্ন</item>
+  </plurals>
+
+  <string name="screen_editor_organize">পেজ সাজান</string>
+  <string name="screen_editor_workflow">ধাপ যোগ করুন</string>
+  <string name="screen_editor_redact">যা কালো করতে হবে তা চিহ্নিত করুন</string>
+  <string name="screen_editor_crop">ক্রপ বা আকার বদলান</string>
+  <string name="screen_editor_fillsign">পূরণ করুন ও স্বাক্ষর করুন</string>
+  <string name="screen_editor_details">বিস্তারিত</string>
+
+  <string name="screen_detail_title">শিরোনাম</string>
+  <string name="screen_detail_title_hint">শিরোনামহীন</string>
+  <string name="screen_detail_author">লেখক</string>
+  <string name="screen_detail_author_hint">আপনার নাম</string>
+  <string name="screen_detail_subject">বিষয়</string>
+  <string name="screen_detail_subject_hint">এটি কী নিয়ে</string>
+  <string name="screen_detail_keywords">কিওয়ার্ড</string>
+  <string name="screen_detail_keywords_hint">ইনভয়েস, 2026, কর</string>
+  <string name="screen_details_choose">এর বিস্তারিত দেখতে ও বদলাতে একটি PDF বেছে নিন।</string>
+  <string name="screen_details_hint">কোনো ঘর সরাতে সেটি খালি রাখুন।</string>
+
+  <string name="screen_tools">টুলস</string>
+  <string name="screen_unpin">হোম থেকে আনপিন করুন</string>
+  <string name="screen_pin">হোমের উপরে পিন করুন</string>
+  <string name="screen_choose_pdfs">PDF বেছে নিন</string>
+  <string name="screen_choose_pdf">একটি PDF বেছে নিন</string>
+  <string name="screen_device_storage">ডিভাইস স্টোরেজ</string>
+  <string name="screen_device_storage_sub">Drive, ডাউনলোডস, ফোন</string>
+  <string name="screen_app_files">অ্যাপের ফাইল</string>
+  <string name="screen_app_files_sub_drive">এখানে বা Drive-এ সেভ করা</string>
+  <string name="screen_app_files_sub">PDF Tools-এ সেভ করা</string>
+  <string name="screen_device">ডিভাইস</string>
+  <string name="screen_reorder_hint">ক্রম বদলাতে তীর ব্যবহার করুন, বা কোনো ফাইল ধরে টেনে আনুন।</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">প্রিভিউ তৈরি হচ্ছে…</string>
+  <string name="screen_preview_result">ফলাফলের প্রিভিউ</string>
+  <string name="screen_err_too_big">এই PDF এত বড় যে এই ফোনে একবারে কাজ করা যাবে না। আগে এটিকে ভাগ করে দেখুন।</string>
+  <string name="screen_err_generic">এই PDF-এ কিছু একটা ভুল হয়েছে।</string>
+  <plurals name="screen_files_saved">
+    <item quantity="one">%dটি ফাইল সেভ হয়েছে</item>
+    <item quantity="other">%dটি ফাইল সেভ হয়েছে</item>
+  </plurals>
+  <string name="screen_saved">সেভ হয়েছে</string>
+  <string name="screen_open_files">ফাইল খুলুন</string>
+  <string name="screen_share_zip">সবগুলো এক ZIP-এ শেয়ার করুন</string>
+  <string name="screen_use_another">অন্য ফাইল ব্যবহার করুন</string>
+  <string name="screen_preview">প্রিভিউ</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="one">এতে %dটি ফাইল তৈরি হবে। খোলার জন্য একটিতে ট্যাপ করুন।</item>
+    <item quantity="other">এতে %dটি ফাইল তৈরি হবে। খোলার জন্য একটিতে ট্যাপ করুন।</item>
+  </plurals>
+  <string name="screen_save_as">এই নামে সেভ করুন</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="one">%dটি ফাইলের প্রতিটি এই নাম দিয়ে শুরু হবে।</item>
+    <item quantity="other">%dটি ফাইলের প্রতিটি এই নাম দিয়ে শুরু হবে।</item>
+  </plurals>
+  <string name="screen_saved_in_files">ফাইলে সেভ হয়েছে।</string>
+  <string name="screen_file_name">ফাইলের নাম</string>
+  <string name="screen_move_earlier">আগে সরান</string>
+  <string name="screen_move_later">পরে সরান</string>
+  <string name="screen_pw_unlock_body">এখানে ব্যবহার করতে “%1$s”-এর পাসওয়ার্ড লিখুন।</string>
+  <string name="screen_skip">বাদ দিন</string>
+  <string name="screen_unlock">আনলক করুন</string>
+
+  <string name="screen_organize_empty">একটি PDF বেছে নিলে আপনার পেজগুলো এখানে দেখা যাবে।</string>
+  <string name="screen_err_read_damaged">এই PDF পড়া যায়নি। এটি নষ্ট বা পাসওয়ার্ড-সুরক্ষিত হতে পারে।</string>
+  <plurals name="screen_keeping">
+    <item quantity="one">%2$dটির মধ্যে %1$dটি পেজ রাখা হচ্ছে। টেনে নিতে একটি পেজ ধরে রাখুন।</item>
+    <item quantity="other">%2$dটির মধ্যে %1$dটি পেজ রাখা হচ্ছে। টেনে নিতে একটি পেজ ধরে রাখুন।</item>
+  </plurals>
+  <string name="screen_reset">রিসেট</string>
+  <string name="screen_keep_page">পেজ %1$d রাখুন</string>
+  <string name="screen_rotate_page">পেজ %1$d ঘোরান</string>
+  <string name="screen_remove_page">পেজ %1$d সরান, অবস্থান %2$d</string>
+
+  <string name="screen_wm_choose">প্রথম পেজে ওয়াটারমার্ক দেখতে একটি PDF বেছে নিন।</string>
+  <string name="screen_preview_page1">প্রিভিউ · পেজ 1</string>
+
+  <string name="screen_step_unavailable">ধাপটি পাওয়া যাচ্ছে না</string>
+  <string name="screen_remove_step">ধাপ সরান</string>
+  <string name="screen_reorder">ক্রম বদলান</string>
+  <string name="screen_workflow_hint_steps">ধাপগুলো ওপর থেকে নিচে চলে। মার্জ ও মিক্স সব ফাইল একসাথে করে; বাকি ধাপ প্রতিটি ফাইলে চলে। ক্রম বদলাতে হাতল টেনে আনুন। আরও যোগ করুন:</string>
+  <string name="screen_workflow_hint_empty">ক্রমানুসারে চালানোর ধাপ বেছে নিন। আগে একসাথে মার্জ করতে একাধিক PDF বেছে নিন।</string>
+
+  <string name="screen_prev_page">আগের পেজ</string>
+  <string name="screen_next_page">পরের পেজ</string>
+
+  <string name="screen_redact_choose">একটি PDF বেছে নিন, তারপর যা কালো করতে চান তার ওপর টানুন।</string>
+  <string name="screen_clear_page">পেজ পরিষ্কার করুন</string>
+  <string name="screen_redact_summary">%2$s পেজে %1$s কালো করা হবে। বাক্স সরাতে সেটিতে ট্যাপ করুন।</string>
+  <string name="screen_redact_drag">যা কালো করতে চান তার ওপর টানুন।</string>
+  <string name="screen_redact_note">যে পেজগুলো চিহ্নিত করেন সেগুলো ছবিতে পরিণত হয়, তাই কোনো বাক্সের নিচের কিছু কপি, খোঁজা বা উন্মোচন করা যায় না।</string>
+
+  <string name="screen_crop_choose">একটি PDF বেছে নিন, তারপর কোণগুলো ভেতরের দিকে টেনে পেজের শুধু একটি অংশ রাখুন।</string>
+  <string name="screen_resize_note">প্রতিটি পেজ উপরে বেছে নেওয়া আকারে তার আকৃতি রেখে মাপ করা হয়। কিছুই কাটা যায় না।</string>
+  <string name="screen_auto_progress">%2$dটির মধ্যে %1$d…</string>
+  <string name="screen_cropping">ক্রপ হচ্ছে…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="one">অটো ক্রপ %2$dটির মধ্যে %1$dটি পেজের কিনারা ছেঁটেছে। ঠিক করতে যেকোনো কোণ টানুন।</item>
+    <item quantity="other">অটো ক্রপ %2$dটির মধ্যে %1$dটি পেজের কিনারা ছেঁটেছে। ঠিক করতে যেকোনো কোণ টানুন।</item>
+  </plurals>
+  <string name="screen_trimmed">কিনারা ছাঁটা হয়েছে। ঠিক করতে যেকোনো কোণ টানুন।</string>
+  <string name="screen_nothing_all">ছাঁটার কিছু নেই: প্রতিটি পেজ আগে থেকেই কিনারা পর্যন্ত আছে।</string>
+  <string name="screen_nothing_page">ছাঁটার কিছু নেই: এই পেজ আগে থেকেই কিনারা পর্যন্ত আছে।</string>
+  <string name="screen_err_auto_crop">অটো ক্রপ এই PDF পড়তে পারেনি।</string>
+  <string name="screen_apply_all">সবগুলোতে প্রয়োগ করুন</string>
+  <string name="screen_reset_page">পেজ রিসেট করুন</string>
+  <string name="screen_auto_crop">অটো ক্রপ</string>
+  <string name="screen_auto_crop_all">সবগুলো অটো ক্রপ</string>
+  <plurals name="screen_cropped">
+    <item quantity="one">%dটি পেজ ক্রপ হয়েছে। প্রতিটি পেজের নিজস্ব ফ্রেম আছে — পুরোটা রাখতে একটিকে ছুঁবেন না।</item>
+    <item quantity="other">%dটি পেজ ক্রপ হয়েছে। প্রতিটি পেজের নিজস্ব ফ্রেম আছে — পুরোটা রাখতে একটিকে ছুঁবেন না।</item>
+  </plurals>
+  <string name="screen_crop_hint">কোণগুলো ভেতরের দিকে টানুন, বা কিনারা ছাঁটতে অটো ক্রপে ট্যাপ করুন। প্রতিটি পেজের নিজস্ব ফ্রেম আছে।</string>
+
+  <string name="screen_fill_choose">একটি PDF বেছে নিন, তারপর তাতে টাইপ করুন এবং আপনার স্বাক্ষর ঠিক জায়গায় বসান।</string>
+  <string name="screen_pen_black">কালো</string>
+  <string name="screen_pen_blue">নীল</string>
+  <string name="screen_pen_red">লাল</string>
+  <string name="screen_pen_green">সবুজ</string>
+  <string name="screen_pen_grey">ধূসর</string>
+  <string name="screen_edit_text">লেখা সম্পাদনা করুন</string>
+  <string name="screen_smaller">ছোট</string>
+  <string name="screen_bigger">বড়</string>
+  <string name="screen_colour">রং</string>
+  <string name="screen_opacity">স্বচ্ছতা</string>
+  <string name="screen_rotate">ঘোরান</string>
+  <string name="screen_turn_left">বাঁদিকে ঘোরান</string>
+  <string name="screen_turn_right">ডানদিকে ঘোরান</string>
+  <string name="screen_straighten">সোজা করুন</string>
+  <string name="screen_text">লেখা</string>
+  <string name="screen_signature">স্বাক্ষর</string>
+  <string name="screen_picture">ছবি</string>
+  <string name="screen_err_picture_format">একটি JPEG বা PNG ছবি বেছে নিন। HEIC, WebP ও অন্য ফরম্যাট এখানে PDF-এ যাবে না।</string>
+  <plurals name="screen_items_added">
+    <item quantity="one">%dটি আইটেম যোগ হয়েছে। সরাতে যেকোনো কিছু টানুন; আকার, রং, স্বচ্ছতা বা ঘোরানোর জন্য ট্যাপ করুন।</item>
+    <item quantity="other">%dটি আইটেম যোগ হয়েছে। সরাতে যেকোনো কিছু টানুন; আকার, রং, স্বচ্ছতা বা ঘোরানোর জন্য ট্যাপ করুন।</item>
+  </plurals>
+  <string name="screen_fill_empty">এক লাইন লেখা বা আপনার স্বাক্ষরের ছবি যোগ করুন, তারপর সেটি ঠিক জায়গায় টেনে আনুন।</string>
+  <string name="screen_add_text">লেখা যোগ করুন</string>
+  <string name="screen_text_placeholder">পেজে যা যাবে তা টাইপ করুন</string>
+  <string name="screen_add">যোগ করুন</string>
+  <string name="screen_err_text_latin">পেজের লেখায় শুধু ল্যাটিন অক্ষর, সংখ্যা ও সাধারণ চিহ্ন ব্যবহার করা যায়।</string>
+  <string name="screen_err_text_dropped">কিছু অক্ষর PDF পেজে লেখা যায় না, তাই বাদ দেওয়া হয়েছে।</string>
+
+  <string name="screen_sig_title">আপনার স্বাক্ষর</string>
+  <string name="screen_sig_drawing">আঙুল দিয়ে স্বাক্ষর করুন। পরের বারের জন্য এটি এই ফোনে সেভ থাকবে।</string>
+  <string name="screen_sig_saved">এই ফোনে সেভ হয়েছে।</string>
+  <string name="screen_sign_here">এখানে স্বাক্ষর করুন</string>
+  <string name="screen_sig_saved_desc">আপনার সেভ করা স্বাক্ষর</string>
+  <string name="screen_clear">মুছুন</string>
+  <string name="screen_save_use">সেভ করে ব্যবহার করুন</string>
+  <string name="screen_draw_new">নতুন আঁকুন</string>
+  <string name="screen_use_it">এটি ব্যবহার করুন</string>
+
+  <string name="screen_err_open">এই PDF খোলা যায়নি। এটি নষ্ট হতে পারে।</string>
+  <string name="screen_err_save_markup">মার্কআপ সেভ করা যায়নি: %1$s</string>
+  <string name="screen_unknown_error">অজানা ত্রুটি</string>
+  <string name="screen_close_markup">মার্কআপ বন্ধ করুন</string>
+  <string name="screen_select_or_draw">লেখা বাছুন বা আঁকুন</string>
+  <string name="screen_close_search">অনুসন্ধান বন্ধ করুন</string>
+  <string name="screen_search_hint">এই PDF-এ খুঁজুন</string>
+  <string name="screen_prev_match">আগের মিল</string>
+  <string name="screen_next_match">পরের মিল</string>
+  <string name="screen_search">খুঁজুন</string>
+  <string name="screen_mark_up">মার্ক আপ করুন</string>
+  <string name="screen_pdf_tools">এই PDF-এর টুলস</string>
+  <string name="screen_more">আরও</string>
+  <string name="screen_page_thumbnails">পেজের থাম্বনেইল</string>
+  <string name="screen_discard_markup">মার্কআপ বাদ দেবেন?</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="one">আপনার সেভ না করা %dটি চিহ্ন হারিয়ে যাবে।</item>
+    <item quantity="other">আপনার সেভ না করা %dটি চিহ্ন হারিয়ে যাবে।</item>
+  </plurals>
+  <string name="screen_use_tool">এই PDF-এ একটি টুল ব্যবহার করুন</string>
+  <string name="screen_print">প্রিন্ট</string>
+  <string name="screen_open_other_app">অন্য অ্যাপে খুলুন</string>
+  <string name="screen_pw_open_body">খুলতে “%1$s”-এর পাসওয়ার্ড লিখুন।</string>
+</resources>

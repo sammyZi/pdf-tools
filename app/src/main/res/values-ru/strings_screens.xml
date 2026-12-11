@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">Параметры</string>
+  <string name="screen_back">Назад</string>
+  <string name="screen_save">Сохранить</string>
+  <string name="screen_discard">Отменить</string>
+  <string name="screen_cancel">Отмена</string>
+  <string name="screen_open">Открыть</string>
+  <string name="screen_share">Поделиться</string>
+  <string name="screen_undo">Отменить</string>
+  <string name="screen_remove">Убрать</string>
+  <string name="screen_password">Пароль</string>
+  <string name="screen_err_read">Не удалось прочитать этот PDF.</string>
+  <string name="screen_pw_title">PDF защищён паролем</string>
+  <string name="screen_pw_wrong">Этот пароль не подошёл. Попробуйте ещё раз.</string>
+  <string name="screen_show_password">Показать пароль</string>
+  <string name="screen_hide_password">Скрыть пароль</string>
+  <string name="screen_go_to_page">Перейти к странице</string>
+  <string name="screen_page_number">Номер страницы</string>
+  <string name="screen_go">Перейти</string>
+  <string name="screen_page_range">от 1 до %1$d</string>
+  <string name="screen_page_n">Страница %1$d</string>
+  <string name="screen_page_of">Страница %1$d из %2$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="one">%d страница</item>
+    <item quantity="few">%d страницы</item>
+    <item quantity="many">%d страниц</item>
+    <item quantity="other">%d страницы</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="one">%d область</item>
+    <item quantity="few">%d области</item>
+    <item quantity="many">%d областей</item>
+    <item quantity="other">%d области</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="one">%d отметка</item>
+    <item quantity="few">%d отметки</item>
+    <item quantity="many">%d отметок</item>
+    <item quantity="other">%d отметки</item>
+  </plurals>
+
+  <string name="screen_editor_organize">Упорядочить страницы</string>
+  <string name="screen_editor_workflow">Добавить шаги</string>
+  <string name="screen_editor_redact">Отметьте, что закрасить</string>
+  <string name="screen_editor_crop">Обрезка или размер</string>
+  <string name="screen_editor_fillsign">Заполнить и подписать</string>
+  <string name="screen_editor_details">Сведения</string>
+
+  <string name="screen_detail_title">Название</string>
+  <string name="screen_detail_title_hint">Без названия</string>
+  <string name="screen_detail_author">Автор</string>
+  <string name="screen_detail_author_hint">Имя</string>
+  <string name="screen_detail_subject">Тема</string>
+  <string name="screen_detail_subject_hint">О чём документ</string>
+  <string name="screen_detail_keywords">Ключевые слова</string>
+  <string name="screen_detail_keywords_hint">счёт, 2026, налог</string>
+  <string name="screen_details_choose">Выберите PDF, чтобы посмотреть и изменить его сведения.</string>
+  <string name="screen_details_hint">Оставьте поле пустым, чтобы удалить его.</string>
+
+  <string name="screen_tools">Инструменты</string>
+  <string name="screen_unpin">Открепить с главного экрана</string>
+  <string name="screen_pin">Закрепить вверху главного экрана</string>
+  <string name="screen_choose_pdfs">Выбрать PDF</string>
+  <string name="screen_choose_pdf">Выбрать PDF</string>
+  <string name="screen_device_storage">Память устройства</string>
+  <string name="screen_device_storage_sub">Drive, «Загрузки», телефон</string>
+  <string name="screen_app_files">Файлы приложения</string>
+  <string name="screen_app_files_sub_drive">Сохранено здесь или в Drive</string>
+  <string name="screen_app_files_sub">Сохранено в PDF Tools</string>
+  <string name="screen_device">Устройство</string>
+  <string name="screen_reorder_hint">Используйте стрелки или удерживайте файл и перетащите его, чтобы изменить порядок.</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">Подготовка предпросмотра…</string>
+  <string name="screen_preview_result">Предпросмотр результата</string>
+  <string name="screen_err_too_big">Этот PDF слишком большой для обработки на телефоне за один раз. Сначала попробуйте разделить его.</string>
+  <string name="screen_err_generic">Что-то пошло не так с этим PDF.</string>
+  <plurals name="screen_files_saved">
+    <item quantity="one">Сохранён %d файл</item>
+    <item quantity="few">Сохранено %d файла</item>
+    <item quantity="many">Сохранено %d файлов</item>
+    <item quantity="other">Сохранено %d файла</item>
+  </plurals>
+  <string name="screen_saved">Сохранено</string>
+  <string name="screen_open_files">Открыть файлы</string>
+  <string name="screen_share_zip">Поделиться всем одним ZIP</string>
+  <string name="screen_use_another">Выбрать другой файл</string>
+  <string name="screen_preview">Предпросмотр</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="one">Будет создан %d файл. Нажмите на него, чтобы открыть.</item>
+    <item quantity="few">Будут созданы %d файла. Нажмите на любой, чтобы открыть.</item>
+    <item quantity="many">Будут созданы %d файлов. Нажмите на любой, чтобы открыть.</item>
+    <item quantity="other">Будут созданы %d файла. Нажмите на любой, чтобы открыть.</item>
+  </plurals>
+  <string name="screen_save_as">Сохранить как</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="one">Каждый из %d файла начинается с этого имени.</item>
+    <item quantity="few">Каждый из %d файлов начинается с этого имени.</item>
+    <item quantity="many">Каждый из %d файлов начинается с этого имени.</item>
+    <item quantity="other">Каждый из %d файлов начинается с этого имени.</item>
+  </plurals>
+  <string name="screen_saved_in_files">Сохранено в разделе «Файлы».</string>
+  <string name="screen_file_name">Имя файла</string>
+  <string name="screen_move_earlier">Переместить раньше</string>
+  <string name="screen_move_later">Переместить позже</string>
+  <string name="screen_pw_unlock_body">Введите пароль для «%1$s», чтобы использовать его здесь.</string>
+  <string name="screen_skip">Пропустить</string>
+  <string name="screen_unlock">Разблокировать</string>
+
+  <string name="screen_organize_empty">Страницы появятся здесь после выбора PDF.</string>
+  <string name="screen_err_read_damaged">Не удалось прочитать этот PDF. Возможно, он повреждён или защищён паролем.</string>
+  <plurals name="screen_keeping">
+    <item quantity="one">Оставлена %1$d из %2$d страницы. Удерживайте страницу, чтобы перетащить её.</item>
+    <item quantity="few">Оставлено %1$d из %2$d страниц. Удерживайте страницу, чтобы перетащить её.</item>
+    <item quantity="many">Оставлено %1$d из %2$d страниц. Удерживайте страницу, чтобы перетащить её.</item>
+    <item quantity="other">Оставлено %1$d из %2$d страниц. Удерживайте страницу, чтобы перетащить её.</item>
+  </plurals>
+  <string name="screen_reset">Сбросить</string>
+  <string name="screen_keep_page">Оставить страницу %1$d</string>
+  <string name="screen_rotate_page">Повернуть страницу %1$d</string>
+  <string name="screen_remove_page">Удалить страницу %1$d, позиция %2$d</string>
+
+  <string name="screen_wm_choose">Выберите PDF, чтобы посмотреть водяной знак на его первой странице.</string>
+  <string name="screen_preview_page1">Предпросмотр · страница 1</string>
+
+  <string name="screen_step_unavailable">Недоступный шаг</string>
+  <string name="screen_remove_step">Удалить шаг</string>
+  <string name="screen_reorder">Порядок</string>
+  <string name="screen_workflow_hint_steps">Шаги выполняются сверху вниз. «Объединить» и «Смешать» работают со всеми файлами; остальные шаги выполняются для каждого файла. Перетаскивайте маркеры, чтобы изменить порядок. Добавить ещё:</string>
+  <string name="screen_workflow_hint_empty">Выберите шаги в нужном порядке. Чтобы сначала объединить, выберите несколько PDF.</string>
+
+  <string name="screen_prev_page">Предыдущая страница</string>
+  <string name="screen_next_page">Следующая страница</string>
+
+  <string name="screen_redact_choose">Выберите PDF и проведите по всему, что нужно закрасить.</string>
+  <string name="screen_clear_page">Очистить страницу</string>
+  <string name="screen_redact_summary">%1$s на %2$s будут закрашены. Нажмите на прямоугольник, чтобы убрать его.</string>
+  <string name="screen_redact_drag">Проведите по всему, что нужно закрасить.</string>
+  <string name="screen_redact_note">Страницы с отметками превращаются в изображения, поэтому то, что под прямоугольником, нельзя скопировать, найти или открыть.</string>
+
+  <string name="screen_crop_choose">Выберите PDF, затем сдвиньте углы, чтобы оставить только часть страницы.</string>
+  <string name="screen_resize_note">Каждая страница масштабируется под выбранный выше размер с сохранением пропорций. Ничего не обрезается.</string>
+  <string name="screen_auto_progress">%1$d из %2$d…</string>
+  <string name="screen_cropping">Обрезка…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="one">Автообрезка обрезала %1$d страницу из %2$d. Перетащите любой угол, чтобы изменить.</item>
+    <item quantity="few">Автообрезка обрезала %1$d страницы из %2$d. Перетащите любой угол, чтобы изменить.</item>
+    <item quantity="many">Автообрезка обрезала %1$d страниц из %2$d. Перетащите любой угол, чтобы изменить.</item>
+    <item quantity="other">Автообрезка обрезала %1$d страницы из %2$d. Перетащите любой угол, чтобы изменить.</item>
+  </plurals>
+  <string name="screen_trimmed">Обрезано. Перетащите любой угол, чтобы изменить.</string>
+  <string name="screen_nothing_all">Обрезать нечего: все страницы уже доходят до краёв.</string>
+  <string name="screen_nothing_page">Обрезать нечего: эта страница уже доходит до краёв.</string>
+  <string name="screen_err_auto_crop">Автообрезке не удалось прочитать этот PDF.</string>
+  <string name="screen_apply_all">Применить ко всем</string>
+  <string name="screen_reset_page">Сбросить страницу</string>
+  <string name="screen_auto_crop">Автообрезка</string>
+  <string name="screen_auto_crop_all">Автообрезка всех</string>
+  <plurals name="screen_cropped">
+    <item quantity="one">Обрезана %d страница. У каждой страницы своя рамка: не трогайте страницу, чтобы сохранить её целиком.</item>
+    <item quantity="few">Обрезаны %d страницы. У каждой страницы своя рамка: не трогайте страницу, чтобы сохранить её целиком.</item>
+    <item quantity="many">Обрезано %d страниц. У каждой страницы своя рамка: не трогайте страницу, чтобы сохранить её целиком.</item>
+    <item quantity="other">Обрезаны %d страницы. У каждой страницы своя рамка: не трогайте страницу, чтобы сохранить её целиком.</item>
+  </plurals>
+  <string name="screen_crop_hint">Сдвиньте углы или нажмите «Автообрезка», чтобы убрать поля. У каждой страницы своя рамка.</string>
+
+  <string name="screen_fill_choose">Выберите PDF, затем напишите текст и перетащите подпись на нужное место.</string>
+  <string name="screen_pen_black">Чёрный</string>
+  <string name="screen_pen_blue">Синий</string>
+  <string name="screen_pen_red">Красный</string>
+  <string name="screen_pen_green">Зелёный</string>
+  <string name="screen_pen_grey">Серый</string>
+  <string name="screen_edit_text">Изменить текст</string>
+  <string name="screen_smaller">Меньше</string>
+  <string name="screen_bigger">Больше</string>
+  <string name="screen_colour">Цвет</string>
+  <string name="screen_opacity">Непрозрачность</string>
+  <string name="screen_rotate">Повернуть</string>
+  <string name="screen_turn_left">Влево</string>
+  <string name="screen_turn_right">Вправо</string>
+  <string name="screen_straighten">Выровнять</string>
+  <string name="screen_text">Текст</string>
+  <string name="screen_signature">Подпись</string>
+  <string name="screen_picture">Картинка</string>
+  <string name="screen_err_picture_format">Выберите изображение JPEG или PNG. HEIC, WebP и другие форматы в PDF здесь не добавляются.</string>
+  <plurals name="screen_items_added">
+    <item quantity="one">Добавлен %d элемент. Перетащите, чтобы переместить; нажмите, чтобы изменить размер, цвет, непрозрачность или поворот.</item>
+    <item quantity="few">Добавлено %d элемента. Перетащите, чтобы переместить; нажмите, чтобы изменить размер, цвет, непрозрачность или поворот.</item>
+    <item quantity="many">Добавлено %d элементов. Перетащите, чтобы переместить; нажмите, чтобы изменить размер, цвет, непрозрачность или поворот.</item>
+    <item quantity="other">Добавлено %d элемента. Перетащите, чтобы переместить; нажмите, чтобы изменить размер, цвет, непрозрачность или поворот.</item>
+  </plurals>
+  <string name="screen_fill_empty">Добавьте строку текста или картинку подписи, затем перетащите её на нужное место.</string>
+  <string name="screen_add_text">Добавить текст</string>
+  <string name="screen_text_placeholder">Введите текст, который будет на странице</string>
+  <string name="screen_add">Добавить</string>
+  <string name="screen_err_text_latin">Текст на странице может содержать только латинские буквы, цифры и распространённые символы.</string>
+  <string name="screen_err_text_dropped">Некоторые символы нельзя записать на страницу PDF, и они были пропущены.</string>
+
+  <string name="screen_sig_title">Подпись</string>
+  <string name="screen_sig_drawing">Подпишите пальцем. Подпись сохранится на этом телефоне для следующего раза.</string>
+  <string name="screen_sig_saved">Сохранено на этом телефоне.</string>
+  <string name="screen_sign_here">Подпись здесь</string>
+  <string name="screen_sig_saved_desc">Сохранённая подпись</string>
+  <string name="screen_clear">Очистить</string>
+  <string name="screen_save_use">Сохранить и использовать</string>
+  <string name="screen_draw_new">Нарисовать новую</string>
+  <string name="screen_use_it">Использовать</string>
+
+  <string name="screen_err_open">Не удалось открыть этот PDF. Возможно, он повреждён.</string>
+  <string name="screen_err_save_markup">Не удалось сохранить разметку: %1$s</string>
+  <string name="screen_unknown_error">неизвестная ошибка</string>
+  <string name="screen_close_markup">Закрыть разметку</string>
+  <string name="screen_select_or_draw">Выделить текст или рисовать</string>
+  <string name="screen_close_search">Закрыть поиск</string>
+  <string name="screen_search_hint">Поиск в этом PDF</string>
+  <string name="screen_prev_match">Предыдущее совпадение</string>
+  <string name="screen_next_match">Следующее совпадение</string>
+  <string name="screen_search">Поиск</string>
+  <string name="screen_mark_up">Разметка</string>
+  <string name="screen_pdf_tools">Инструменты для этого PDF</string>
+  <string name="screen_more">Ещё</string>
+  <string name="screen_page_thumbnails">Миниатюры страниц</string>
+  <string name="screen_discard_markup">Отменить разметку?</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="one">%d несохранённая отметка будет потеряна.</item>
+    <item quantity="few">%d несохранённые отметки будут потеряны.</item>
+    <item quantity="many">%d несохранённых отметок будут потеряны.</item>
+    <item quantity="other">%d несохранённые отметки будут потеряны.</item>
+  </plurals>
+  <string name="screen_use_tool">Использовать инструмент для этого PDF</string>
+  <string name="screen_print">Печать</string>
+  <string name="screen_open_other_app">Открыть в другом приложении</string>
+  <string name="screen_pw_open_body">Введите пароль для «%1$s», чтобы открыть его.</string>
+</resources>

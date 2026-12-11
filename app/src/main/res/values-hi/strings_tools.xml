@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">कैप्चर</string>
+  <string name="tools_section_combine">जोड़ें और बांटें</string>
+  <string name="tools_section_arrange">पेज व्यवस्थित करें</string>
+  <string name="tools_section_fill">भरें और मार्क अप करें</string>
+  <string name="tools_section_protect">सुरक्षित करें और छोटा करें</string>
+  <string name="tools_section_automate">अपने-आप चलाएं</string>
+
+  <string name="tools_scan_title">दस्तावेज़ स्कैन करें</string>
+  <string name="tools_scan_desc">कैमरे से कोई भी दस्तावेज़ स्कैन करें और उसे PDF के रूप में निकालें। प्रोसेस आपके फ़ोन पर होता है।</string>
+  <string name="tools_scan_cta">PDF बनाएं</string>
+  <string name="tools_scan_doing">PDF बन रही है</string>
+
+  <string name="tools_workflow_title">PDF वर्कफ़्लो बिल्डर</string>
+  <string name="tools_workflow_desc">एक या ज़्यादा PDF चुनें, फिर कोई भी टूल क्रम से जोड़ें — मर्ज, वॉटरमार्क, कंप्रेस, स्प्लिट और बहुत कुछ एक बार में।</string>
+  <string name="tools_workflow_cta">वर्कफ़्लो चलाएं</string>
+  <string name="tools_workflow_doing">आपके स्टेप चल रहे हैं</string>
+
+  <string name="tools_merge_title">PDF मर्ज करें</string>
+  <string name="tools_merge_desc">कई PDF को एक दस्तावेज़ में जोड़ें। मर्ज से पहले फ़ाइलों का क्रम बदल सकते हैं।</string>
+  <string name="tools_merge_cta">PDF मर्ज करें</string>
+  <string name="tools_merge_doing">मर्ज हो रहा है</string>
+
+  <string name="tools_alternate_title">PDF पेज बारी-बारी से मिलाएं</string>
+  <string name="tools_alternate_desc">दो या ज़्यादा PDF के पेज एक-एक करके बारी-बारी से जोड़ें।</string>
+  <string name="tools_alternate_cta">पेज मिलाएं</string>
+  <string name="tools_alternate_doing">पेज बारी-बारी से जोड़े जा रहे हैं</string>
+
+  <string name="tools_compress_title">PDF कंप्रेस करें</string>
+  <string name="tools_compress_desc">PDF के अंदर की फ़ोटो और स्कैन छोटे करें, ताकि फ़ाइल काफ़ी छोटी हो जाए। टेक्स्ट साफ़ रहता है।</string>
+  <string name="tools_compress_cta">PDF कंप्रेस करें</string>
+  <string name="tools_compress_doing">इमेज फिर से कंप्रेस हो रही हैं</string>
+
+  <string name="tools_split_title">PDF स्प्लिट करें</string>
+  <string name="tools_split_desc">PDF को अलग-अलग पेज में बांटें, या कुछ खास रेंज निकालें।</string>
+  <string name="tools_split_cta">PDF स्प्लिट करें</string>
+  <string name="tools_split_doing">स्प्लिट हो रहा है</string>
+
+  <string name="tools_split_text_title">टेक्स्ट से PDF स्प्लिट करें</string>
+  <string name="tools_split_text_desc">आपके चुने हुए शब्द वाले हर पेज पर एक नई फ़ाइल शुरू करें।</string>
+  <string name="tools_split_text_cta">टेक्स्ट से बांटें</string>
+  <string name="tools_split_text_doing">हर पेज पढ़ा जा रहा है</string>
+
+  <string name="tools_split_bookmarks_title">बुकमार्क से PDF स्प्लिट करें</string>
+  <string name="tools_split_bookmarks_desc">हर चैप्टर या बुकमार्क किए गए हिस्से को अपनी अलग PDF फ़ाइल बनाएं।</string>
+  <string name="tools_split_bookmarks_cta">बुकमार्क से बांटें</string>
+  <string name="tools_split_bookmarks_doing">बुकमार्क पढ़े जा रहे हैं</string>
+
+  <string name="tools_split_half_title">PDF को आधा बांटें</string>
+  <string name="tools_split_half_desc">PDF को दो फ़ाइलों में काटें, या किताब के स्कैन के लिए हर पेज को बीच से काटें।</string>
+  <string name="tools_split_half_cta">आधा बांटें</string>
+  <string name="tools_split_half_doing">पेज काटे जा रहे हैं</string>
+
+  <string name="tools_split_size_title">साइज़ से PDF स्प्लिट करें</string>
+  <string name="tools_split_size_desc">बड़ी PDF को ऐसे हिस्सों में बांटें, जिनमें से हर एक तय फ़ाइल साइज़ से छोटा रहे।</string>
+  <string name="tools_split_size_cta">साइज़ से बांटें</string>
+  <string name="tools_split_size_doing">हिस्से मापे जा रहे हैं</string>
+
+  <string name="tools_organize_title">पेज व्यवस्थित करें</string>
+  <string name="tools_organize_desc">PDF के पेज आसानी से घुमाएं, हटाएं, क्रम बदलें या फिर से सजाएं।</string>
+  <string name="tools_organize_cta">पेज सेव करें</string>
+  <string name="tools_organize_doing">आपका पेज क्रम सेव हो रहा है</string>
+
+  <string name="tools_rotate_title">PDF घुमाएं</string>
+  <string name="tools_rotate_desc">अलग-अलग पेज या पूरी PDF घुमाएं — 90°, 180°, 270°।</string>
+  <string name="tools_rotate_cta">PDF घुमाएं</string>
+  <string name="tools_rotate_doing">घुमाया जा रहा है</string>
+
+  <string name="tools_flip_title">PDF पलटें</string>
+  <string name="tools_flip_desc">PDF के हर पेज को क्षैतिज, ऊर्ध्वाधर या दोनों तरफ़ से उलटें।</string>
+  <string name="tools_flip_cta">PDF पलटें</string>
+  <string name="tools_flip_doing">पेज उलटे जा रहे हैं</string>
+
+  <string name="tools_nup_title">एक शीट पर कई पेज</string>
+  <string name="tools_nup_desc">कागज़ बचाने के लिए एक शीट पर 2, 4, 6, 9 या 16 PDF पेज लगाएं।</string>
+  <string name="tools_nup_cta">शीट पर व्यवस्थित करें</string>
+  <string name="tools_nup_doing">शीट तैयार हो रही हैं</string>
+
+  <string name="tools_crop_title">क्रॉप और साइज़ बदलें</string>
+  <string name="tools_crop_desc">किनारे अपने-आप काटें, या कोनों को अंदर खींचकर सिर्फ़ वही हिस्सा रखें जो आपको चाहिए, या हर पेज को मानक साइज़ (A4, Letter) में बदलें।</string>
+  <string name="tools_crop_cta">लागू करें</string>
+  <string name="tools_crop_doing">पेज का साइज़ बदला जा रहा है</string>
+
+  <string name="tools_zip_title">PDF से ZIP</string>
+  <string name="tools_zip_desc">कई PDF को एक कंप्रेस्ड ZIP आर्काइव में बांधें।</string>
+  <string name="tools_zip_cta">ZIP बनाएं</string>
+  <string name="tools_zip_doing">ZIP बन रहा है</string>
+
+  <string name="tools_fill_sign_title">भरें और साइन करें</string>
+  <string name="tools_fill_sign_desc">फ़ॉर्म पर सीधे टाइप करें और अपने सिग्नेचर की फ़ोटो किसी भी पेज पर कहीं भी लगाएं — असली फ़ॉर्म हो या उसका स्कैन।</string>
+  <string name="tools_fill_sign_cta">लागू करें</string>
+  <string name="tools_fill_sign_doing">पेज पर लिखा जा रहा है</string>
+
+  <string name="tools_watermark_title">वॉटरमार्क जोड़ें</string>
+  <string name="tools_watermark_desc">हर पेज पर CONFIDENTIAL या DRAFT जैसे तिरछे शब्द लगाएं।</string>
+  <string name="tools_watermark_cta">वॉटरमार्क जोड़ें</string>
+  <string name="tools_watermark_doing">हर पेज पर स्टैंप लग रहा है</string>
+
+  <string name="tools_page_numbers_title">पेज नंबर जोड़ें</string>
+  <string name="tools_page_numbers_desc">हर पेज को नीचे, बाएं, बीच में या दाएं नंबर दें।</string>
+  <string name="tools_page_numbers_cta">पेज नंबर जोड़ें</string>
+  <string name="tools_page_numbers_doing">पेज नंबर लग रहे हैं</string>
+
+  <string name="tools_redact_title">PDF रीडैक्ट करें</string>
+  <string name="tools_redact_desc">नाम, नंबर या कोई भी निजी जानकारी हमेशा के लिए काली करें, ताकि उसे कॉपी, खोजा या दोबारा देखा न जा सके।</string>
+  <string name="tools_redact_cta">PDF रीडैक्ट करें</string>
+  <string name="tools_redact_doing">काला किया जा रहा है</string>
+
+  <string name="tools_ocr_title">स्कैन की PDF पर OCR</string>
+  <string name="tools_ocr_desc">स्कैन की गई PDF का टेक्स्ट पढ़कर उसे पेज पर अदृश्य रूप से लगाएं, ताकि उसे खोजा, चुना और कॉपी किया जा सके। आपके फ़ोन पर चलता है।</string>
+  <string name="tools_ocr_cta">खोजने लायक बनाएं</string>
+  <string name="tools_ocr_doing">हर पेज पढ़ा जा रहा है</string>
+
+  <string name="tools_unlock_title">पासवर्ड हटाएं</string>
+  <string name="tools_unlock_desc">लॉक की गई PDF की एक कॉपी सेव करें, जो बिना पासवर्ड खुले और उस पर कोई पाबंदी न हो।</string>
+  <string name="tools_unlock_cta">पासवर्ड हटाएं</string>
+  <string name="tools_unlock_doing">अनलॉक हो रहा है</string>
+
+  <string name="tools_metadata_title">PDF का विवरण बदलें</string>
+  <string name="tools_metadata_desc">शीर्षक, लेखक, विषय और कीवर्ड बदलें, जो दूसरे ऐप और Drive में PDF के साथ दिखते हैं।</string>
+  <string name="tools_metadata_cta">विवरण सेव करें</string>
+  <string name="tools_metadata_doing">विवरण सेव हो रहा है</string>
+
+  <string name="tools_password_title">पासवर्ड सेट करें</string>
+  <string name="tools_password_desc">PDF को लॉक करें, ताकि खुलने से पहले पासवर्ड मांगा जाए।</string>
+  <string name="tools_password_cta">पासवर्ड सेट करें</string>
+  <string name="tools_password_doing">एन्क्रिप्ट हो रहा है</string>
+
+  <string name="tools_step_resize_pages">पेज का साइज़ बदलें</string>
+  <string name="tools_opt_compress_by">इससे कंप्रेस करें</string>
+  <string name="tools_opt_level">स्तर</string>
+  <string name="tools_opt_fit_size">एक साइज़ के अंदर फ़िट करें</string>
+  <string name="tools_opt_compression_level">कंप्रेशन स्तर</string>
+  <string name="tools_opt_light">हल्का</string>
+  <string name="tools_opt_balanced">संतुलित</string>
+  <string name="tools_opt_strong">ज़्यादा</string>
+  <string name="tools_opt_fit_under_mb">इससे छोटा (MB)</string>
+  <string name="tools_opt_watermark_text">वॉटरमार्क टेक्स्ट</string>
+  <string name="tools_opt_size">साइज़</string>
+  <string name="tools_opt_small">छोटा</string>
+  <string name="tools_opt_medium">मध्यम</string>
+  <string name="tools_opt_large">बड़ा</string>
+  <string name="tools_opt_opacity">पारदर्शिता</string>
+  <string name="tools_opt_position">स्थिति</string>
+  <string name="tools_opt_left">बाएं</string>
+  <string name="tools_opt_center">बीच में</string>
+  <string name="tools_opt_right">दाएं</string>
+  <string name="tools_opt_format">फ़ॉर्मैट</string>
+  <string name="tools_opt_page_of_n">पेज 1 / N</string>
+  <string name="tools_opt_rotate_by">घड़ी की दिशा में घुमाएं</string>
+  <string name="tools_opt_mirror">मिरर</string>
+  <string name="tools_opt_horizontal">क्षैतिज</string>
+  <string name="tools_opt_vertical">ऊर्ध्वाधर</string>
+  <string name="tools_opt_both">दोनों</string>
+  <string name="tools_opt_pages_per_sheet">हर शीट पर पेज</string>
+  <string name="tools_opt_mode">मोड</string>
+  <string name="tools_opt_crop_pages">पेज क्रॉप करें</string>
+  <string name="tools_opt_page_size">पेज का साइज़</string>
+  <string name="tools_opt_reverse_later">बाद की फ़ाइलें उल्टी करें (डुप्लेक्स स्कैन की पिछली तरफ़)</string>
+  <string name="tools_opt_split_into">इसमें बांटें</string>
+  <string name="tools_opt_every_page">हर पेज</string>
+  <string name="tools_opt_custom_ranges">कस्टम रेंज</string>
+  <string name="tools_opt_page_ranges">पेज रेंज — हर रेंज की एक फ़ाइल</string>
+  <string name="tools_opt_phrase">इन पेज से नई फ़ाइल शुरू करें जिनमें यह हो</string>
+  <string name="tools_opt_phrase_hint">उदा. Invoice No.</string>
+  <string name="tools_opt_how_to_split">कैसे बांटें</string>
+  <string name="tools_opt_two_files">दो फ़ाइलें</string>
+  <string name="tools_opt_left_right">बाएं | दाएं</string>
+  <string name="tools_opt_top_bottom">ऊपर / नीचे</string>
+  <string name="tools_opt_max_part_mb">हर हिस्से का अधिकतम साइज़ (MB)</string>
+  <string name="tools_opt_pages_blank_all">पेज (सभी के लिए खाली छोड़ें)</string>
+  <string name="tools_opt_pages_hint">उदा. 1, 3-5</string>
+  <string name="tools_opt_thin_lines">पेज के बीच पतली लाइनें</string>
+  <string name="tools_opt_password">पासवर्ड</string>
+  <string name="tools_opt_password_hint">पासवर्ड लिखें</string>
+
+  <string name="tools_section_n">सेक्शन %1$d</string>
+  <string name="tools_front_matter">शुरुआती हिस्सा</string>
+
+  <string name="tools_mark_highlight">हाइलाइट</string>
+  <string name="tools_mark_underline">अंडरलाइन</string>
+  <string name="tools_mark_strike">स्ट्राइक आउट</string>
+  <string name="tools_mark_stop_drawing">ड्रॉइंग बंद करें</string>
+  <string name="tools_mark_draw">ड्रॉ करें</string>
+  <string name="tools_mark_pen_colour">पेन का रंग</string>
+
+  <string name="tools_err_add_step">कम से कम एक स्टेप जोड़ें।</string>
+  <string name="tools_err_step_gone">इस वर्कफ़्लो का एक स्टेप अब उपलब्ध नहीं है। उसे हटाकर फिर से कोशिश करें।</string>
+  <string name="tools_err_open_scanner">स्कैन बटन से स्कैनर खोलें।</string>
+  <string name="tools_err_add_text_or_picture">पहले किसी पेज पर टेक्स्ट या फ़ोटो जोड़ें।</string>
+  <string name="tools_err_picture_gone">पेज %1$d पर जोड़ी गई एक फ़ोटो अब उपलब्ध नहीं है। उसे हटाकर फिर से जोड़ें।</string>
+  <string name="tools_err_redact_area">काला करने के लिए कम से कम एक एरिया पर खींचें।</string>
+  <string name="tools_err_enter_password">पासवर्ड लिखें।</string>
+  <string name="tools_err_already_password">इस PDF में पहले से पासवर्ड है।</string>
+  <string name="tools_err_pdf_locked">यह PDF पासवर्ड से सुरक्षित है। पहले इसे अनलॉक करें।</string>
+  <string name="tools_err_pdf_unreadable">यह PDF पढ़ी नहीं जा सकी। हो सकता है फ़ाइल खराब हो।</string>
+  <string name="tools_err_enter_ranges">पेज रेंज लिखें, उदा. 1-3, 5</string>
+  <string name="tools_err_range_outside">\"%1$s\" पेज 1–%2$d के बाहर है</string>
+  <string name="tools_err_enter_fit_size">MB में वह साइज़ लिखें जिसके अंदर फ़िट करना है।</string>
+  <string name="tools_err_enter_phrase">वह शब्द लिखें जिस पर बांटना है।</string>
+  <string name="tools_err_phrase_not_found">\"%1$s\" किसी भी पेज पर नहीं मिला। अगर यह स्कैन है, तो पहले इस पर स्कैन की PDF पर OCR चलाएं।</string>
+  <string name="tools_err_no_bookmarks">इस PDF में बांटने के लिए कोई बुकमार्क नहीं है।</string>
+  <string name="tools_err_need_two_pages">आधा बांटने के लिए कम से कम 2 पेज चाहिए।</string>
+  <string name="tools_err_enter_size_limit">MB में साइज़ की सीमा लिखें।</string>
+  <string name="tools_err_per_sheet">हर शीट पर 2, 4, 6, 9 या 16 पेज चुनें।</string>
+  <string name="tools_err_crop_choose">क्या रखना है यह चुनने के लिए किसी पेज का कोना अंदर खींचें, या ऑटो क्रॉप टैप करें।</string>
+  <string name="tools_err_crop_small">पेज %1$d पर क्रॉप बहुत छोटा है।</string>
+  <string name="tools_err_enter_watermark">वॉटरमार्क टेक्स्ट लिखें।</string>
+  <string name="tools_err_watermark_latin">वॉटरमार्क में सिर्फ़ लैटिन अक्षर, नंबर और आम चिह्न इस्तेमाल हो सकते हैं।</string>
+  <string name="tools_err_keep_one_page">कम से कम एक पेज रखें।</string>
+  <string name="tools_err_picture_unreadable">पेज %1$d की फ़ोटो पढ़ी नहीं जा सकी।</string>
+  <string name="tools_err_picture_type">पेज %1$d की फ़ोटो JPEG या PNG नहीं है। कोई दूसरी चुनें।</string>
+  <string name="tools_err_read_file">%1$s पढ़ा नहीं जा सका</string>
+  <string name="tools_err_ocr_has_text">इस PDF के हर पेज पर पहले से टेक्स्ट है। इसे व्यूअर में खोलें और कोई शब्द दबाकर रखें, ताकि उसे चुनकर कॉपी कर सकें।</string>
+  <string name="tools_err_ocr_none">पेज पर कोई टेक्स्ट नहीं पढ़ा जा सका। हो सकता है वे खाली हों, हाथ से लिखे हों, या बहुत धुंधले या छोटे हों।</string>
+</resources>

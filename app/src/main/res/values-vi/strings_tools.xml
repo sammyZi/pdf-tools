@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">Chụp</string>
+  <string name="tools_section_combine">Gộp &amp; tách</string>
+  <string name="tools_section_arrange">Sắp xếp trang</string>
+  <string name="tools_section_fill">Điền &amp; đánh dấu</string>
+  <string name="tools_section_protect">Bảo vệ &amp; thu nhỏ</string>
+  <string name="tools_section_automate">Tự động hóa</string>
+
+  <string name="tools_scan_title">Quét tài liệu</string>
+  <string name="tools_scan_desc">Dùng camera để quét bất kỳ tài liệu nào và xuất thành PDF, xử lý ngay trên điện thoại.</string>
+  <string name="tools_scan_cta">Tạo PDF</string>
+  <string name="tools_scan_doing">Đang tạo PDF</string>
+
+  <string name="tools_workflow_title">Trình tạo quy trình PDF</string>
+  <string name="tools_workflow_desc">Chọn một hoặc nhiều PDF, rồi nối các công cụ theo thứ tự — gộp, đóng hình mờ, nén, tách và nhiều hơn nữa, chỉ trong một lần.</string>
+  <string name="tools_workflow_cta">Chạy quy trình</string>
+  <string name="tools_workflow_doing">Đang chạy các bước</string>
+
+  <string name="tools_merge_title">Gộp PDF</string>
+  <string name="tools_merge_desc">Kết hợp nhiều PDF thành một tài liệu. Có thể sắp xếp lại tệp trước khi gộp.</string>
+  <string name="tools_merge_cta">Gộp PDF</string>
+  <string name="tools_merge_doing">Đang gộp</string>
+
+  <string name="tools_alternate_title">Trộn xen kẽ PDF</string>
+  <string name="tools_alternate_desc">Xen kẽ các trang của hai hoặc nhiều PDF, lần lượt mỗi tệp một trang.</string>
+  <string name="tools_alternate_cta">Trộn trang</string>
+  <string name="tools_alternate_doing">Đang xen kẽ trang</string>
+
+  <string name="tools_compress_title">Nén PDF</string>
+  <string name="tools_compress_desc">Thu nhỏ ảnh và bản quét trong PDF để tệp nhỏ đi đáng kể. Văn bản vẫn rõ nét.</string>
+  <string name="tools_compress_cta">Nén PDF</string>
+  <string name="tools_compress_doing">Đang nén lại ảnh</string>
+
+  <string name="tools_split_title">Tách PDF</string>
+  <string name="tools_split_desc">Tách PDF thành từng trang riêng hoặc trích xuất các khoảng trang cụ thể.</string>
+  <string name="tools_split_cta">Tách PDF</string>
+  <string name="tools_split_doing">Đang tách</string>
+
+  <string name="tools_split_text_title">Tách PDF theo văn bản</string>
+  <string name="tools_split_text_desc">Bắt đầu một tệp mới tại mỗi trang có chứa cụm từ bạn chọn.</string>
+  <string name="tools_split_text_cta">Tách theo văn bản</string>
+  <string name="tools_split_text_doing">Đang đọc từng trang</string>
+
+  <string name="tools_split_bookmarks_title">Tách PDF theo dấu trang</string>
+  <string name="tools_split_bookmarks_desc">Biến mỗi chương hoặc mục có dấu trang thành một tệp PDF riêng.</string>
+  <string name="tools_split_bookmarks_cta">Tách theo dấu trang</string>
+  <string name="tools_split_bookmarks_doing">Đang đọc dấu trang</string>
+
+  <string name="tools_split_half_title">Tách PDF làm đôi</string>
+  <string name="tools_split_half_desc">Cắt một PDF thành hai tệp, hoặc chia đôi mọi trang theo chiều giữa cho bản quét sách.</string>
+  <string name="tools_split_half_cta">Tách làm đôi</string>
+  <string name="tools_split_half_doing">Đang cắt trang</string>
+
+  <string name="tools_split_size_title">Tách PDF theo dung lượng</string>
+  <string name="tools_split_size_desc">Chia một PDF lớn thành các phần, mỗi phần đều dưới giới hạn dung lượng tệp.</string>
+  <string name="tools_split_size_cta">Tách theo dung lượng</string>
+  <string name="tools_split_size_doing">Đang tính kích thước các phần</string>
+
+  <string name="tools_organize_title">Sắp xếp trang</string>
+  <string name="tools_organize_desc">Xoay, xóa, sắp xếp lại hoặc đổi vị trí các trang PDF một cách dễ dàng.</string>
+  <string name="tools_organize_cta">Lưu trang</string>
+  <string name="tools_organize_doing">Đang lưu thứ tự trang</string>
+
+  <string name="tools_rotate_title">Xoay PDF</string>
+  <string name="tools_rotate_desc">Xoay từng trang riêng lẻ hoặc toàn bộ PDF — 90°, 180°, 270°.</string>
+  <string name="tools_rotate_cta">Xoay PDF</string>
+  <string name="tools_rotate_doing">Đang xoay</string>
+
+  <string name="tools_flip_title">Lật PDF</string>
+  <string name="tools_flip_desc">Lật gương mọi trang của PDF theo chiều ngang, chiều dọc hoặc cả hai.</string>
+  <string name="tools_flip_cta">Lật PDF</string>
+  <string name="tools_flip_doing">Đang lật trang</string>
+
+  <string name="tools_nup_title">Nhiều trang trên một tờ</string>
+  <string name="tools_nup_desc">Đặt 2, 4, 6, 9 hoặc 16 trang PDF lên một tờ để tiết kiệm giấy.</string>
+  <string name="tools_nup_cta">Sắp xếp lên tờ</string>
+  <string name="tools_nup_doing">Đang bố trí các tờ</string>
+
+  <string name="tools_crop_title">Cắt &amp; đổi kích thước</string>
+  <string name="tools_crop_desc">Tự động xén lề hoặc kéo các góc vào để chỉ giữ phần bạn muốn, hoặc đổi mọi trang về kích thước chuẩn (A4, Letter).</string>
+  <string name="tools_crop_cta">Áp dụng</string>
+  <string name="tools_crop_doing">Đang đổi kích thước trang</string>
+
+  <string name="tools_zip_title">PDF sang ZIP</string>
+  <string name="tools_zip_desc">Gom nhiều PDF thành một tệp lưu trữ ZIP nén.</string>
+  <string name="tools_zip_cta">Tạo ZIP</string>
+  <string name="tools_zip_doing">Đang nén ZIP</string>
+
+  <string name="tools_fill_sign_title">Điền &amp; ký</string>
+  <string name="tools_fill_sign_desc">Gõ trực tiếp lên biểu mẫu và thả ảnh chữ ký vào bất kỳ đâu trên bất kỳ trang nào — biểu mẫu thật hoặc bản quét của biểu mẫu.</string>
+  <string name="tools_fill_sign_cta">Áp dụng</string>
+  <string name="tools_fill_sign_doing">Đang ghi lên trang</string>
+
+  <string name="tools_watermark_title">Thêm hình mờ</string>
+  <string name="tools_watermark_desc">Đóng dấu chữ chéo như CONFIDENTIAL hoặc DRAFT lên mọi trang.</string>
+  <string name="tools_watermark_cta">Thêm hình mờ</string>
+  <string name="tools_watermark_doing">Đang đóng dấu mọi trang</string>
+
+  <string name="tools_page_numbers_title">Thêm số trang</string>
+  <string name="tools_page_numbers_desc">Đánh số mọi trang ở phía dưới, bên trái, giữa hoặc bên phải.</string>
+  <string name="tools_page_numbers_cta">Thêm số trang</string>
+  <string name="tools_page_numbers_doing">Đang đánh số trang</string>
+
+  <string name="tools_redact_title">Che PDF</string>
+  <string name="tools_redact_desc">Che đen tên, số hoặc bất cứ nội dung riêng tư nào vĩnh viễn, để không thể sao chép, tìm kiếm hay khôi phục.</string>
+  <string name="tools_redact_cta">Che PDF</string>
+  <string name="tools_redact_doing">Đang che đen</string>
+
+  <string name="tools_ocr_title">OCR PDF quét</string>
+  <string name="tools_ocr_desc">Đọc văn bản trong PDF quét và đặt lớp chữ vô hình lên các trang, để có thể tìm kiếm, chọn và sao chép. Chạy trên điện thoại của bạn.</string>
+  <string name="tools_ocr_cta">Làm cho có thể tìm kiếm</string>
+  <string name="tools_ocr_doing">Đang đọc từng trang</string>
+
+  <string name="tools_unlock_title">Xóa mật khẩu</string>
+  <string name="tools_unlock_desc">Lưu một bản sao của PDF bị khóa, mở được mà không cần mật khẩu và không có hạn chế nào.</string>
+  <string name="tools_unlock_cta">Xóa mật khẩu</string>
+  <string name="tools_unlock_doing">Đang mở khóa</string>
+
+  <string name="tools_metadata_title">Sửa chi tiết PDF</string>
+  <string name="tools_metadata_desc">Đổi tiêu đề, tác giả, chủ đề và từ khóa mà các ứng dụng khác và Drive hiển thị cho PDF.</string>
+  <string name="tools_metadata_cta">Lưu chi tiết</string>
+  <string name="tools_metadata_doing">Đang lưu chi tiết</string>
+
+  <string name="tools_password_title">Đặt mật khẩu</string>
+  <string name="tools_password_desc">Khóa PDF để yêu cầu mật khẩu trước khi mở.</string>
+  <string name="tools_password_cta">Đặt mật khẩu</string>
+  <string name="tools_password_doing">Đang mã hóa</string>
+
+  <string name="tools_step_resize_pages">Đổi kích thước trang</string>
+  <string name="tools_opt_compress_by">Nén theo</string>
+  <string name="tools_opt_level">Mức</string>
+  <string name="tools_opt_fit_size">Vừa với dung lượng</string>
+  <string name="tools_opt_compression_level">Mức nén</string>
+  <string name="tools_opt_light">Nhẹ</string>
+  <string name="tools_opt_balanced">Cân bằng</string>
+  <string name="tools_opt_strong">Mạnh</string>
+  <string name="tools_opt_fit_under_mb">Dưới dung lượng (MB)</string>
+  <string name="tools_opt_watermark_text">Nội dung hình mờ</string>
+  <string name="tools_opt_size">Cỡ</string>
+  <string name="tools_opt_small">Nhỏ</string>
+  <string name="tools_opt_medium">Vừa</string>
+  <string name="tools_opt_large">Lớn</string>
+  <string name="tools_opt_opacity">Độ mờ</string>
+  <string name="tools_opt_position">Vị trí</string>
+  <string name="tools_opt_left">Trái</string>
+  <string name="tools_opt_center">Giữa</string>
+  <string name="tools_opt_right">Phải</string>
+  <string name="tools_opt_format">Định dạng</string>
+  <string name="tools_opt_page_of_n">Trang 1 / N</string>
+  <string name="tools_opt_rotate_by">Xoay theo chiều kim đồng hồ</string>
+  <string name="tools_opt_mirror">Lật gương</string>
+  <string name="tools_opt_horizontal">Ngang</string>
+  <string name="tools_opt_vertical">Dọc</string>
+  <string name="tools_opt_both">Cả hai</string>
+  <string name="tools_opt_pages_per_sheet">Số trang mỗi tờ</string>
+  <string name="tools_opt_mode">Chế độ</string>
+  <string name="tools_opt_crop_pages">Cắt trang</string>
+  <string name="tools_opt_page_size">Kích thước trang</string>
+  <string name="tools_opt_reverse_later">Đảo ngược các tệp sau (mặt sau của bản quét hai mặt)</string>
+  <string name="tools_opt_split_into">Tách thành</string>
+  <string name="tools_opt_every_page">Mọi trang</string>
+  <string name="tools_opt_custom_ranges">Khoảng tùy chọn</string>
+  <string name="tools_opt_page_ranges">Khoảng trang — mỗi khoảng một tệp</string>
+  <string name="tools_opt_phrase">Bắt đầu tệp mới tại các trang có chứa</string>
+  <string name="tools_opt_phrase_hint">ví dụ: Invoice No.</string>
+  <string name="tools_opt_how_to_split">Cách tách</string>
+  <string name="tools_opt_two_files">Hai tệp</string>
+  <string name="tools_opt_left_right">Trái | Phải</string>
+  <string name="tools_opt_top_bottom">Trên / Dưới</string>
+  <string name="tools_opt_max_part_mb">Dung lượng tối đa mỗi phần (MB)</string>
+  <string name="tools_opt_pages_blank_all">Trang (để trống để lấy tất cả)</string>
+  <string name="tools_opt_pages_hint">ví dụ: 1, 3-5</string>
+  <string name="tools_opt_thin_lines">Đường kẻ mảnh giữa các trang</string>
+  <string name="tools_opt_password">Mật khẩu</string>
+  <string name="tools_opt_password_hint">Gõ mật khẩu</string>
+
+  <string name="tools_section_n">Phần %1$d</string>
+  <string name="tools_front_matter">Phần mở đầu</string>
+
+  <string name="tools_mark_highlight">Tô sáng</string>
+  <string name="tools_mark_underline">Gạch chân</string>
+  <string name="tools_mark_strike">Gạch ngang</string>
+  <string name="tools_mark_stop_drawing">Dừng vẽ</string>
+  <string name="tools_mark_draw">Vẽ</string>
+  <string name="tools_mark_pen_colour">Màu bút</string>
+
+  <string name="tools_err_add_step">Thêm ít nhất một bước.</string>
+  <string name="tools_err_step_gone">Một bước trong quy trình này không còn khả dụng. Hãy gỡ bước đó và thử lại.</string>
+  <string name="tools_err_open_scanner">Mở máy quét bằng nút Quét.</string>
+  <string name="tools_err_add_text_or_picture">Hãy thêm văn bản hoặc hình ảnh vào trang trước.</string>
+  <string name="tools_err_picture_gone">Hình ảnh bạn thêm ở trang %1$d không còn khả dụng. Hãy gỡ và thêm lại.</string>
+  <string name="tools_err_redact_area">Kéo qua ít nhất một vùng để che đen.</string>
+  <string name="tools_err_enter_password">Hãy nhập mật khẩu.</string>
+  <string name="tools_err_already_password">PDF này đã có mật khẩu.</string>
+  <string name="tools_err_pdf_locked">PDF này được bảo vệ bằng mật khẩu. Hãy mở khóa trước.</string>
+  <string name="tools_err_pdf_unreadable">Không thể đọc PDF này. Tệp có thể bị hỏng.</string>
+  <string name="tools_err_enter_ranges">Nhập khoảng trang, ví dụ 1-3, 5</string>
+  <string name="tools_err_range_outside">\"%1$s\" nằm ngoài các trang 1–%2$d</string>
+  <string name="tools_err_enter_fit_size">Nhập dung lượng cần vừa, tính bằng MB.</string>
+  <string name="tools_err_enter_phrase">Nhập cụm từ để tách tại đó.</string>
+  <string name="tools_err_phrase_not_found">Không tìm thấy \"%1$s\" trên bất kỳ trang nào. Nếu đây là bản quét, hãy chạy OCR PDF quét trước.</string>
+  <string name="tools_err_no_bookmarks">PDF này không có dấu trang để tách.</string>
+  <string name="tools_err_need_two_pages">Cần ít nhất 2 trang để tách làm đôi.</string>
+  <string name="tools_err_enter_size_limit">Nhập giới hạn dung lượng tính bằng MB.</string>
+  <string name="tools_err_per_sheet">Chọn 2, 4, 6, 9 hoặc 16 trang mỗi tờ.</string>
+  <string name="tools_err_crop_choose">Kéo các góc của một trang vào, hoặc chạm Cắt tự động, để chọn phần giữ lại.</string>
+  <string name="tools_err_crop_small">Vùng cắt ở trang %1$d quá nhỏ.</string>
+  <string name="tools_err_enter_watermark">Nhập nội dung hình mờ.</string>
+  <string name="tools_err_watermark_latin">Hình mờ chỉ có thể dùng chữ Latin, số và ký hiệu thông dụng.</string>
+  <string name="tools_err_keep_one_page">Giữ lại ít nhất một trang.</string>
+  <string name="tools_err_picture_unreadable">Không thể đọc hình ảnh ở trang %1$d.</string>
+  <string name="tools_err_picture_type">Hình ảnh ở trang %1$d không phải JPEG hoặc PNG. Hãy chọn ảnh khác.</string>
+  <string name="tools_err_read_file">Không thể đọc %1$s</string>
+  <string name="tools_err_ocr_has_text">PDF này đã có văn bản trên mọi trang. Hãy mở trong trình xem và nhấn giữ một từ để chọn và sao chép.</string>
+  <string name="tools_err_ocr_none">Không đọc được văn bản nào trên các trang. Có thể chúng trống, viết tay, hoặc quá mờ hay quá nhỏ để đọc.</string>
+</resources>

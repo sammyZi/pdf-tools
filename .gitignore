@@ -9,9 +9,11 @@ local.properties
 *.iml
 .idea/
 .DS_Store
+.claude/
 
 # Signing keys and secrets (the upload key lives in ~/.gradle/gradle.properties, never here)
 *.jks
+*.keystore
 *.p12
 *.pem
 *.key

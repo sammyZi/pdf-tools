@@ -136,6 +136,7 @@ object I {
   const val shieldCheckOutline = 0xF0CC8
   const val swapHorizontal = 0xF04E1
   const val sync = 0xF04E6
+  const val translate = 0xF05CA
   const val trashCanOutline = 0xF0A7A
   const val tuneVariant = 0xF1542
   const val undo = 0xF054C

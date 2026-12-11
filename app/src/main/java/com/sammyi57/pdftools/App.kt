@@ -61,6 +61,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import dev.chrisbanes.haze.HazeState
@@ -277,10 +279,10 @@ private fun MainShell() {
     }
   }
   // Shown back on the tabs rather than over a tool, so it never interrupts the job that triggered it.
-  if (Star.ask) AppDialog({ Star.ask = false }, "Enjoying PDF Tools?", "You've made 5 PDFs with it. It's free and open source, and a star on GitHub helps other people find it.") {
+  if (Star.ask) AppDialog({ Star.ask = false }, stringResource(R.string.app_star_title), stringResource(R.string.app_star_message)) {
     Column(Modifier.padding(top = 18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-      Btn("Star on GitHub", Modifier.fillMaxWidth(), I.starOutline) { Star.ask = false; openUrl(Star.REPO) }
-      Btn("Not now", Modifier.fillMaxWidth(), kind = BtnKind.Secondary) { Star.ask = false }
+      Btn(stringResource(R.string.app_star_action), Modifier.fillMaxWidth(), I.starOutline) { Star.ask = false; openUrl(Star.REPO) }
+      Btn(stringResource(R.string.app_not_now), Modifier.fillMaxWidth(), kind = BtnKind.Secondary) { Star.ask = false }
     }
   }
 }
@@ -292,22 +294,22 @@ private fun ResumeBar(tool: Tool, files: Int) {
   val shape = RoundedCornerShape(Radius.card)
   var confirming by remember { mutableStateOf(false) }
   if (confirming) ConfirmDialog(
-    "Discard ${tool.title}?", "The ${plural(files, "file")} you picked and the options you set will be cleared. Your files themselves aren't touched.",
-    "Discard", danger = true, onDismiss = { confirming = false },
+    stringResource(R.string.app_resume_discard_title, tool.title), pluralStringResource(R.plurals.app_resume_discard_message, files, files),
+    stringResource(R.string.app_discard), danger = true, onDismiss = { confirming = false },
   ) { Drafts.set(null) }
   Row(
     Modifier.padding(horizontal = 14.dp).padding(bottom = 10.dp).fillMaxWidth().shadow(10.dp, shape)
-      .tap(shape = shape, scaleTo = 0.98f, label = "Continue ${tool.title}") { nav.tool(tool.id, resume = true) }
+      .tap(shape = shape, scaleTo = 0.98f, label = stringResource(R.string.app_resume_continue, tool.title)) { nav.tool(tool.id, resume = true) }
       .background(c.surface, shape).border(0.6.dp, c.lineStrong, shape).padding(8.dp),
     verticalAlignment = Alignment.CenterVertically,
   ) {
     ArtTile(tool.id, 42.dp)
     Column(Modifier.weight(1f).padding(horizontal = 10.dp)) {
       T(tool.title, Type.bold, maxLines = 1)
-      T("Still open · ${plural(files, "file")}", Type.small.copy(fontSize = Type.small.fontSize * 0.93f), c.sub, maxLines = 1)
+      T(pluralStringResource(R.plurals.app_resume_still_open, files, files), Type.small.copy(fontSize = Type.small.fontSize * 0.93f), c.sub, maxLines = 1)
     }
-    T("Discard", Type.label, c.sub, Modifier.tap(scaleTo = 0.9f) { confirming = true }.padding(horizontal = 10.dp, vertical = 8.dp))
-    Box(Modifier.background(c.ink, CircleShape).padding(horizontal = 14.dp, vertical = 8.dp)) { T("Open", Type.label, c.onInk) }
+    T(stringResource(R.string.app_discard), Type.label, c.sub, Modifier.tap(scaleTo = 0.9f) { confirming = true }.padding(horizontal = 10.dp, vertical = 8.dp))
+    Box(Modifier.background(c.ink, CircleShape).padding(horizontal = 14.dp, vertical = 8.dp)) { T(stringResource(R.string.app_open), Type.label, c.onInk) }
   }
 }
 
@@ -317,7 +319,10 @@ private fun ResumeBar(tool: Tool, files: Int) {
 private fun NavPill(haze: HazeState) {
   val nav = LocalNav.current
   val slots = listOf<Pair<Tab?, Int>>(Tab.Tools to I.viewGridOutline, null to I.cameraPlusOutline, Tab.Files to I.folderOutline, Tab.Settings to I.cogOutline)
-  val labels = listOf("Tools", "Scan a document", "Files", "Settings")
+  val labels = listOf(
+    stringResource(R.string.app_nav_tools), stringResource(R.string.app_nav_scan),
+    stringResource(R.string.app_nav_files), stringResource(R.string.app_nav_settings),
+  )
   val pill = CircleShape
   val glass = c.panel
   // Black Cherry glass: enough colour to read over warm paper, see-through enough to show the blur.
@@ -398,7 +403,7 @@ fun DarkSurfaceBars() {
 @Composable
 fun BackBar(label: String, onBack: () -> Unit) {
   Row(
-    Modifier.padding(top = 4.dp, bottom = 10.dp).offset(x = (-8).dp).tap(shape = CircleShape, scaleTo = 0.94f, label = "Back", onClick = onBack)
+    Modifier.padding(top = 4.dp, bottom = 10.dp).offset(x = (-8).dp).tap(shape = CircleShape, scaleTo = 0.94f, label = stringResource(R.string.app_back), onClick = onBack)
       .padding(vertical = 6.dp, horizontal = 4.dp),
     verticalAlignment = Alignment.CenterVertically,
   ) {

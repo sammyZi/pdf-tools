@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">ファイル</string>
+  <string name="files_all_files">すべてのファイル</string>
+  <string name="files_in_drive">Google Drive 内</string>
+  <string name="files_sub_drive">Google Drive と同期中</string>
+  <string name="files_sub_phone">この端末内のすべての PDF</string>
+  <string name="files_place_saved">保存済み</string>
+  <string name="files_place_phone">端末</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">ファイルを検索…</string>
+  <string name="files_search_phone">この端末内の PDF を検索…</string>
+  <string name="files_folders">フォルダ</string>
+  <string name="files_folders_n">フォルダ · %1$d</string>
+  <string name="files_outside_folder">フォルダの外に保存したファイルはここに表示されます。</string>
+  <string name="files_folder_empty">このフォルダは空です</string>
+  <string name="files_no_files_yet">まだファイルがありません</string>
+  <string name="files_folder_empty_hint">このフォルダにファイルを移動するか、新しい PDF を作成してください。</string>
+  <string name="files_no_files_hint">結合、分割、圧縮、スキャンした PDF はここに保存され、後から再び共有できます。</string>
+  <string name="files_back_to_all">すべてのファイルに戻る</string>
+  <string name="files_create_folder">フォルダを作成</string>
+  <string name="files_scan_document">書類をスキャン</string>
+  <string name="files_browse_tools">ツールを見る</string>
+  <string name="files_no_match">「%1$s」に一致するファイルはありません。</string>
+
+  <string name="files_filter_all">すべて</string>
+  <string name="files_filter_recent">最近</string>
+  <string name="files_filter_on_phone">この端末</string>
+  <string name="files_filter_drive_only">Drive のみ</string>
+  <string name="files_filter_large">5 MB 以上</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">一致するファイルはありません</string>
+  <string name="files_sub_empty_folder">空のフォルダ</string>
+  <string name="files_sub_across">%2$s に %1$s · この端末に %3$s</string>
+  <string name="files_sub_on_phone">%1$s · この端末に %2$s</string>
+  <plurals name="files_n_files">
+    <item quantity="other">%d 件のファイル</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="other">%d 個のフォルダ</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="other">%d 件の PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="other">%d 件の PDF が見つかりました</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="other">%d 件の PDF を選択中</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="other">%d 件のファイルを選択中</item>
+  </plurals>
+
+  <string name="files_more">その他</string>
+  <string name="files_edit_scan">スキャンを編集</string>
+  <string name="files_share">共有</string>
+  <string name="files_save_word">Word 文書として保存</string>
+  <string name="files_save_jpeg">JPEG として保存</string>
+  <string name="files_rename">名前を変更</string>
+  <string name="files_move_to_folder">フォルダに移動</string>
+  <string name="files_delete">削除</string>
+  <string name="files_cancel">キャンセル</string>
+  <string name="files_ok">OK</string>
+  <string name="files_save">保存</string>
+  <string name="files_create">作成</string>
+  <string name="files_new_folder_title">新しいフォルダ</string>
+  <string name="files_new_folder_msg">フォルダの名前を入力</string>
+  <string name="files_folder_name">フォルダ名</string>
+  <string name="files_file_name">ファイル名</string>
+  <string name="files_rename_file_title">ファイル名を変更</string>
+  <string name="files_rename_folder_title">フォルダ名を変更</string>
+  <string name="files_rename_quoted">「%1$s」の名前を変更</string>
+  <string name="files_delete_file_q">このファイルを削除しますか？</string>
+  <string name="files_delete_file_msg">「%1$s」はこの端末から削除されます。共有済みのコピーには影響しません。</string>
+  <string name="files_delete_folder_q">フォルダを削除しますか？</string>
+  <string name="files_folder_and_files">「%1$s」と中の %2$s</string>
+  <string name="files_delete_folder_msg">「%1$s」と中の %2$s を完全に削除します。</string>
+  <string name="files_delete_folder_msg_empty">「%1$s」と中のすべてのファイルを完全に削除します。</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="other">%1$s は Google Drive にもあります。</item>
+  </plurals>
+  <string name="files_delete_phone_only">この端末からのみ削除</string>
+  <string name="files_delete_phone_and_drive">端末と Drive から削除</string>
+  <string name="files_delete_explain">「この端末からのみ削除」では Drive のコピーが残ります。「ファイル → Google Drive」から再ダウンロードできます。「端末と Drive から削除」では、Drive のコピーが 30 日間 Drive のゴミ箱に移動します。</string>
+  <string name="files_move_file">ファイルを移動</string>
+  <string name="files_move_root">すべてのファイル（ルート）</string>
+  <string name="files_move_out">このフォルダから移動</string>
+  <string name="files_no_folders">フォルダがまだありません。まずフォルダを作成してファイルを整理してください。</string>
+  <string name="files_new_folder_card">新しいフォルダ</string>
+  <string name="files_open_folder">%1$s を開く</string>
+
+  <string name="files_export_failed">この PDF を変換できませんでした</string>
+  <string name="files_export_failed_hint">パスワードで保護されているか、破損している可能性があります。</string>
+  <string name="files_saving_word">Word 文書として保存中…</string>
+  <string name="files_saving_jpeg">JPEG として保存中…</string>
+  <string name="files_saving_hint">全ページをこの端末内で変換しています。</string>
+  <string name="files_word_saved">Word 文書を保存しました</string>
+  <string name="files_jpegs_saved">JPEG を保存しました</string>
+  <string name="files_jpeg_saved">JPEG を保存しました</string>
+  <string name="files_saved_sub">%1$s · %2$s · ファイル内</string>
+  <string name="files_open">開く</string>
+  <string name="files_open_word_sub">Word またはドキュメントアプリで開く</string>
+  <string name="files_open_zip_sub">ページごとに 1 つの JPEG を含む ZIP</string>
+  <string name="files_open_jpeg_sub">ギャラリーまたは写真アプリで開く</string>
+  <string name="files_save_device">端末に保存</string>
+  <string name="files_save_device_sub">ダウンロードなどのフォルダを選択</string>
+  <string name="files_saved_to">%1$s に保存しました</string>
+  <string name="files_save_drive">Google Drive に保存</string>
+  <string name="files_save_drive_sub">PDF Tools フォルダ · %1$s</string>
+  <string name="files_save_drive_off">先に設定で Drive の同期をオンにしてください</string>
+  <string name="files_uploaded_drive">Drive の PDF Tools にアップロードしました</string>
+  <string name="files_share_sub">アプリや連絡先に送る</string>
+  <string name="files_something_wrong">問題が発生しました。</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Google Drive の同期はオフです</string>
+  <string name="files_drive_off_hint">オンにすると、この端末と自分の Google Drive で PDF とフォルダの状態を揃えられます。</string>
+  <string name="files_turn_on_settings">設定でオンにする</string>
+  <string name="files_cancel_selection">選択を解除</string>
+  <string name="files_to_download">ダウンロード対象 %1$s</string>
+  <string name="files_to_download_some">ダウンロード対象 %1$s · %2$d 件は端末にあり</string>
+  <string name="files_already_on_phone">この端末にあります</string>
+  <string name="files_download">ダウンロード</string>
+  <string name="files_downloading">ダウンロード中…</string>
+  <string name="files_downloading_n">%2$d 件中 %1$d 件をダウンロード中…</string>
+  <string name="files_syncing">同期中…</string>
+  <string name="files_sync_now">今すぐ同期</string>
+  <string name="files_deselect">選択解除</string>
+  <string name="files_select_all">すべて選択</string>
+  <string name="files_none_here">ここに %1$s のファイルはありません。</string>
+  <string name="files_drive_no_match">「%1$s」に一致する Drive のファイルはありません。</string>
+  <string name="files_drive_folder_empty">このフォルダには Drive の PDF がまだありません。</string>
+  <string name="files_drive_empty">Drive フォルダにまだ PDF がありません。</string>
+  <string name="files_download_all">すべてダウンロード</string>
+  <string name="files_renamed_in_drive">Drive とこの端末の両方で名前を変更しました。</string>
+  <string name="files_delete_drive_folder_msg">「%1$s」と中の %2$s は 30 日間 Drive のゴミ箱に移動し、この端末からも削除されます。</string>
+  <string name="files_hint_selecting">ファイルをタップして追加・削除します。</string>
+  <string name="files_hint_hold">ファイルを長押しすると複数選択できます。</string>
+
+  <string name="files_getting_from_drive">Drive から「%1$s」を取得中…</string>
+  <string name="files_back">戻る</string>
+  <string name="files_close">閉じる</string>
+  <string name="files_select_pdfs">PDF を選択</string>
+  <string name="files_select_pdf">PDF を 1 つ選択</string>
+  <string name="files_search_in_app">アプリ内のファイルを検索</string>
+  <string name="files_pick_sub_drive">Google Drive · PDF Tools フォルダ</string>
+  <string name="files_pick_sub_app">アプリのファイル · 保存したドキュメント</string>
+  <string name="files_this_phone">この端末</string>
+  <string name="files_search_drive_pdfs">Drive の PDF を検索…</string>
+  <string name="files_search_saved_pdfs">保存した PDF を検索…</string>
+  <string name="files_browse_storage">端末のストレージを参照</string>
+  <string name="files_browse_storage_sub">ダウンロード、ドキュメント、その他のフォルダ</string>
+  <string name="files_in_root">ルートのファイル</string>
+  <string name="files_all_saved_pdfs">保存したすべての PDF</string>
+  <string name="files_deselect_all">すべて選択解除</string>
+  <string name="files_no_matching_pdfs">一致する PDF はありません</string>
+  <string name="files_no_saved_pdfs">保存した PDF が見つかりません</string>
+  <string name="files_pdfs_none_match">「%1$s」に一致する PDF ファイルは見つかりませんでした。</string>
+  <string name="files_pdfs_will_appear_folder">このフォルダに保存または移動した PDF がここに表示されます。</string>
+  <string name="files_pdfs_will_appear_drive">Google Drive の PDF Tools フォルダにある PDF がここに表示されます。</string>
+  <string name="files_pdfs_will_appear">ツールから保存した PDF がここに表示されます。</string>
+  <string name="files_none_selected">未選択</string>
+  <string name="files_clear_all">すべてクリア</string>
+  <string name="files_add_n">追加 (%1$d)</string>
+
+  <string name="files_phone_title">この端末のすべての PDF を表示</string>
+  <string name="files_phone_legacy">端末のファイルから PDF を選ぶと、ここで直接開きます。</string>
+  <string name="files_phone_allow_hint">ファイルへのアクセスを一度許可すると、この端末のすべての PDF（ダウンロード、WhatsApp、ドキュメントなど）がここに表示され、検索できます。データが端末の外に出ることはありません。</string>
+  <string name="files_browse_pdf">PDF を探す</string>
+  <string name="files_allow_access">アクセスを許可</string>
+  <string name="files_looking">PDF を探しています…</string>
+  <string name="files_phone_none">この端末に PDF が見つかりません。</string>
+  <string name="files_phone_no_match">「%1$s」に一致する PDF はありません。</string>
+  <string name="files_scanning">スキャン中…</string>
+  <string name="files_rescan">再スキャン</string>
+  <string name="files_showing_newest">新しい方から %1$d / %2$d 件を表示しています。検索で絞り込めます。</string>
+
+  <string name="files_cant_save_there">そこには保存できませんでした。別のフォルダを選んでください。</string>
+  <string name="files_your_folder">あなたのフォルダ</string>
+
+  <string name="files_err_signin_expired">Google のサインインの有効期限が切れました。設定で同期をオフにしてから、もう一度オンにしてください。</string>
+  <string name="files_err_rate_limit">Google Drive で現在リクエストが制限されています。同期は後で再試行されます。</string>
+  <string name="files_err_drive">Google Drive で問題が発生しました（エラー %1$d）。同期は後で再試行されます。</string>
+  <string name="files_err_offline">Google Drive に接続できません。接続を確認してください。ファイルを開くか保存すると、同期を再試行します。</string>
+  <string name="files_err_sync_off">Google Drive の同期はオフです。</string>
+  <string name="files_err_bad_folder_name">その名前はフォルダに使用できません。</string>
+  <string name="files_err_folder_exists">「%1$s」という名前のフォルダはすでにあります。</string>
+  <string name="files_err_folder_gone">このフォルダはもう Drive にありません。</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="other">Drive から %d 件の PDF が見つからないため、この端末に残しました。Drive のゴミ箱から復元するか、ここで削除して同期を完了してください。</item>
+  </plurals>
+
+  <string name="files_signin_failed">Google へのサインインに失敗しました。</string>
+  <string name="files_signin_cancelled">Google へのサインインはキャンセルされました。</string>
+  <string name="files_no_account">アカウントが選択されていません。</string>
+  <string name="files_needs_consent">%1$s の Google Drive へのアクセスを再度許可する必要があります。</string>
+  <string name="files_signin_not_setup">このアプリのビルドでは Google サインインが設定されていません。Google Cloud で、このパッケージ名と署名の SHA-1 を使った Android OAuth クライアントを追加してください。</string>
+</resources>

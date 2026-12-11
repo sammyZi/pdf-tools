@@ -35,6 +35,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.style.TextAlign
@@ -47,62 +48,19 @@ import kotlinx.coroutines.delay
 // The contact address shown in the privacy policy (and on its web page, built from this file by scripts/build_policy_page.py).
 private const val CONTACT = "bhingesamarth@gmail.com"
 
-private val POINTS = listOf(
-  I.cellphoneLock to "Every tool runs on this phone",
-  I.accountOffOutline to "No account, no tracking, no ads",
-  I.googleDrive to "Google Drive backup is optional",
-  I.wifiOff to "Works with no connection",
+@Composable
+private fun points() = listOf(
+  I.cellphoneLock to stringResource(R.string.app_consent_point_local),
+  I.accountOffOutline to stringResource(R.string.app_consent_point_private),
+  I.googleDrive to stringResource(R.string.app_consent_point_drive),
+  I.wifiOff to stringResource(R.string.app_consent_point_offline),
 )
 
-private val PRIVACY = """1. What we collect
-Nothing. PDF Tools has no accounts, no analytics, no advertising and no crash reporting. We do not collect, receive or store your documents, your name, your email address or any identifier.
-
-2. Where your files live
-Every tool runs entirely on this device. Saved PDFs are kept in the app's own private storage, which other apps cannot read. They are never sent to us, because there is nowhere to send them to.
-
-3. Google Drive backup
-Off unless you turn it on. When you do, the app signs in to the Google account you choose and copies your saved PDFs to your own Google Drive. Those files travel from this phone to Google directly. You can disconnect at any time in Settings, which revokes the app's access to your account. What Google does with files in your Drive is covered by Google's own privacy policy.
-
-4. Permissions
-Camera is used only while you are scanning a document. Photos is used only when you pick an image to turn into a PDF or to place a signature. Neither is used in the background, and the app asks the first time it needs each one.
-
-5. Reading text from scans
-Making a scanned PDF searchable uses a text recognition model built into the app. The page images and the text read from them never leave the device, and it needs no connection.
-
-6. Update check
-When the app opens, it asks GitHub's public API once whether a newer version has been published. The request carries no account, file or identifier; GitHub sees it like any website visit, under GitHub's own privacy statement. Without a connection the check is simply skipped.
-
-7. Children
-The app is not directed at children under 13, and collects no data from anyone of any age.
-
-8. Changes
-If this policy changes in a way that matters, the app will show it to you again before you carry on.
-
-9. Contact
-Questions about this policy: $CONTACT"""
-
-private val TERMS = """1. The app
-PDF Tools is provided free of charge, as is, for use on your own device.
-
-2. Your files are your responsibility
-The app changes documents you choose, and some changes cannot be undone: redaction removes content for good, a password locks a file, cropping discards part of a page. Keep your own copy of anything you cannot afford to lose. We have no copy and cannot recover one for you.
-
-3. Acceptable use
-Do not use the app to alter documents in order to deceive anyone, to forge a signature, or for anything unlawful where you live. Placing a signature image on a document is not a statement about that document's legal standing — whether a signed PDF binds anyone depends on your local law and on the parties involved.
-
-4. No warranty
-The app comes with no warranty of any kind. Page detection, text recognition and compression are approximate by their nature, and any tool may contain errors. Check the result before you rely on it.
-
-5. Limitation of liability
-So far as the law allows, we are not liable for lost data, lost profits, or any indirect or consequential loss arising from your use of the app.
-
-6. Third-party services
-Google Drive backup is optional and is governed by Google's own terms of service.
-
-7. Changes
-If these terms change, the app will ask you to accept them again. Continuing to use it means you accept the version shown."""
-
-private val DOCS = mapOf("privacy" to ("Privacy Policy" to PRIVACY), "terms" to ("Terms & Conditions" to TERMS))
+// The policy and terms are long single resources (title, body); the body carries the contact address for the policy.
+@Composable
+private fun docText(key: String): Pair<String, String> =
+  if (key == "terms") stringResource(R.string.app_consent_terms_conditions) to stringResource(R.string.app_consent_terms_text)
+  else stringResource(R.string.app_consent_privacy_policy) to stringResource(R.string.app_consent_privacy_text, CONTACT)
 
 /** First launch: a short tour, then the terms. Reading the terms again from Settings goes straight to them. */
 @Composable
@@ -122,7 +80,7 @@ private fun ConsentBody(onAccept: (() -> Unit)?, onClose: (() -> Unit)?) {
     Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding()) {
       if (onClose != null) {
         Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp), horizontalArrangement = Arrangement.End) {
-          IconBtn(I.close, 24.dp, label = "Close", onClick = onClose)
+          IconBtn(I.close, 24.dp, label = stringResource(R.string.app_close), onClick = onClose)
         }
       }
       Column(
@@ -137,9 +95,9 @@ private fun ConsentBody(onAccept: (() -> Unit)?, onClose: (() -> Unit)?) {
           contentAlignment = Alignment.Center,
         ) { Icon(I.filePdfBox, 46.dp, Color.White) }
         T("PDF Tools", Type.largeTitle, modifier = Modifier.padding(top = 18.dp))
-        T("Your documents never leave this phone.", Type.body, c.sub, Modifier.padding(top = 4.dp), align = TextAlign.Center)
+        T(stringResource(R.string.app_consent_tagline), Type.body, c.sub, Modifier.padding(top = 4.dp), align = TextAlign.Center)
         Column(Modifier.fillMaxWidth().padding(top = 30.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-          POINTS.forEachIndexed { i, (glyph, label) -> Stagger(i) { Row(verticalAlignment = Alignment.CenterVertically) {
+          points().forEachIndexed { i, (glyph, label) -> Stagger(i) { Row(verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(34.dp).background(c.sunken, RoundedCornerShape(Radius.tile)), contentAlignment = Alignment.Center) { Icon(glyph, 18.dp, c.sub) }
             Spacer(Modifier.size(12.dp))
             T(label, Type.body.copy(fontSize = Type.body.fontSize * 0.97f))
@@ -148,26 +106,26 @@ private fun ConsentBody(onAccept: (() -> Unit)?, onClose: (() -> Unit)?) {
       }
       Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 8.dp)) {
         if (onAccept != null) {
-          Tick(privacy, "I have read the", "Privacy Policy", { privacy = !privacy }) { doc = "privacy" }
-          Tick(terms, "I agree to the", "Terms & Conditions", { terms = !terms }) { doc = "terms" }
-          Btn("Continue", Modifier.fillMaxWidth().padding(top = 14.dp), enabled = privacy && terms, onClick = onAccept)
+          Tick(privacy, stringResource(R.string.app_consent_read), stringResource(R.string.app_consent_privacy_policy), { privacy = !privacy }) { doc = "privacy" }
+          Tick(terms, stringResource(R.string.app_consent_agree), stringResource(R.string.app_consent_terms_conditions), { terms = !terms }) { doc = "terms" }
+          Btn(stringResource(R.string.app_continue), Modifier.fillMaxWidth().padding(top = 14.dp), enabled = privacy && terms, onClick = onAccept)
         } else {
-          T("Privacy Policy", Type.item, c.accent, Modifier.tap { doc = "privacy" }.padding(vertical = 11.dp))
-          T("Terms & Conditions", Type.item, c.accent, Modifier.tap { doc = "terms" }.padding(vertical = 11.dp))
+          T(stringResource(R.string.app_consent_privacy_policy), Type.item, c.accent, Modifier.tap { doc = "privacy" }.padding(vertical = 11.dp))
+          T(stringResource(R.string.app_consent_terms_conditions), Type.item, c.accent, Modifier.tap { doc = "terms" }.padding(vertical = 11.dp))
         }
-        T("Last updated ${Terms.UPDATED}", Type.small, c.faint, Modifier.fillMaxWidth().padding(top = 14.dp), align = TextAlign.Center)
+        T(stringResource(R.string.app_consent_updated, Terms.UPDATED), Type.small, c.faint, Modifier.fillMaxWidth().padding(top = 14.dp), align = TextAlign.Center)
       }
     }
 
     AnimatedVisibility(doc != null, enter = slideInVertically(tween(380)) { it }, exit = slideOutVertically(tween(300)) { it }) {
       val shown = remember { mutableStateOf(doc) }
       if (doc != null) shown.value = doc
-      val (title, body) = DOCS.getValue(shown.value ?: "privacy")
+      val (title, body) = docText(shown.value ?: "privacy")
       BackHandler { doc = null }
       Column(Modifier.fillMaxSize().background(c.bg).statusBarsPadding().navigationBarsPadding()) {
         Row(Modifier.fillMaxWidth().height(56.dp).padding(start = 20.dp, end = 12.dp), verticalAlignment = Alignment.CenterVertically) {
           T(title, Type.title.copy(fontSize = Type.title.fontSize * 0.75f), modifier = Modifier.weight(1f))
-          IconBtn(I.close, 24.dp, label = "Close") { doc = null }
+          IconBtn(I.close, 24.dp, label = stringResource(R.string.app_close)) { doc = null }
         }
         T(body, Type.small.copy(fontSize = Type.small.fontSize * 1.07f, lineHeight = Type.small.lineHeight * 1.15f), c.sub,
           Modifier.verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(bottom = 40.dp))

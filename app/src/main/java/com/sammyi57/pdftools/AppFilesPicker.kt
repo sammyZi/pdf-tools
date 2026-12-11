@@ -26,6 +26,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
@@ -87,7 +89,7 @@ fun AppFilesPicker(multi: Boolean, already: List<String>, onClose: () -> Unit, o
         for (p in list) {
           val f = byId[p.path]
           if (f == null) { out.add(p); continue }
-          busy = "Getting “${stem(f.name)}” from Drive…"
+          busy = str(R.string.files_getting_from_drive, stem(f.name))
           out.add(Backup.fetch(f))
         }
         busy = ""
@@ -105,28 +107,28 @@ fun AppFilesPicker(multi: Boolean, already: List<String>, onClose: () -> Unit, o
     Column(Modifier.fillMaxSize()) {
       Column(Modifier.background(c.surface).statusBarsPadding()) {
         Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-          if (folder != null && needle.isEmpty()) IconBtn(I.arrowLeft, 24.dp, label = "Back") { folder = null }
+          if (folder != null && needle.isEmpty()) IconBtn(I.arrowLeft, 24.dp, label = stringResource(R.string.files_back)) { folder = null }
           else Box(Modifier.size(40.dp).background(c.accentSoft, RoundedCornerShape(Radius.control)), contentAlignment = Alignment.Center) { Icon(I.folderOutline, 24.dp, c.accent) }
           Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
-            T(if (multi) "Select PDFs" else "Select a PDF", Type.title.copy(fontSize = Type.title.fontSize * 0.72f))
+            T(if (multi) stringResource(R.string.files_select_pdfs) else stringResource(R.string.files_select_pdf), Type.title.copy(fontSize = Type.title.fontSize * 0.72f))
             T(
               when {
-                needle.isNotEmpty() -> "Search in App Files"
+                needle.isNotEmpty() -> stringResource(R.string.files_search_in_app)
                 folder != null -> folder!!
-                onDrive -> "Google Drive · PDF Tools folder"
-                else -> "App Files · Saved documents"
+                onDrive -> stringResource(R.string.files_pick_sub_drive)
+                else -> stringResource(R.string.files_pick_sub_app)
               },
               Type.small, c.sub, maxLines = 1,
             )
           }
-          IconBtn(I.close, 22.dp, label = "Close", onClick = onClose)
+          IconBtn(I.close, 22.dp, label = stringResource(R.string.files_close), onClick = onClose)
         }
         Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 12.dp)) {
           if (Backup.state.enabled) {
-            Segmented(listOf(false to "This phone", true to "Google Drive"), onDrive, icons = listOf(I.cellphone, I.googleDrive)) { if (it != onDrive) showSource(it) }
+            Segmented(listOf(false to stringResource(R.string.files_this_phone), true to stringResource(R.string.files_google_drive)), onDrive, icons = listOf(I.cellphone, I.googleDrive)) { if (it != onDrive) showSource(it) }
             Spacer(Modifier.height(10.dp))
           }
-          SearchField(query, { query = it }, if (onDrive) "Search Drive PDFs…" else "Search saved PDFs…")
+          SearchField(query, { query = it }, if (onDrive) stringResource(R.string.files_search_drive_pdfs) else stringResource(R.string.files_search_saved_pdfs))
         }
       }
       AnimatedVisibility(busy.isNotEmpty() || problem.isNotEmpty()) {
@@ -144,7 +146,7 @@ fun AppFilesPicker(multi: Boolean, already: List<String>, onClose: () -> Unit, o
         // Anything else on the phone (Downloads, other apps' files) through the system picker, from this same sheet.
         if (!onDrive && needle.isEmpty() && folder == null) Group {
           ListRow(
-            "Browse phone storage", first = true, lead = { Lead(I.cellphone) }, subtitle = "Downloads, documents and other folders", chevron = true,
+            stringResource(R.string.files_browse_storage), first = true, lead = { Lead(I.cellphone) }, subtitle = stringResource(R.string.files_browse_storage_sub), chevron = true,
             onClick = {
               scope.launch {
                 val got = pickPdfs(multi)
@@ -154,10 +156,10 @@ fun AppFilesPicker(multi: Boolean, already: List<String>, onClose: () -> Unit, o
           )
         }
         if (needle.isEmpty() && folder == null && folders.isNotEmpty()) {
-          GroupLabel("Folders", first = onDrive)
+          GroupLabel(stringResource(R.string.files_folders), first = onDrive)
           Group {
             folders.forEachIndexed { i, (name, n) ->
-              ListRow(name, first = i == 0, lead = { FolderGlyph(32.dp) }, subtitle = plural(n, "PDF"), chevron = true, onClick = { folder = name })
+              ListRow(name, first = i == 0, lead = { FolderGlyph(32.dp) }, subtitle = pluralStringResource(R.plurals.files_n_pdfs, n, n), chevron = true, onClick = { folder = name })
             }
           }
         }
@@ -165,12 +167,12 @@ fun AppFilesPicker(multi: Boolean, already: List<String>, onClose: () -> Unit, o
           val allOn = shown.all { it.path in selected }
           GroupLabel(
             when {
-              needle.isNotEmpty() -> "${plural(shown.size, "PDF")} found"
+              needle.isNotEmpty() -> pluralStringResource(R.plurals.files_n_pdfs_found, shown.size, shown.size)
               folder != null -> folder!!
-              folders.isNotEmpty() -> "Files in Root"
-              else -> "All Saved PDFs"
+              folders.isNotEmpty() -> stringResource(R.string.files_in_root)
+              else -> stringResource(R.string.files_all_saved_pdfs)
             },
-            if (multi) (if (allOn) "Deselect all" else "Select all") else null,
+            if (multi) (if (allOn) stringResource(R.string.files_deselect_all) else stringResource(R.string.files_select_all)) else null,
             {
               selected = if (allOn) selected - shown.map { it.path }.toSet() else selected + shown.associate { it.path to Picked(it.name, it.path, it.size) }
             },
@@ -192,12 +194,12 @@ fun AppFilesPicker(multi: Boolean, already: List<String>, onClose: () -> Unit, o
         } else {
           Empty(
             { ToolArt("files", 80.dp) },
-            when { needle.isNotEmpty() -> "No matching PDFs"; folder != null -> "This folder is empty"; else -> "No saved PDFs found" },
+            when { needle.isNotEmpty() -> stringResource(R.string.files_no_matching_pdfs); folder != null -> stringResource(R.string.files_folder_empty); else -> stringResource(R.string.files_no_saved_pdfs) },
             when {
-              needle.isNotEmpty() -> "No PDF files found matching \"$query\"."
-              folder != null -> "PDFs saved or moved into this folder will appear here."
-              onDrive -> "PDFs in the PDF Tools folder of your Google Drive will appear here."
-              else -> "PDFs saved from your tools will appear here."
+              needle.isNotEmpty() -> stringResource(R.string.files_pdfs_none_match, query)
+              folder != null -> stringResource(R.string.files_pdfs_will_appear_folder)
+              onDrive -> stringResource(R.string.files_pdfs_will_appear_drive)
+              else -> stringResource(R.string.files_pdfs_will_appear)
             },
           )
         }
@@ -206,10 +208,10 @@ fun AppFilesPicker(multi: Boolean, already: List<String>, onClose: () -> Unit, o
       if (multi) {
         Row(Modifier.fillMaxWidth().background(c.surface).navigationBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
           Column(Modifier.weight(1f)) {
-            T(if (selected.isNotEmpty()) "${plural(selected.size, "PDF")} selected" else "None selected", Type.bold)
-            if (selected.isNotEmpty()) T("Clear all", Type.small, c.accent, Modifier.tap { selected = emptyMap() })
+            T(if (selected.isNotEmpty()) pluralStringResource(R.plurals.files_n_pdfs_selected, selected.size, selected.size) else stringResource(R.string.files_none_selected), Type.bold)
+            if (selected.isNotEmpty()) T(stringResource(R.string.files_clear_all), Type.small, c.accent, Modifier.tap { selected = emptyMap() })
           }
-          Btn(if (selected.isNotEmpty()) "Add (${selected.size})" else "Select PDFs", enabled = selected.isNotEmpty(), busy = busy.isNotEmpty()) { finish(selected.values.toList()) }
+          Btn(if (selected.isNotEmpty()) stringResource(R.string.files_add_n, selected.size) else stringResource(R.string.files_select_pdfs), enabled = selected.isNotEmpty(), busy = busy.isNotEmpty()) { finish(selected.values.toList()) }
         }
       } else Spacer(Modifier.navigationBarsPadding())
     }

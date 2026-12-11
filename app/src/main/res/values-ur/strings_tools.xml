@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">کیپچر</string>
+  <string name="tools_section_combine">ملائیں &amp; تقسیم کریں</string>
+  <string name="tools_section_arrange">صفحات ترتیب دیں</string>
+  <string name="tools_section_fill">بھریں &amp; نشان لگائیں</string>
+  <string name="tools_section_protect">محفوظ بنائیں &amp; سکیڑیں</string>
+  <string name="tools_section_automate">خودکار بنائیں</string>
+
+  <string name="tools_scan_title">دستاویز اسکین کریں</string>
+  <string name="tools_scan_desc">اپنے کیمرے سے کوئی بھی دستاویز اسکین کریں اور اسے PDF کے طور پر ایکسپورٹ کریں، جو آپ کے فون پر پروسیس ہوتی ہے۔</string>
+  <string name="tools_scan_cta">PDF بنائیں</string>
+  <string name="tools_scan_doing">PDF بن رہی ہے</string>
+
+  <string name="tools_workflow_title">PDF ورک فلو بلڈر</string>
+  <string name="tools_workflow_desc">ایک یا زیادہ PDFs چنیں، پھر کوئی بھی ٹول ترتیب سے جوڑیں — ملائیں، واٹر مارک، سکیڑیں، تقسیم کریں اور مزید، ایک ہی بار میں۔</string>
+  <string name="tools_workflow_cta">ورک فلو چلائیں</string>
+  <string name="tools_workflow_doing">آپ کے مرحلے چل رہے ہیں</string>
+
+  <string name="tools_merge_title">PDFs ملائیں</string>
+  <string name="tools_merge_desc">متعدد PDFs کو ایک دستاویز میں جوڑیں۔ ملانے سے پہلے فائلوں کی ترتیب بدلیں۔</string>
+  <string name="tools_merge_cta">PDFs ملائیں</string>
+  <string name="tools_merge_doing">ملایا جا رہا ہے</string>
+
+  <string name="tools_alternate_title">متبادل &amp; Mix PDF</string>
+  <string name="tools_alternate_desc">دو یا زیادہ PDFs کے صفحات باری باری ملائیں، ہر ایک سے ایک صفحہ۔</string>
+  <string name="tools_alternate_cta">صفحات Mix کریں</string>
+  <string name="tools_alternate_doing">صفحات باری باری لگائے جا رہے ہیں</string>
+
+  <string name="tools_compress_title">PDF سکیڑیں</string>
+  <string name="tools_compress_desc">PDF کے اندر کی تصاویر اور اسکینز کو چھوٹا کریں تاکہ فائل کافی چھوٹی ہو جائے۔ متن واضح رہتا ہے۔</string>
+  <string name="tools_compress_cta">PDF سکیڑیں</string>
+  <string name="tools_compress_doing">تصاویر دوبارہ کمپریس ہو رہی ہیں</string>
+
+  <string name="tools_split_title">PDF تقسیم کریں</string>
+  <string name="tools_split_desc">PDF کو الگ الگ صفحات میں تقسیم کریں یا مخصوص حدود نکالیں۔</string>
+  <string name="tools_split_cta">PDF تقسیم کریں</string>
+  <string name="tools_split_doing">تقسیم ہو رہی ہے</string>
+
+  <string name="tools_split_text_title">متن کے لحاظ سے PDF تقسیم کریں</string>
+  <string name="tools_split_text_desc">ہر اس صفحے پر نئی فائل شروع کریں جس میں آپ کا چنا ہوا فقرہ ہو۔</string>
+  <string name="tools_split_text_cta">متن کے لحاظ سے تقسیم کریں</string>
+  <string name="tools_split_text_doing">ہر صفحہ پڑھا جا رہا ہے</string>
+
+  <string name="tools_split_bookmarks_title">بک مارکس کے لحاظ سے PDF تقسیم کریں</string>
+  <string name="tools_split_bookmarks_desc">ہر باب یا بک مارک شدہ حصے کو اپنی الگ PDF فائل میں بدلیں۔</string>
+  <string name="tools_split_bookmarks_cta">بک مارکس کے لحاظ سے تقسیم کریں</string>
+  <string name="tools_split_bookmarks_doing">بک مارکس پڑھے جا رہے ہیں</string>
+
+  <string name="tools_split_half_title">PDF کو آدھا تقسیم کریں</string>
+  <string name="tools_split_half_desc">ایک PDF کو دو فائلوں میں کاٹیں، یا کتابی اسکینز کے لیے ہر صفحے کو بیچ سے کاٹیں۔</string>
+  <string name="tools_split_half_cta">آدھا تقسیم کریں</string>
+  <string name="tools_split_half_doing">صفحات کاٹے جا رہے ہیں</string>
+
+  <string name="tools_split_size_title">سائز کے لحاظ سے PDF تقسیم کریں</string>
+  <string name="tools_split_size_desc">ایک بڑی PDF کو ایسے حصوں میں توڑیں جن میں سے ہر ایک فائل سائز کی حد سے کم رہے۔</string>
+  <string name="tools_split_size_cta">سائز کے لحاظ سے تقسیم کریں</string>
+  <string name="tools_split_size_doing">حصوں کی پیمائش ہو رہی ہے</string>
+
+  <string name="tools_organize_title">صفحات ترتیب دیں</string>
+  <string name="tools_organize_desc">PDF صفحات کو گھمائیں، حذف کریں، ترتیب بدلیں یا دوبارہ ترتیب دیں۔</string>
+  <string name="tools_organize_cta">صفحات محفوظ کریں</string>
+  <string name="tools_organize_doing">آپ کی صفحات کی ترتیب محفوظ ہو رہی ہے</string>
+
+  <string name="tools_rotate_title">PDF گھمائیں</string>
+  <string name="tools_rotate_desc">انفرادی صفحات یا پوری PDF کو گھمائیں — 90°، 180°، 270°۔</string>
+  <string name="tools_rotate_cta">PDF گھمائیں</string>
+  <string name="tools_rotate_doing">گھمایا جا رہا ہے</string>
+
+  <string name="tools_flip_title">PDF الٹائیں</string>
+  <string name="tools_flip_desc">PDF کے ہر صفحے کا افقی، عمودی یا دونوں طرح سے عکس بنائیں۔</string>
+  <string name="tools_flip_cta">PDF الٹائیں</string>
+  <string name="tools_flip_doing">صفحات کا عکس بن رہا ہے</string>
+
+  <string name="tools_nup_title">فی شیٹ متعدد صفحات</string>
+  <string name="tools_nup_desc">کاغذ بچانے کے لیے PDF کے 2، 4، 6، 9 یا 16 صفحات ایک شیٹ پر رکھیں۔</string>
+  <string name="tools_nup_cta">شیٹس پر ترتیب دیں</string>
+  <string name="tools_nup_doing">شیٹس ترتیب دی جا رہی ہیں</string>
+
+  <string name="tools_crop_title">کراپ &amp; سائز بدلیں</string>
+  <string name="tools_crop_desc">حاشیے خودکار طور پر تراشیں یا کونے اندر کھینچ کر صرف مطلوبہ حصہ رکھیں، یا ہر صفحے کو معیاری سائز (A4، Letter) میں بدلیں۔</string>
+  <string name="tools_crop_cta">لاگو کریں</string>
+  <string name="tools_crop_doing">صفحات کا سائز بدلا جا رہا ہے</string>
+
+  <string name="tools_zip_title">PDF سے ZIP</string>
+  <string name="tools_zip_desc">متعدد PDFs کو ایک کمپریس شدہ ZIP فائل میں جمع کریں۔</string>
+  <string name="tools_zip_cta">ZIP بنائیں</string>
+  <string name="tools_zip_doing">زپ کیا جا رہا ہے</string>
+
+  <string name="tools_fill_sign_title">بھریں &amp; دستخط کریں</string>
+  <string name="tools_fill_sign_desc">کسی فارم پر سیدھا لکھیں اور دستخط کی تصویر کسی بھی صفحے پر کہیں بھی رکھیں — اصل فارم ہو یا اس کا اسکین۔</string>
+  <string name="tools_fill_sign_cta">لاگو کریں</string>
+  <string name="tools_fill_sign_doing">صفحات پر لکھا جا رہا ہے</string>
+
+  <string name="tools_watermark_title">واٹر مارک شامل کریں</string>
+  <string name="tools_watermark_desc">ہر صفحے پر CONFIDENTIAL یا DRAFT جیسا ترچھا متن لگائیں۔</string>
+  <string name="tools_watermark_cta">واٹر مارک شامل کریں</string>
+  <string name="tools_watermark_doing">ہر صفحے پر لگایا جا رہا ہے</string>
+
+  <string name="tools_page_numbers_title">صفحہ نمبر شامل کریں</string>
+  <string name="tools_page_numbers_desc">ہر صفحے کو نیچے، بائیں، درمیان یا دائیں نمبر دیں۔</string>
+  <string name="tools_page_numbers_cta">صفحہ نمبر شامل کریں</string>
+  <string name="tools_page_numbers_doing">صفحات نمبر دیے جا رہے ہیں</string>
+
+  <string name="tools_redact_title">PDF ریڈیکٹ کریں</string>
+  <string name="tools_redact_desc">نام، نمبر یا کوئی بھی نجی چیز ہمیشہ کے لیے سیاہ کریں، تاکہ وہ نہ کاپی ہو، نہ تلاش ہو، نہ ظاہر کی جا سکے۔</string>
+  <string name="tools_redact_cta">PDF ریڈیکٹ کریں</string>
+  <string name="tools_redact_doing">سیاہ کیا جا رہا ہے</string>
+
+  <string name="tools_ocr_title">اسکین شدہ PDF پر OCR</string>
+  <string name="tools_ocr_desc">اسکین شدہ PDF کا متن پڑھیں اور اسے صفحات پر غیر مرئی طور پر رکھیں، تاکہ اسے تلاش، منتخب اور کاپی کیا جا سکے۔ آپ کے فون پر چلتا ہے۔</string>
+  <string name="tools_ocr_cta">قابلِ تلاش بنائیں</string>
+  <string name="tools_ocr_doing">ہر صفحہ پڑھا جا رہا ہے</string>
+
+  <string name="tools_unlock_title">پاس ورڈ ہٹائیں</string>
+  <string name="tools_unlock_desc">لاک PDF کی ایک کاپی محفوظ کریں جو بغیر پاس ورڈ کے کھلے اور اس پر کوئی پابندی نہ ہو۔</string>
+  <string name="tools_unlock_cta">پاس ورڈ ہٹائیں</string>
+  <string name="tools_unlock_doing">انلاک ہو رہا ہے</string>
+
+  <string name="tools_metadata_title">PDF کی تفصیلات میں ترمیم کریں</string>
+  <string name="tools_metadata_desc">عنوان، مصنف، موضوع اور کلیدی الفاظ بدلیں جو دوسری ایپس اور Drive کسی PDF کے لیے دکھاتی ہیں۔</string>
+  <string name="tools_metadata_cta">تفصیلات محفوظ کریں</string>
+  <string name="tools_metadata_doing">تفصیلات محفوظ ہو رہی ہیں</string>
+
+  <string name="tools_password_title">پاس ورڈ لگائیں</string>
+  <string name="tools_password_desc">PDF کو لاک کریں تاکہ کھلنے سے پہلے پاس ورڈ مانگا جائے۔</string>
+  <string name="tools_password_cta">پاس ورڈ لگائیں</string>
+  <string name="tools_password_doing">انکرپٹ ہو رہا ہے</string>
+
+  <string name="tools_step_resize_pages">صفحات کا سائز بدلیں</string>
+  <string name="tools_opt_compress_by">سکیڑنے کا طریقہ</string>
+  <string name="tools_opt_level">سطح</string>
+  <string name="tools_opt_fit_size">ایک سائز کے اندر فٹ کریں</string>
+  <string name="tools_opt_compression_level">کمپریشن کی سطح</string>
+  <string name="tools_opt_light">ہلکا</string>
+  <string name="tools_opt_balanced">متوازن</string>
+  <string name="tools_opt_strong">زیادہ</string>
+  <string name="tools_opt_fit_under_mb">اس سے کم (MB)</string>
+  <string name="tools_opt_watermark_text">واٹر مارک متن</string>
+  <string name="tools_opt_size">سائز</string>
+  <string name="tools_opt_small">چھوٹا</string>
+  <string name="tools_opt_medium">درمیانہ</string>
+  <string name="tools_opt_large">بڑا</string>
+  <string name="tools_opt_opacity">شفافیت</string>
+  <string name="tools_opt_position">پوزیشن</string>
+  <string name="tools_opt_left">بائیں</string>
+  <string name="tools_opt_center">درمیان</string>
+  <string name="tools_opt_right">دائیں</string>
+  <string name="tools_opt_format">فارمیٹ</string>
+  <string name="tools_opt_page_of_n">صفحہ 1 از N</string>
+  <string name="tools_opt_rotate_by">گھڑی کی سمت میں گھمائیں</string>
+  <string name="tools_opt_mirror">عکس</string>
+  <string name="tools_opt_horizontal">افقی</string>
+  <string name="tools_opt_vertical">عمودی</string>
+  <string name="tools_opt_both">دونوں</string>
+  <string name="tools_opt_pages_per_sheet">فی شیٹ صفحات</string>
+  <string name="tools_opt_mode">موڈ</string>
+  <string name="tools_opt_crop_pages">صفحات کراپ کریں</string>
+  <string name="tools_opt_page_size">صفحے کا سائز</string>
+  <string name="tools_opt_reverse_later">بعد کی فائلیں الٹ دیں (ڈوپلیکس اسکین کی پچھلی طرف)</string>
+  <string name="tools_opt_split_into">اس میں تقسیم کریں</string>
+  <string name="tools_opt_every_page">ہر صفحہ</string>
+  <string name="tools_opt_custom_ranges">اپنی حدود</string>
+  <string name="tools_opt_page_ranges">صفحات کی حدود — ہر حد کے لیے ایک فائل</string>
+  <string name="tools_opt_phrase">نئی فائل شروع کریں ان صفحات پر جن میں یہ ہو</string>
+  <string name="tools_opt_phrase_hint">مثلاً Invoice No.</string>
+  <string name="tools_opt_how_to_split">کیسے تقسیم کریں</string>
+  <string name="tools_opt_two_files">دو فائلیں</string>
+  <string name="tools_opt_left_right">بائیں | دائیں</string>
+  <string name="tools_opt_top_bottom">اوپر / نیچے</string>
+  <string name="tools_opt_max_part_mb">ہر حصے کا زیادہ سے زیادہ سائز (MB)</string>
+  <string name="tools_opt_pages_blank_all">صفحات (سب کے لیے خالی چھوڑیں)</string>
+  <string name="tools_opt_pages_hint">مثلاً 1، 3-5</string>
+  <string name="tools_opt_thin_lines">صفحات کے درمیان باریک لکیریں</string>
+  <string name="tools_opt_password">پاس ورڈ</string>
+  <string name="tools_opt_password_hint">پاس ورڈ ٹائپ کریں</string>
+
+  <string name="tools_section_n">سیکشن %1$d</string>
+  <string name="tools_front_matter">ابتدائی حصہ</string>
+
+  <string name="tools_mark_highlight">ہائی لائٹ</string>
+  <string name="tools_mark_underline">انڈر لائن</string>
+  <string name="tools_mark_strike">کراس آؤٹ</string>
+  <string name="tools_mark_stop_drawing">لکھنا بند کریں</string>
+  <string name="tools_mark_draw">لکھیں</string>
+  <string name="tools_mark_pen_colour">قلم کا رنگ</string>
+
+  <string name="tools_err_add_step">کم از کم ایک مرحلہ شامل کریں۔</string>
+  <string name="tools_err_step_gone">اس ورک فلو کا ایک مرحلہ اب دستیاب نہیں۔ اسے ہٹا کر دوبارہ کوشش کریں۔</string>
+  <string name="tools_err_open_scanner">اسکین بٹن سے اسکینر کھولیں۔</string>
+  <string name="tools_err_add_text_or_picture">پہلے کسی صفحے پر متن یا تصویر شامل کریں۔</string>
+  <string name="tools_err_picture_gone">صفحہ %1$d پر شامل کی گئی تصویر اب دستیاب نہیں۔ اسے ہٹا کر دوبارہ شامل کریں۔</string>
+  <string name="tools_err_redact_area">سیاہ کرنے کے لیے کم از کم ایک علاقے پر کھینچیں۔</string>
+  <string name="tools_err_enter_password">پاس ورڈ درج کریں۔</string>
+  <string name="tools_err_already_password">اس PDF پر پہلے سے پاس ورڈ ہے۔</string>
+  <string name="tools_err_pdf_locked">یہ PDF پاس ورڈ سے محفوظ ہے۔ پہلے اسے انلاک کریں۔</string>
+  <string name="tools_err_pdf_unreadable">یہ PDF پڑھی نہیں جا سکی۔ ہو سکتا ہے فائل خراب ہو۔</string>
+  <string name="tools_err_enter_ranges">صفحات کی حدود درج کریں، مثلاً 1-3، 5</string>
+  <string name="tools_err_range_outside">\"%1$s\" صفحات 1 سے %2$d کے باہر ہے</string>
+  <string name="tools_err_enter_fit_size">MB میں وہ سائز درج کریں جس کے اندر فٹ کرنا ہے۔</string>
+  <string name="tools_err_enter_phrase">وہ فقرہ درج کریں جس پر تقسیم کرنا ہے۔</string>
+  <string name="tools_err_phrase_not_found">\"%1$s\" کسی صفحے پر نہیں ملا۔ اگر یہ اسکین ہے تو پہلے اس پر OCR چلائیں۔</string>
+  <string name="tools_err_no_bookmarks">اس PDF میں تقسیم کرنے کے لیے کوئی بک مارک نہیں ہے۔</string>
+  <string name="tools_err_need_two_pages">آدھا تقسیم کرنے کے لیے کم از کم 2 صفحات درکار ہیں۔</string>
+  <string name="tools_err_enter_size_limit">MB میں سائز کی حد درج کریں۔</string>
+  <string name="tools_err_per_sheet">فی شیٹ 2، 4، 6، 9 یا 16 صفحات چنیں۔</string>
+  <string name="tools_err_crop_choose">کیا رکھنا ہے یہ چننے کے لیے کسی صفحے کے کونے اندر کھینچیں، یا خودکار کراپ تھپتھپائیں۔</string>
+  <string name="tools_err_crop_small">صفحہ %1$d کا کراپ بہت چھوٹا ہے۔</string>
+  <string name="tools_err_enter_watermark">واٹر مارک کا متن درج کریں۔</string>
+  <string name="tools_err_watermark_latin">واٹر مارک میں صرف لاطینی حروف، ہندسے اور عام علامات استعمال ہو سکتی ہیں۔</string>
+  <string name="tools_err_keep_one_page">کم از کم ایک صفحہ رکھیں۔</string>
+  <string name="tools_err_picture_unreadable">صفحہ %1$d کی تصویر پڑھی نہیں جا سکی۔</string>
+  <string name="tools_err_picture_type">صفحہ %1$d کی تصویر JPEG یا PNG نہیں ہے۔ کوئی اور تصویر چنیں۔</string>
+  <string name="tools_err_read_file">%1$s پڑھا نہیں جا سکا</string>
+  <string name="tools_err_ocr_has_text">اس PDF کے ہر صفحے پر پہلے ہی متن ہے۔ اسے ویور میں کھولیں اور کسی لفظ کو دبائے رکھ کر منتخب اور کاپی کریں۔</string>
+  <string name="tools_err_ocr_none">صفحات پر کوئی متن نہیں پڑھا جا سکا۔ ہو سکتا ہے وہ خالی ہوں، ہاتھ سے لکھے ہوں، یا بہت دھندلے یا چھوٹے ہوں۔</string>
+</resources>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">オプション</string>
+  <string name="screen_back">戻る</string>
+  <string name="screen_save">保存</string>
+  <string name="screen_discard">破棄</string>
+  <string name="screen_cancel">キャンセル</string>
+  <string name="screen_open">開く</string>
+  <string name="screen_share">共有</string>
+  <string name="screen_undo">元に戻す</string>
+  <string name="screen_remove">削除</string>
+  <string name="screen_password">パスワード</string>
+  <string name="screen_err_read">この PDF を読み込めませんでした。</string>
+  <string name="screen_pw_title">パスワード保護された PDF</string>
+  <string name="screen_pw_wrong">パスワードが違うため開けませんでした。もう一度お試しください。</string>
+  <string name="screen_show_password">パスワードを表示</string>
+  <string name="screen_hide_password">パスワードを非表示</string>
+  <string name="screen_go_to_page">ページに移動</string>
+  <string name="screen_page_number">ページ番号</string>
+  <string name="screen_go">移動</string>
+  <string name="screen_page_range">1 〜 %1$d</string>
+  <string name="screen_page_n">%1$d ページ</string>
+  <string name="screen_page_of">%1$d / %2$d ページ</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="other">%d ページ</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="other">%d 箇所</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="other">%d 件のマーク</item>
+  </plurals>
+
+  <string name="screen_editor_organize">ページを整理</string>
+  <string name="screen_editor_workflow">手順を追加</string>
+  <string name="screen_editor_redact">黒塗りする箇所を指定</string>
+  <string name="screen_editor_crop">トリミングまたはサイズ変更</string>
+  <string name="screen_editor_fillsign">記入と署名</string>
+  <string name="screen_editor_details">詳細</string>
+
+  <string name="screen_detail_title">タイトル</string>
+  <string name="screen_detail_title_hint">無題</string>
+  <string name="screen_detail_author">作成者</string>
+  <string name="screen_detail_author_hint">お名前</string>
+  <string name="screen_detail_subject">件名</string>
+  <string name="screen_detail_subject_hint">内容</string>
+  <string name="screen_detail_keywords">キーワード</string>
+  <string name="screen_detail_keywords_hint">請求書, 2026, 税金</string>
+  <string name="screen_details_choose">詳細を確認・変更する PDF を選択してください。</string>
+  <string name="screen_details_hint">項目を空欄にすると削除されます。</string>
+
+  <string name="screen_tools">ツール</string>
+  <string name="screen_unpin">ホームからピン留めを解除</string>
+  <string name="screen_pin">ホームの先頭にピン留め</string>
+  <string name="screen_choose_pdfs">PDF を選択</string>
+  <string name="screen_choose_pdf">PDF を選択</string>
+  <string name="screen_device_storage">端末のストレージ</string>
+  <string name="screen_device_storage_sub">Drive、ダウンロード、端末</string>
+  <string name="screen_app_files">アプリのファイル</string>
+  <string name="screen_app_files_sub_drive">ここまたは Drive に保存</string>
+  <string name="screen_app_files_sub">PDF Tools に保存</string>
+  <string name="screen_device">端末</string>
+  <string name="screen_reorder_hint">矢印を使うか、ファイルを長押ししてドラッグすると順序を変更できます。</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">プレビューを準備中…</string>
+  <string name="screen_preview_result">プレビューの結果</string>
+  <string name="screen_err_too_big">この PDF は大きすぎて、この端末では一度に処理できません。まず分割してみてください。</string>
+  <string name="screen_err_generic">この PDF の処理中に問題が発生しました。</string>
+  <plurals name="screen_files_saved">
+    <item quantity="other">%d 件のファイルを保存しました</item>
+  </plurals>
+  <string name="screen_saved">保存しました</string>
+  <string name="screen_open_files">ファイルを開く</string>
+  <string name="screen_share_zip">すべてを 1 つの ZIP で共有</string>
+  <string name="screen_use_another">別のファイルを使う</string>
+  <string name="screen_preview">プレビュー</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="other">%d 件のファイルが作成されます。開くにはいずれかをタップしてください。</item>
+  </plurals>
+  <string name="screen_save_as">名前を付けて保存</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="other">%d 件のファイルはそれぞれこの名前で始まります。</item>
+  </plurals>
+  <string name="screen_saved_in_files">「ファイル」に保存しました。</string>
+  <string name="screen_file_name">ファイル名</string>
+  <string name="screen_move_earlier">前へ移動</string>
+  <string name="screen_move_later">後へ移動</string>
+  <string name="screen_pw_unlock_body">ここで使用するには「%1$s」のパスワードを入力してください。</string>
+  <string name="screen_skip">スキップ</string>
+  <string name="screen_unlock">ロック解除</string>
+
+  <string name="screen_organize_empty">PDF を選択すると、ここにページが表示されます。</string>
+  <string name="screen_err_read_damaged">この PDF を読み込めませんでした。破損しているか、パスワードで保護されている可能性があります。</string>
+  <plurals name="screen_keeping">
+    <item quantity="other">%2$d ページ中 %1$d ページを保持します。ページを長押しするとドラッグできます。</item>
+  </plurals>
+  <string name="screen_reset">リセット</string>
+  <string name="screen_keep_page">%1$d ページを残す</string>
+  <string name="screen_rotate_page">%1$d ページを回転</string>
+  <string name="screen_remove_page">%1$d ページを削除（%2$d 番目）</string>
+
+  <string name="screen_wm_choose">PDF を選択すると、1 ページ目に透かしのプレビューを表示します。</string>
+  <string name="screen_preview_page1">プレビュー · 1 ページ目</string>
+
+  <string name="screen_step_unavailable">利用できない手順</string>
+  <string name="screen_remove_step">手順を削除</string>
+  <string name="screen_reorder">並べ替え</string>
+  <string name="screen_workflow_hint_steps">手順は上から下へ順に実行されます。結合と混合はすべてのファイルをまとめて処理し、その他の手順は各ファイルに個別に実行されます。ハンドルをドラッグして並べ替えられます。手順を追加：</string>
+  <string name="screen_workflow_hint_empty">実行する手順を順番に選んでください。先に結合するには、複数の PDF を選びます。</string>
+
+  <string name="screen_prev_page">前のページ</string>
+  <string name="screen_next_page">次のページ</string>
+
+  <string name="screen_redact_choose">PDF を選択し、黒塗りしたい箇所をドラッグしてください。</string>
+  <string name="screen_clear_page">このページをクリア</string>
+  <string name="screen_redact_summary">%2$s の %1$s が黒塗りされます。枠をタップすると削除されます。</string>
+  <string name="screen_redact_drag">黒塗りしたい箇所をドラッグしてください。</string>
+  <string name="screen_redact_note">指定したページは画像に変換されるため、枠の下の内容はコピー、検索、復元できなくなります。</string>
+
+  <string name="screen_crop_choose">PDF を選択し、角をドラッグしてページの一部だけを残してください。</string>
+  <string name="screen_resize_note">各ページは上記のサイズに合わせて縮小され、形状は保たれます。切り取られる部分はありません。</string>
+  <string name="screen_auto_progress">%1$d / %2$d…</string>
+  <string name="screen_cropping">トリミング中…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="other">自動トリミングで %2$d ページ中 %1$d ページの余白を削除しました。角をドラッグして調整できます。</item>
+  </plurals>
+  <string name="screen_trimmed">トリミングしました。角をドラッグして調整できます。</string>
+  <string name="screen_nothing_all">トリミングするものがありません。すべてのページがすでに端まで届いています。</string>
+  <string name="screen_nothing_page">トリミングするものがありません。このページはすでに端まで届いています。</string>
+  <string name="screen_err_auto_crop">自動トリミングでこの PDF を読み込めませんでした。</string>
+  <string name="screen_apply_all">すべてに適用</string>
+  <string name="screen_reset_page">このページをリセット</string>
+  <string name="screen_auto_crop">自動トリミング</string>
+  <string name="screen_auto_crop_all">すべて自動トリミング</string>
+  <plurals name="screen_cropped">
+    <item quantity="other">%d ページをトリミングしました。各ページに個別の枠があります。そのままにすると全体が残ります。</item>
+  </plurals>
+  <string name="screen_crop_hint">角をドラッグするか、「自動トリミング」をタップして余白を取り除いてください。各ページに個別の枠があります。</string>
+
+  <string name="screen_fill_choose">PDF を選択し、テキストを入力して、署名を正しい位置に配置してください。</string>
+  <string name="screen_pen_black">黒</string>
+  <string name="screen_pen_blue">青</string>
+  <string name="screen_pen_red">赤</string>
+  <string name="screen_pen_green">緑</string>
+  <string name="screen_pen_grey">グレー</string>
+  <string name="screen_edit_text">テキストを編集</string>
+  <string name="screen_smaller">小さく</string>
+  <string name="screen_bigger">大きく</string>
+  <string name="screen_colour">色</string>
+  <string name="screen_opacity">不透明度</string>
+  <string name="screen_rotate">回転</string>
+  <string name="screen_turn_left">左に回転</string>
+  <string name="screen_turn_right">右に回転</string>
+  <string name="screen_straighten">傾きを補正</string>
+  <string name="screen_text">テキスト</string>
+  <string name="screen_signature">署名</string>
+  <string name="screen_picture">画像</string>
+  <string name="screen_err_picture_format">JPEG または PNG の画像を選んでください。HEIC、WebP などの形式は PDF に配置できません。</string>
+  <plurals name="screen_items_added">
+    <item quantity="other">%d 件追加しました。ドラッグで移動、タップでサイズ変更・色変更・透明度・回転ができます。</item>
+  </plurals>
+  <string name="screen_fill_empty">テキストまたは署名の画像を追加し、正しい位置にドラッグしてください。</string>
+  <string name="screen_add_text">テキストを追加</string>
+  <string name="screen_text_placeholder">ページに載せる内容を入力</string>
+  <string name="screen_add">追加</string>
+  <string name="screen_err_text_latin">ページのテキストには、英字、数字、一般的な記号のみ使用できます。</string>
+  <string name="screen_err_text_dropped">一部の文字は PDF ページに書き込めないため、省略されました。</string>
+
+  <string name="screen_sig_title">あなたの署名</string>
+  <string name="screen_sig_drawing">指で署名してください。次回のために端末に保存されます。</string>
+  <string name="screen_sig_saved">端末に保存しました。</string>
+  <string name="screen_sign_here">ここに署名</string>
+  <string name="screen_sig_saved_desc">保存した署名</string>
+  <string name="screen_clear">クリア</string>
+  <string name="screen_save_use">保存して使う</string>
+  <string name="screen_draw_new">新しく書く</string>
+  <string name="screen_use_it">使用する</string>
+
+  <string name="screen_err_open">この PDF を開けませんでした。破損している可能性があります。</string>
+  <string name="screen_err_save_markup">マークアップを保存できませんでした: %1$s</string>
+  <string name="screen_unknown_error">不明なエラー</string>
+  <string name="screen_close_markup">マークアップを閉じる</string>
+  <string name="screen_select_or_draw">テキストを選択または描画</string>
+  <string name="screen_close_search">検索を閉じる</string>
+  <string name="screen_search_hint">この PDF を検索</string>
+  <string name="screen_prev_match">前の一致箇所</string>
+  <string name="screen_next_match">次の一致箇所</string>
+  <string name="screen_search">検索</string>
+  <string name="screen_mark_up">マークアップ</string>
+  <string name="screen_pdf_tools">この PDF のツール</string>
+  <string name="screen_more">その他</string>
+  <string name="screen_page_thumbnails">ページのサムネイル</string>
+  <string name="screen_discard_markup">マークアップを破棄しますか？</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="other">保存していない %d 件のマークは失われます。</item>
+  </plurals>
+  <string name="screen_use_tool">この PDF にツールを使う</string>
+  <string name="screen_print">印刷</string>
+  <string name="screen_open_other_app">別のアプリで開く</string>
+  <string name="screen_pw_open_body">開くには「%1$s」のパスワードを入力してください。</string>
+</resources>

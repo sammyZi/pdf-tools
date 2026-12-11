@@ -60,12 +60,20 @@ data class ScanDoc(
   val saved: SavedScan? = null, // state at the last Save PDF, for "Discard changes"
 )
 
-val KIND_LABEL = linkedMapOf("whiteboard" to "Whiteboard", "book" to "Book", "doc" to "Document", "id" to "ID card", "card" to "Business card")
-val FILTERS = listOf("original" to "Original color", "auto" to "Auto-color", "light" to "Light text", "gray" to "Grayscale", "whiteboard" to "Whiteboard")
+// Labels are string resource ids, resolved where they're shown so they follow the app language.
+val KIND_LABEL = linkedMapOf(
+  "whiteboard" to R.string.scan_kind_whiteboard, "book" to R.string.scan_kind_book, "doc" to R.string.scan_kind_document,
+  "id" to R.string.scan_kind_id_card, "card" to R.string.scan_kind_business_card,
+)
+val FILTERS = listOf(
+  "original" to R.string.scan_filter_original, "auto" to R.string.scan_filter_auto, "light" to R.string.scan_filter_light,
+  "gray" to R.string.scan_filter_gray, "whiteboard" to R.string.scan_filter_whiteboard,
+)
 val PAGE_SIZES = listOf(
-  "fit" to "Original size", "A4-portrait" to "A4 Portrait", "A4-landscape" to "A4 Landscape", "A5-portrait" to "A5 Portrait",
-  "A5-landscape" to "A5 Landscape", "Letter-portrait" to "Letter Portrait", "Letter-landscape" to "Letter Landscape",
-  "Legal-portrait" to "Legal Portrait", "Legal-landscape" to "Legal Landscape",
+  "fit" to R.string.scan_size_fit, "A4-portrait" to R.string.scan_size_a4_portrait, "A4-landscape" to R.string.scan_size_a4_landscape,
+  "A5-portrait" to R.string.scan_size_a5_portrait, "A5-landscape" to R.string.scan_size_a5_landscape,
+  "Letter-portrait" to R.string.scan_size_letter_portrait, "Letter-landscape" to R.string.scan_size_letter_landscape,
+  "Legal-portrait" to R.string.scan_size_legal_portrait, "Legal-landscape" to R.string.scan_size_legal_landscape,
 )
 
 fun uid(): String = java.lang.Long.toString(System.currentTimeMillis(), 36) + (1..5).map { "abcdefghijklmnopqrstuvwxyz0123456789".random() }.joinToString("")
@@ -75,7 +83,7 @@ private fun dirOf(id: String) = File(scansRoot(), id).apply { mkdirs() }
 
 fun newDoc(): ScanDoc {
   val d = Calendar.getInstance()
-  val name = "Scan ${d.get(Calendar.YEAR)}-${pad2(d.get(Calendar.MONTH) + 1)}-${pad2(d.get(Calendar.DAY_OF_MONTH))} ${pad2(d.get(Calendar.HOUR_OF_DAY))}.${pad2(d.get(Calendar.MINUTE))}"
+  val name = str(R.string.scan_default_name, "${d.get(Calendar.YEAR)}-${pad2(d.get(Calendar.MONTH) + 1)}-${pad2(d.get(Calendar.DAY_OF_MONTH))} ${pad2(d.get(Calendar.HOUR_OF_DAY))}.${pad2(d.get(Calendar.MINUTE))}")
   return ScanDoc(uid(), name, System.currentTimeMillis(), System.currentTimeMillis(), emptyList())
 }
 
@@ -167,7 +175,7 @@ object ScanPrefs {
 
 /** Builds the PDF into Files. Re-saving an edited scan replaces its earlier PDF under the same name. */
 suspend fun exportPdf(doc: ScanDoc): ScanDoc = withContext(Dispatchers.IO) {
-  if (doc.pages.isEmpty()) fail("At least one page is required to create a PDF.")
+  if (doc.pages.isEmpty()) fail(str(R.string.scan_error_no_pages))
   val images = ArrayList<String>()
   val sheets = doc.pages.flatMap { p ->
     val first = images.size

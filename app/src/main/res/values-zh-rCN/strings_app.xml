@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_share">分享</string>
+  <string name="app_back">返回</string>
+  <string name="app_close">关闭</string>
+  <string name="app_clear">清除</string>
+  <string name="app_cancel">取消</string>
+  <string name="app_confirm">确认</string>
+  <string name="app_save">保存</string>
+  <string name="app_discard">放弃</string>
+  <string name="app_open">打开</string>
+  <string name="app_today">今天</string>
+  <string name="app_yesterday">昨天</string>
+  <string name="app_continue">继续</string>
+  <string name="app_skip">跳过</string>
+  <string name="app_all_files">所有文件</string>
+  <string name="app_files_title">文件</string>
+  <plurals name="app_files">
+    <item quantity="other">%d 个文件</item>
+  </plurals>
+
+  <string name="app_confirm_type_prompt">如需确认，请在下方输入“%1$s”：</string>
+  <string name="app_confirm_type_placeholder">输入“%1$s”</string>
+  <string name="app_confirm_word">确认</string>
+
+  <string name="app_nav_tools">工具</string>
+  <string name="app_nav_scan">扫描文档</string>
+  <string name="app_nav_files">文件</string>
+  <string name="app_nav_settings">设置</string>
+  <string name="app_star_title">喜欢 PDF Tools 吗？</string>
+  <string name="app_star_message">你已经用它制作了 5 个 PDF。它免费且开源，在 GitHub 上点个星标，能帮助更多人找到它。</string>
+  <string name="app_star_action">在 GitHub 上加星</string>
+  <string name="app_not_now">暂不</string>
+  <string name="app_resume_discard_title">放弃 %1$s？</string>
+  <plurals name="app_resume_discard_message">
+    <item quantity="other">你选择的 %d 个文件和设置的选项将被清除。你的文件本身不会受到影响。</item>
+  </plurals>
+  <string name="app_resume_continue">继续 %1$s</string>
+  <plurals name="app_resume_still_open">
+    <item quantity="other">仍在打开 · %d 个文件</item>
+  </plurals>
+
+  <string name="app_home_title">工具</string>
+  <string name="app_home_subtitle">共 %1$d 个工具。全部在这部手机上运行。</string>
+  <string name="app_home_search">合并、拆分、压缩…</string>
+  <string name="app_home_all_tools">全部工具</string>
+  <string name="app_home_pinned">已置顶 · %1$d</string>
+  <string name="app_home_section_count">%1$s · %2$d</string>
+  <string name="app_home_empty_title">没有与“%1$s”匹配的内容</string>
+  <string name="app_home_empty_message">没有找到该名称的工具或已保存文件。试试“合并”“拆分”或“压缩”。</string>
+  <string name="app_greeting_morning">早上好！</string>
+  <string name="app_greeting_afternoon">下午好！</string>
+  <string name="app_greeting_evening">晚上好！</string>
+  <string name="app_hero_ready">" 准备好 "</string>
+  <string name="app_hero_scan">" 扫描？"</string>
+  <string name="app_hero_syncing">同步中</string>
+  <string name="app_hero_synced">已同步</string>
+  <string name="app_hero_stat_today">今天</string>
+  <string name="app_hero_stat_on_phone">手机上</string>
+  <string name="app_hero_open_camera">打开相机</string>
+  <string name="app_home_recent">最近</string>
+  <string name="app_home_open_named">打开 %1$s</string>
+  <string name="app_home_unpin">取消置顶 %1$s</string>
+  <string name="app_home_pin_top">将 %1$s 置顶</string>
+
+  <string name="app_settings_title">设置</string>
+  <string name="app_settings_download">从 GitHub 下载 %1$s</string>
+  <string name="app_settings_update_title">有可用更新 · %1$s</string>
+  <string name="app_settings_update_message">你当前是 %1$s。点按即可从 GitHub 获取新版本。</string>
+  <string name="app_settings_appearance">外观</string>
+  <string name="app_settings_language">语言</string>
+  <string name="app_language_phone">手机语言</string>
+  <string name="app_settings_wallpaper">壁纸配色</string>
+  <string name="app_settings_wallpaper_sub">使用壁纸的颜色，而不是橘黄色和黑樱桃色。</string>
+  <string name="app_settings_storage">存储</string>
+  <string name="app_settings_saved_files">已保存的文件</string>
+  <string name="app_settings_space_used">已用空间</string>
+  <string name="app_settings_delete_all">删除所有已保存的文件</string>
+  <string name="app_settings_deleting">正在删除…</string>
+  <string name="app_settings_opening_pdfs">打开 PDF</string>
+  <string name="app_settings_scanning">扫描</string>
+  <string name="app_settings_searchable">让扫描件可搜索</string>
+  <string name="app_settings_searchable_sub">保存扫描件时识别文字，方便搜索和复制。在本机运行，保存会稍慢一些。</string>
+  <string name="app_settings_drive">Google Drive</string>
+  <string name="app_settings_privacy">隐私</string>
+  <string name="app_settings_processed_here">在本机处理</string>
+  <string name="app_settings_processed_here_sub">所有工具都在设备上运行。你的 PDF 只会同步到你自己的 Google Drive，其他人都看不到。</string>
+  <string name="app_settings_stay_here">文件保留在本机</string>
+  <string name="app_settings_stay_here_sub">所有工具都在设备上运行。只有开启 Google Drive 同步，PDF 才会离开本机。</string>
+  <string name="app_settings_no_account">无需账户，不做追踪</string>
+  <string name="app_settings_no_account_sub">无需注册，没有分析统计，也没有广告。</string>
+  <string name="app_settings_offline">支持离线使用</string>
+  <string name="app_settings_offline_sub">所有工具在飞行模式下都能使用。同步会等到联网后再进行。</string>
+  <string name="app_settings_about">关于</string>
+  <string name="app_settings_version">版本</string>
+  <string name="app_settings_newer_version">GitHub 上有更新的版本</string>
+  <string name="app_settings_latest_version">最新版本</string>
+  <string name="app_settings_engine">PDF 引擎</string>
+  <string name="app_settings_terms">隐私政策和条款</string>
+  <string name="app_settings_feedback">发送反馈</string>
+  <string name="app_settings_feedback_sub">告诉我们需要修复或添加什么。将打开一个简短的表单。</string>
+  <string name="app_settings_open_source">开源</string>
+  <string name="app_settings_star">在 GitHub 上为 PDF Tools 加星</string>
+  <string name="app_settings_star_sub">本应用免费且开源。星标能帮助更多人找到它。</string>
+  <string name="app_settings_delete_title">删除所有已保存的文件？</string>
+  <plurals name="app_settings_delete_message">
+    <item quantity="other">将删除 %d 个在 PDF Tools 中生成的文件。你选作输入的 PDF 不会受到影响。</item>
+  </plurals>
+  <string name="app_settings_delete_action">全部删除</string>
+  <plurals name="app_settings_choice_message">
+    <item quantity="other">其中 %d 个文件是在 PDF Tools 中生成的，它们也保存在你的 Google Drive 中。</item>
+  </plurals>
+  <string name="app_settings_delete_phone_only">仅从本机删除</string>
+  <string name="app_settings_delete_phone_drive">从本机和 Drive 中删除</string>
+  <string name="app_settings_delete_choice_note">仅从本机删除会保留 Drive 中的所有内容；之后可在“文件 → Google Drive”中重新下载。从本机和 Drive 中删除会把 Drive 中的副本移入 Drive 回收站，保留 30 天。</string>
+  <string name="app_settings_drive_confirm_title">从本机和 Drive 中删除？</string>
+  <plurals name="app_settings_drive_confirm_message">
+    <item quantity="other">将从本机删除 %d 个文件。你 Drive 中 PDF Tools 文件夹里的所有内容（包括文件夹和仅存在于 Drive 中的文件）都会移入 Drive 回收站，保留 30 天。</item>
+  </plurals>
+
+  <string name="app_drive_sign_in_failed">Google 登录失败。</string>
+  <string name="app_drive_status_off">已关闭</string>
+  <string name="app_drive_status_syncing">同步中…</string>
+  <string name="app_drive_status_attention">需要处理</string>
+  <string name="app_drive_status_synced">已同步 · %1$s</string>
+  <string name="app_drive_status_never">尚未同步</string>
+  <string name="app_drive_sync">将 PDF 与 Google Drive 同步</string>
+  <string name="app_drive_signed_in">已登录</string>
+  <string name="app_drive_sync_sub">让本机与你 Drive 中的 PDF 和文件夹保持一致</string>
+  <string name="app_drive_status">状态</string>
+  <string name="app_drive_sync_now">立即同步</string>
+  <string name="app_drive_change_account">更换账户</string>
+  <string name="app_drive_change_account_sub">使用其他 Google 账户同步</string>
+  <string name="app_drive_note">每当你保存、重命名、移动或删除文件，以及打开“文件”时，都会双向同步。删除的文件会移入 Drive 回收站，保留 30 天。本应用只能看到你 Drive 中由 PDF Tools 创建的文件。</string>
+  <string name="app_drive_off_title">关闭 Drive 同步？</string>
+  <string name="app_drive_off_message">PDF Tools 将退出 Google Drive 登录。你的文件会保留在本机和 Drive 中，但不再同步。</string>
+  <string name="app_drive_off_action">关闭</string>
+
+  <string name="app_theme_system">跟随系统</string>
+  <string name="app_theme_light">浅色</string>
+  <string name="app_theme_dark">深色</string>
+
+  <string name="app_default_pdf">默认 PDF 应用</string>
+  <string name="app_default_pdf_us">在任何应用中点按 PDF，都会在这里打开。</string>
+  <string name="app_default_pdf_nobody">在任何应用中打开 PDF 时都使用本应用。点按 PDF，选择 PDF Tools，然后点“始终”。</string>
+  <string name="app_default_pdf_other">目前 PDF 在 %1$s 中打开。点按即可切换为 PDF Tools。</string>
+  <string name="app_default_pdf_switch_title">从 %1$s 切换</string>
+  <string name="app_default_pdf_switch_message">只有你自己能更改用于打开 PDF 的应用。在 %1$s 的设置中，点按“默认打开”，然后点“清除默认设置”。返回后再点按“默认 PDF 应用”。</string>
+  <string name="app_default_pdf_open_settings">打开 %1$s 设置</string>
+
+  <string name="app_consent_point_local">所有工具都在这部手机上运行</string>
+  <string name="app_consent_point_private">无账户，无追踪，无广告</string>
+  <string name="app_consent_point_drive">Google Drive 备份为可选项</string>
+  <string name="app_consent_point_offline">无需网络连接即可使用</string>
+  <string name="app_consent_tagline">你的文档永远不会离开这部手机。</string>
+  <string name="app_consent_read">我已阅读</string>
+  <string name="app_consent_agree">我同意</string>
+  <string name="app_consent_privacy_policy">隐私政策</string>
+  <string name="app_consent_terms_conditions">条款与条件</string>
+  <string name="app_consent_updated">最后更新于 %1$s</string>
+  <string name="app_consent_privacy_text">1. 我们收集什么\n什么都不收集。PDF Tools 没有账户、没有分析统计、没有广告，也不做崩溃报告。我们不收集、不接收、也不存储你的文档、姓名、电子邮件地址或任何标识符。\n\n2. 你的文件存放在哪里\n所有工具都完全在本设备上运行。保存的 PDF 存放在应用自己的私有存储中，其他应用无法读取。它们永远不会发送给我们，因为根本没有可以发送的地方。\n\n3. Google Drive 备份\n默认关闭，只有你开启后才会生效。开启后，应用会登录你选择的 Google 账户，并将已保存的 PDF 复制到你自己的 Google Drive。这些文件会直接从本设备传输到 Google。你可以随时在“设置”中断开连接，这会撤销应用对你账户的访问权限。Google 如何处理你 Drive 中的文件，适用 Google 自己的隐私政策。\n\n4. 权限\n相机仅在你扫描文档时使用。照片仅在你选择图片转换为 PDF 或添加签名时使用。两者都不会在后台使用，应用会在首次需要时询问。\n\n5. 从扫描件中识别文字\n将扫描的 PDF 设为可搜索时，会使用内置于应用中的文字识别模型。页面图像和从中识别出的文字都不会离开设备，也无需联网。\n\n6. 检查更新\n应用打开时，会向 GitHub 的公共 API 发送一次请求，询问是否发布了更新版本。该请求不包含任何账户、文件或标识符；GitHub 会像处理任何网站访问一样处理它，并受 GitHub 自己的隐私声明约束。如果没有网络连接，将跳过此检查。\n\n7. 儿童\n本应用不面向 13 岁以下儿童，也不会从任何年龄段的用户收集数据。\n\n8. 变更\n如果本政策发生实质性变化，应用会在你继续使用前再次向你展示。\n\n9. 联系方式\n关于本政策的问题：%1$s</string>
+  <string name="app_consent_terms_text">1. 应用\nPDF Tools 免费提供，按现状提供，供你在自己的设备上使用。\n\n2. 你的文件由你自行负责\n应用会修改你选择的文档，而部分修改无法撤销：涂黑会永久删除内容，密码会锁定文件，裁剪会丢弃页面的一部分。对于你无法承受丢失的内容，请保留自己的副本。我们没有副本，也无法为你恢复。\n\n3. 可接受的使用\n请勿使用本应用篡改文档以欺骗他人、伪造签名，或从事你所在地区违法的任何活动。在文档上放置签名图片，并不代表该文档具有法律效力；签名的 PDF 是否对任何人具有约束力，取决于你所在地的法律以及相关各方的情况。\n\n4. 无保证\n本应用不提供任何形式的保证。页面检测、文字识别和压缩在本质上都是近似的，任何工具都可能存在错误。依赖结果之前，请先核对。\n\n5. 责任限制\n在法律允许的范围内，对于因你使用本应用而造成的数据丢失、利润损失或任何间接或附带损失，我们不承担责任。\n\n6. 第三方服务\nGoogle Drive 备份为可选项，并受 Google 自身服务条款约束。\n\n7. 变更\n如果本条款发生变化，应用会要求你重新接受。继续使用即表示你接受所显示的版本。</string>
+
+  <string name="app_onb_get_started">开始使用</string>
+  <string name="app_onb_my_look">就这个了</string>
+  <string name="app_onb_line_welcome">无需账户，所有内容都保留在这部手机上。</string>
+  <string name="app_onb_line_pin">想置顶多少都行，随时都可以更改。</string>
+  <string name="app_onb_line_look">外观可以随时改变，随时可在“设置”中切换。</string>
+  <string name="app_onb_skip_intro">跳过介绍</string>
+  <string name="app_onb_note_scans">扫描更多。\n用纸更少。</string>
+  <string name="app_onb_note_contract">发出了\n那份合同。</string>
+  <string name="app_onb_note_merge">全部合并\n成一个。</string>
+  <string name="app_onb_note_compress">文件变小，\n负担变轻。</string>
+  <string name="app_onb_tagline">所有 PDF 工具。\n全都在你的手机上。\n全部免费。</string>
+  <string name="app_onb_pin_title">置顶你最爱的\n工具</string>
+  <string name="app_onb_pin_sub">置顶的工具会显示在首页顶部。</string>
+  <string name="app_onb_pin">置顶 %1$s</string>
+  <string name="app_onb_unpin">取消置顶 %1$s</string>
+  <string name="app_onb_look_title">哪种外观\n适合你？</string>
+  <string name="app_onb_look_light_chip">浅色</string>
+  <string name="app_onb_look_light_body">明亮的页面。\n干净的白纸。\n白天阅读\n更轻松。</string>
+  <string name="app_onb_look_light_name">日光</string>
+  <string name="app_onb_look_light_sub">始终浅色</string>
+  <string name="app_onb_look_auto_chip">自动</string>
+  <string name="app_onb_look_auto_body">跟随你的手机。\n白天亮，\n夜晚暗。\n无需设置。</string>
+  <string name="app_onb_look_auto_name">自动</string>
+  <string name="app_onb_look_auto_sub">与手机保持一致</string>
+  <string name="app_onb_look_dark_chip">深色</string>
+  <string name="app_onb_look_dark_body">灯光调低。\n夜间阅读\n对眼睛更友好。</string>
+  <string name="app_onb_look_dark_name">午夜</string>
+  <string name="app_onb_look_dark_sub">始终深色</string>
+</resources>

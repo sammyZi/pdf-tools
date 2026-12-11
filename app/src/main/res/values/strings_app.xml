@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Common -->
+  <string name="app_share">Share</string>
+  <string name="app_back">Back</string>
+  <string name="app_close">Close</string>
+  <string name="app_clear">Clear</string>
+  <string name="app_cancel">Cancel</string>
+  <string name="app_confirm">Confirm</string>
+  <string name="app_save">Save</string>
+  <string name="app_discard">Discard</string>
+  <string name="app_open">Open</string>
+  <string name="app_today">Today</string>
+  <string name="app_yesterday">Yesterday</string>
+  <string name="app_continue">Continue</string>
+  <string name="app_skip">Skip</string>
+  <string name="app_all_files">All files</string>
+  <string name="app_files_title">Files</string>
+  <plurals name="app_files">
+    <item quantity="one">%d file</item>
+    <item quantity="other">%d files</item>
+  </plurals>
+
+  <!-- Dialogs (Kit) -->
+  <string name="app_confirm_type_prompt">To confirm, type “%1$s” below:</string>
+  <string name="app_confirm_type_placeholder">Type \"%1$s\"</string>
+  <!-- The word a person types to confirm a destructive action; the comparison ignores case. -->
+  <string name="app_confirm_word">confirm</string>
+
+  <!-- Navigation and resume bar (App) -->
+  <string name="app_nav_tools">Tools</string>
+  <string name="app_nav_scan">Scan a document</string>
+  <string name="app_nav_files">Files</string>
+  <string name="app_nav_settings">Settings</string>
+  <string name="app_star_title">Enjoying PDF Tools?</string>
+  <string name="app_star_message">You\'ve made 5 PDFs with it. It\'s free and open source, and a star on GitHub helps other people find it.</string>
+  <string name="app_star_action">Star on GitHub</string>
+  <string name="app_not_now">Not now</string>
+  <string name="app_resume_discard_title">Discard %1$s?</string>
+  <plurals name="app_resume_discard_message">
+    <item quantity="one">The %d file you picked and the options you set will be cleared. Your files themselves aren\'t touched.</item>
+    <item quantity="other">The %d files you picked and the options you set will be cleared. Your files themselves aren\'t touched.</item>
+  </plurals>
+  <string name="app_resume_continue">Continue %1$s</string>
+  <plurals name="app_resume_still_open">
+    <item quantity="one">Still open · %d file</item>
+    <item quantity="other">Still open · %d files</item>
+  </plurals>
+
+  <!-- Home -->
+  <string name="app_home_title">Tools</string>
+  <string name="app_home_subtitle">%1$d tools. Everything runs on this phone.</string>
+  <string name="app_home_search">Merge, split, compress…</string>
+  <string name="app_home_all_tools">All tools</string>
+  <string name="app_home_pinned">Pinned · %1$d</string>
+  <string name="app_home_section_count">%1$s · %2$d</string>
+  <string name="app_home_empty_title">Nothing matches \"%1$s\"</string>
+  <string name="app_home_empty_message">No tool or saved file has that name. Try \"merge\", \"split\" or \"compress\".</string>
+  <string name="app_greeting_morning">Good morning!</string>
+  <string name="app_greeting_afternoon">Good afternoon!</string>
+  <string name="app_greeting_evening">Good evening!</string>
+  <!-- Hero card: "<greeting> Ready to [camera icon] scan?" The icon sits between the two parts; keep the leading and trailing space. -->
+  <string name="app_hero_ready">" Ready to "</string>
+  <string name="app_hero_scan">" scan?"</string>
+  <string name="app_hero_syncing">Syncing</string>
+  <string name="app_hero_synced">Synced</string>
+  <string name="app_hero_stat_today">Today</string>
+  <string name="app_hero_stat_on_phone">On phone</string>
+  <string name="app_hero_open_camera">Open camera</string>
+  <string name="app_home_recent">RECENT</string>
+  <string name="app_home_open_named">Open %1$s</string>
+  <string name="app_home_unpin">Unpin %1$s</string>
+  <string name="app_home_pin_top">Pin %1$s to the top</string>
+
+  <!-- Settings -->
+  <string name="app_settings_title">Settings</string>
+  <string name="app_settings_download">Download %1$s from GitHub</string>
+  <string name="app_settings_update_title">Update available · %1$s</string>
+  <string name="app_settings_update_message">You have %1$s. Tap to get the new version from GitHub.</string>
+  <string name="app_settings_appearance">Appearance</string>
+  <string name="app_settings_language">Language</string>
+  <!-- Language choice that follows the phone's system language -->
+  <string name="app_language_phone">Phone\'s language</string>
+  <string name="app_settings_wallpaper">Wallpaper colours</string>
+  <string name="app_settings_wallpaper_sub">Take the app\'s colours from your wallpaper instead of Tangerine and Black Cherry.</string>
+  <string name="app_settings_storage">Storage</string>
+  <string name="app_settings_saved_files">Saved files</string>
+  <string name="app_settings_space_used">Space used</string>
+  <string name="app_settings_delete_all">Delete all saved files</string>
+  <string name="app_settings_deleting">Deleting…</string>
+  <string name="app_settings_opening_pdfs">Opening PDFs</string>
+  <string name="app_settings_scanning">Scanning</string>
+  <string name="app_settings_searchable">Make scans searchable</string>
+  <string name="app_settings_searchable_sub">Reads the text when you save a scan, so you can search and copy it. Runs on this phone; saving takes a little longer.</string>
+  <string name="app_settings_drive">Google Drive</string>
+  <string name="app_settings_privacy">Privacy</string>
+  <string name="app_settings_processed_here">Processed on this phone</string>
+  <string name="app_settings_processed_here_sub">Every tool runs on the device. Your PDFs sync only with your own Google Drive, and nobody else sees them.</string>
+  <string name="app_settings_stay_here">Files stay on this phone</string>
+  <string name="app_settings_stay_here_sub">Every tool runs on the device. PDFs leave it only if you turn on Google Drive sync.</string>
+  <string name="app_settings_no_account">No account needed, no tracking</string>
+  <string name="app_settings_no_account_sub">No sign-up, no analytics, no ads.</string>
+  <string name="app_settings_offline">Works offline</string>
+  <string name="app_settings_offline_sub">Every tool works in airplane mode. Syncing waits until you\'re online.</string>
+  <string name="app_settings_about">About</string>
+  <string name="app_settings_version">Version</string>
+  <string name="app_settings_newer_version">A newer version is on GitHub</string>
+  <string name="app_settings_latest_version">Latest version</string>
+  <string name="app_settings_engine">PDF engine</string>
+  <string name="app_settings_terms">Privacy Policy &amp; Terms</string>
+  <string name="app_settings_feedback">Send feedback</string>
+  <string name="app_settings_feedback_sub">Tell us what to fix or add. Opens a short form.</string>
+  <string name="app_settings_open_source">Open source</string>
+  <string name="app_settings_star">Star PDF Tools on GitHub</string>
+  <string name="app_settings_star_sub">It\'s free and open source. A star helps other people find it.</string>
+  <string name="app_settings_delete_title">Delete all saved files?</string>
+  <plurals name="app_settings_delete_message">
+    <item quantity="one">%d file made in PDF Tools will be removed. The PDFs you picked as input are not touched.</item>
+    <item quantity="other">%d files made in PDF Tools will be removed. The PDFs you picked as input are not touched.</item>
+  </plurals>
+  <string name="app_settings_delete_action">Delete all</string>
+  <plurals name="app_settings_choice_message">
+    <item quantity="one">%d file made in PDF Tools. It\'s also in your Google Drive.</item>
+    <item quantity="other">%d files made in PDF Tools. They\'re also in your Google Drive.</item>
+  </plurals>
+  <string name="app_settings_delete_phone_only">Delete from this phone only</string>
+  <string name="app_settings_delete_phone_drive">Delete from phone and Drive</string>
+  <string name="app_settings_delete_choice_note">Phone only keeps everything in Drive; download files again from Files → Google Drive. Phone and Drive moves the Drive copies to Drive\'s Trash for 30 days.</string>
+  <string name="app_settings_drive_confirm_title">Delete from phone and Drive?</string>
+  <plurals name="app_settings_drive_confirm_message">
+    <item quantity="one">%d file will be removed from this phone. Everything in the PDF Tools folder in your Drive, folders and Drive-only files included, goes to Drive\'s Trash for 30 days.</item>
+    <item quantity="other">%d files will be removed from this phone. Everything in the PDF Tools folder in your Drive, folders and Drive-only files included, goes to Drive\'s Trash for 30 days.</item>
+  </plurals>
+
+  <!-- Settings: Google Drive -->
+  <string name="app_drive_sign_in_failed">Google sign-in failed.</string>
+  <string name="app_drive_status_off">Off</string>
+  <string name="app_drive_status_syncing">Syncing…</string>
+  <string name="app_drive_status_attention">Needs attention</string>
+  <string name="app_drive_status_synced">Synced · %1$s</string>
+  <string name="app_drive_status_never">Not synced yet</string>
+  <string name="app_drive_sync">Sync PDFs with Google Drive</string>
+  <string name="app_drive_signed_in">Signed in</string>
+  <string name="app_drive_sync_sub">Keeps your PDFs and folders the same on this phone and in your Drive</string>
+  <string name="app_drive_status">Status</string>
+  <string name="app_drive_sync_now">Sync now</string>
+  <string name="app_drive_change_account">Change account</string>
+  <string name="app_drive_change_account_sub">Sync with a different Google account</string>
+  <string name="app_drive_note">Syncs both ways whenever you save, rename, move or delete a file, and when you open Files. Deleted files go to Drive\'s Trash for 30 days. Only files made by PDF Tools are visible to the app in your Drive.</string>
+  <string name="app_drive_off_title">Turn off Drive sync?</string>
+  <string name="app_drive_off_message">PDF Tools signs out of Google Drive. Your files stay on this phone and in your Drive, but stop syncing.</string>
+  <string name="app_drive_off_action">Turn off</string>
+
+  <!-- Settings: theme picker -->
+  <string name="app_theme_system">System</string>
+  <string name="app_theme_light">Light</string>
+  <string name="app_theme_dark">Dark</string>
+
+  <!-- Default PDF app -->
+  <string name="app_default_pdf">Default PDF app</string>
+  <string name="app_default_pdf_us">PDFs you tap in any app open here.</string>
+  <string name="app_default_pdf_nobody">Make PDFs from any app open here. Tap, pick PDF Tools, then Always.</string>
+  <string name="app_default_pdf_other">PDFs open in %1$s now. Tap to switch to PDF Tools.</string>
+  <string name="app_default_pdf_switch_title">Switch from %1$s</string>
+  <string name="app_default_pdf_switch_message">Only you can change which app opens PDFs. In %1$s\'s settings, tap Open by default, then Clear defaults. Come back and tap Default PDF app again.</string>
+  <string name="app_default_pdf_open_settings">Open %1$s settings</string>
+
+  <!-- Consent -->
+  <string name="app_consent_point_local">Every tool runs on this phone</string>
+  <string name="app_consent_point_private">No account, no tracking, no ads</string>
+  <string name="app_consent_point_drive">Google Drive backup is optional</string>
+  <string name="app_consent_point_offline">Works with no connection</string>
+  <string name="app_consent_tagline">Your documents never leave this phone.</string>
+  <string name="app_consent_read">I have read the</string>
+  <string name="app_consent_agree">I agree to the</string>
+  <string name="app_consent_privacy_policy">Privacy Policy</string>
+  <string name="app_consent_terms_conditions">Terms &amp; Conditions</string>
+  <string name="app_consent_updated">Last updated %1$s</string>
+  <!-- %1$s is the contact email address. -->
+  <string name="app_consent_privacy_text">1. What we collect\nNothing. PDF Tools has no accounts, no analytics, no advertising and no crash reporting. We do not collect, receive or store your documents, your name, your email address or any identifier.\n\n2. Where your files live\nEvery tool runs entirely on this device. Saved PDFs are kept in the app\'s own private storage, which other apps cannot read. They are never sent to us, because there is nowhere to send them to.\n\n3. Google Drive backup\nOff unless you turn it on. When you do, the app signs in to the Google account you choose and copies your saved PDFs to your own Google Drive. Those files travel from this phone to Google directly. You can disconnect at any time in Settings, which revokes the app\'s access to your account. What Google does with files in your Drive is covered by Google\'s own privacy policy.\n\n4. Permissions\nCamera is used only while you are scanning a document. Photos is used only when you pick an image to turn into a PDF or to place a signature. Neither is used in the background, and the app asks the first time it needs each one.\n\n5. Reading text from scans\nMaking a scanned PDF searchable uses a text recognition model built into the app. The page images and the text read from them never leave the device, and it needs no connection.\n\n6. Update check\nWhen the app opens, it asks GitHub\'s public API once whether a newer version has been published. The request carries no account, file or identifier; GitHub sees it like any website visit, under GitHub\'s own privacy statement. Without a connection the check is simply skipped.\n\n7. Children\nThe app is not directed at children under 13, and collects no data from anyone of any age.\n\n8. Changes\nIf this policy changes in a way that matters, the app will show it to you again before you carry on.\n\n9. Contact\nQuestions about this policy: %1$s</string>
+  <string name="app_consent_terms_text">1. The app\nPDF Tools is provided free of charge, as is, for use on your own device.\n\n2. Your files are your responsibility\nThe app changes documents you choose, and some changes cannot be undone: redaction removes content for good, a password locks a file, cropping discards part of a page. Keep your own copy of anything you cannot afford to lose. We have no copy and cannot recover one for you.\n\n3. Acceptable use\nDo not use the app to alter documents in order to deceive anyone, to forge a signature, or for anything unlawful where you live. Placing a signature image on a document is not a statement about that document\'s legal standing — whether a signed PDF binds anyone depends on your local law and on the parties involved.\n\n4. No warranty\nThe app comes with no warranty of any kind. Page detection, text recognition and compression are approximate by their nature, and any tool may contain errors. Check the result before you rely on it.\n\n5. Limitation of liability\nSo far as the law allows, we are not liable for lost data, lost profits, or any indirect or consequential loss arising from your use of the app.\n\n6. Third-party services\nGoogle Drive backup is optional and is governed by Google\'s own terms of service.\n\n7. Changes\nIf these terms change, the app will ask you to accept them again. Continuing to use it means you accept the version shown.</string>
+
+  <!-- Onboarding -->
+  <string name="app_onb_get_started">Get started</string>
+  <string name="app_onb_my_look">That\'s my look</string>
+  <string name="app_onb_line_welcome">No account needed. Everything stays on this phone.</string>
+  <string name="app_onb_line_pin">Pin as many as you like. Change these anytime.</string>
+  <string name="app_onb_line_look">A good fit can change. Switch anytime in Settings.</string>
+  <string name="app_onb_skip_intro">Skip the intro</string>
+  <!-- Handwritten notes on the sticky notes; \n marks line breaks. -->
+  <string name="app_onb_note_scans">More scans.\nLess paper.</string>
+  <string name="app_onb_note_contract">Sent that\ncontract.</string>
+  <string name="app_onb_note_merge">merged them\nall in one.</string>
+  <string name="app_onb_note_compress">tiny files,\nbig relief.</string>
+  <string name="app_onb_tagline">Every PDF tool.\nAll on your phone.\nAll free.</string>
+  <string name="app_onb_pin_title">Pin Your\nFavourite Tools</string>
+  <string name="app_onb_pin_sub">Pinned tools sit at the top of Home.</string>
+  <string name="app_onb_pin">Pin %1$s</string>
+  <string name="app_onb_unpin">Unpin %1$s</string>
+  <string name="app_onb_look_title">Which Look\nSuits You?</string>
+  <string name="app_onb_look_light_chip">LIGHT</string>
+  <string name="app_onb_look_light_body">Bright pages.\nClean white paper.\nEasy daytime\nreading.</string>
+  <string name="app_onb_look_light_name">Daylight</string>
+  <string name="app_onb_look_light_sub">Always light</string>
+  <string name="app_onb_look_auto_chip">AUTO</string>
+  <string name="app_onb_look_auto_body">Follows your phone.\nLight by day,\ndark by night.\nNothing to set.</string>
+  <string name="app_onb_look_auto_name">Auto</string>
+  <string name="app_onb_look_auto_sub">Matches your phone</string>
+  <string name="app_onb_look_dark_chip">DARK</string>
+  <string name="app_onb_look_dark_body">Lights down low.\nEasy on the eyes\nfor late-night\nreading.</string>
+  <string name="app_onb_look_dark_name">Midnight</string>
+  <string name="app_onb_look_dark_sub">Always dark</string>
+</resources>

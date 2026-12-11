@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">آپشنز</string>
+  <string name="screen_back">واپس</string>
+  <string name="screen_save">محفوظ کریں</string>
+  <string name="screen_discard">ضائع کریں</string>
+  <string name="screen_cancel">منسوخ کریں</string>
+  <string name="screen_open">کھولیں</string>
+  <string name="screen_share">شیئر کریں</string>
+  <string name="screen_undo">واپس لیں</string>
+  <string name="screen_remove">ہٹائیں</string>
+  <string name="screen_password">پاس ورڈ</string>
+  <string name="screen_err_read">یہ PDF پڑھی نہیں جا سکی۔</string>
+  <string name="screen_pw_title">پاس ورڈ سے محفوظ PDF</string>
+  <string name="screen_pw_wrong">یہ پاس ورڈ اسے نہیں کھولتا۔ دوبارہ کوشش کریں۔</string>
+  <string name="screen_show_password">پاس ورڈ دکھائیں</string>
+  <string name="screen_hide_password">پاس ورڈ چھپائیں</string>
+  <string name="screen_go_to_page">صفحے پر جائیں</string>
+  <string name="screen_page_number">صفحہ نمبر</string>
+  <string name="screen_go">جائیں</string>
+  <string name="screen_page_range">1 سے %1$d</string>
+  <string name="screen_page_n">صفحہ %1$d</string>
+  <string name="screen_page_of">صفحہ %2$d میں سے %1$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="one">%d صفحہ</item>
+    <item quantity="other">%d صفحات</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="one">%d علاقہ</item>
+    <item quantity="other">%d علاقے</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="one">%d نشان</item>
+    <item quantity="other">%d نشانات</item>
+  </plurals>
+
+  <string name="screen_editor_organize">صفحات ترتیب دیں</string>
+  <string name="screen_editor_workflow">مرحلے شامل کریں</string>
+  <string name="screen_editor_redact">سیاہ کرنے کے لیے نشان لگائیں</string>
+  <string name="screen_editor_crop">کراپ یا سائز بدلیں</string>
+  <string name="screen_editor_fillsign">بھریں اور دستخط کریں</string>
+  <string name="screen_editor_details">تفصیلات</string>
+
+  <string name="screen_detail_title">عنوان</string>
+  <string name="screen_detail_title_hint">بے عنوان</string>
+  <string name="screen_detail_author">مصنف</string>
+  <string name="screen_detail_author_hint">آپ کا نام</string>
+  <string name="screen_detail_subject">موضوع</string>
+  <string name="screen_detail_subject_hint">یہ کس بارے میں ہے</string>
+  <string name="screen_detail_keywords">کلیدی الفاظ</string>
+  <string name="screen_detail_keywords_hint">انوائس، 2026، ٹیکس</string>
+  <string name="screen_details_choose">تفصیلات دیکھنے اور بدلنے کے لیے ایک PDF چنیں۔</string>
+  <string name="screen_details_hint">کوئی خانہ خالی چھوڑیں تو وہ ہٹ جائے گا۔</string>
+
+  <string name="screen_tools">ٹولز</string>
+  <string name="screen_unpin">ہوم سے پن ہٹائیں</string>
+  <string name="screen_pin">ہوم کے سب سے اوپر پن کریں</string>
+  <string name="screen_choose_pdfs">PDFs چنیں</string>
+  <string name="screen_choose_pdf">ایک PDF چنیں</string>
+  <string name="screen_device_storage">آلے کی اسٹوریج</string>
+  <string name="screen_device_storage_sub">Drive، Downloads، فون</string>
+  <string name="screen_app_files">ایپ کی فائلیں</string>
+  <string name="screen_app_files_sub_drive">یہاں یا Drive میں محفوظ</string>
+  <string name="screen_app_files_sub">PDF Tools میں محفوظ</string>
+  <string name="screen_device">آلہ</string>
+  <string name="screen_reorder_hint">ترتیب بدلنے کے لیے تیر استعمال کریں، یا کوئی فائل دبا کر گھسیٹیں۔</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">پیش نظارہ تیار ہو رہا ہے…</string>
+  <string name="screen_preview_result">نتیجے کا پیش نظارہ</string>
+  <string name="screen_err_too_big">یہ PDF اتنی بڑی ہے کہ اس فون پر ایک ساتھ کام نہیں ہو سکتا۔ پہلے اسے تقسیم کرنے کی کوشش کریں۔</string>
+  <string name="screen_err_generic">اس PDF کے ساتھ کچھ غلط ہو گیا۔</string>
+  <plurals name="screen_files_saved">
+    <item quantity="one">%d فائل محفوظ</item>
+    <item quantity="other">%d فائلیں محفوظ</item>
+  </plurals>
+  <string name="screen_saved">محفوظ</string>
+  <string name="screen_open_files">Files کھولیں</string>
+  <string name="screen_share_zip">سب کو ایک ZIP کے طور پر شیئر کریں</string>
+  <string name="screen_use_another">کوئی اور فائل استعمال کریں</string>
+  <string name="screen_preview">پیش نظارہ</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="one">یہ %d فائل بناتا ہے۔ کھولنے کے لیے ایک تھپتھپائیں۔</item>
+    <item quantity="other">یہ %d فائلیں بناتا ہے۔ کھولنے کے لیے ایک تھپتھپائیں۔</item>
+  </plurals>
+  <string name="screen_save_as">اس نام سے محفوظ کریں</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="one">%d فائل میں سے ہر ایک اس نام سے شروع ہوگی۔</item>
+    <item quantity="other">%d فائلوں میں سے ہر ایک اس نام سے شروع ہوگی۔</item>
+  </plurals>
+  <string name="screen_saved_in_files">Files میں محفوظ ہو گیا۔</string>
+  <string name="screen_file_name">فائل کا نام</string>
+  <string name="screen_move_earlier">پہلے لے جائیں</string>
+  <string name="screen_move_later">بعد میں لے جائیں</string>
+  <string name="screen_pw_unlock_body">یہاں استعمال کرنے کے لیے “%1$s” کا پاس ورڈ درج کریں۔</string>
+  <string name="screen_skip">چھوڑیں</string>
+  <string name="screen_unlock">انلاک کریں</string>
+
+  <string name="screen_organize_empty">ایک PDF چننے کے بعد آپ کے صفحات یہاں نظر آئیں گے۔</string>
+  <string name="screen_err_read_damaged">یہ PDF پڑھی نہیں جا سکی۔ ہو سکتا ہے یہ خراب ہو یا پاس ورڈ سے محفوظ ہو۔</string>
+  <plurals name="screen_keeping">
+    <item quantity="one">%2$d میں سے %1$d صفحہ رکھا جا رہا ہے۔ گھسیٹنے کے لیے صفحے کو دبائے رکھیں۔</item>
+    <item quantity="other">%2$d میں سے %1$d صفحات رکھے جا رہے ہیں۔ گھسیٹنے کے لیے صفحے کو دبائے رکھیں۔</item>
+  </plurals>
+  <string name="screen_reset">ری سیٹ کریں</string>
+  <string name="screen_keep_page">صفحہ %1$d رکھیں</string>
+  <string name="screen_rotate_page">صفحہ %1$d گھمائیں</string>
+  <string name="screen_remove_page">صفحہ %1$d ہٹائیں، پوزیشن %2$d</string>
+
+  <string name="screen_wm_choose">پہلے صفحے پر واٹر مارک دیکھنے کے لیے ایک PDF چنیں۔</string>
+  <string name="screen_preview_page1">پیش نظارہ · صفحہ 1</string>
+
+  <string name="screen_step_unavailable">غیر دستیاب مرحلہ</string>
+  <string name="screen_remove_step">مرحلہ ہٹائیں</string>
+  <string name="screen_reorder">ترتیب بدلیں</string>
+  <string name="screen_workflow_hint_steps">مرحلے اوپر سے نیچے چلتے ہیں۔ ملائیں اور Mix تمام فائلوں کو جوڑتے ہیں؛ دوسرے مرحلے ہر فائل پر چلتے ہیں۔ ہینڈلز گھسیٹ کر ترتیب بدلیں۔ مزید شامل کریں:</string>
+  <string name="screen_workflow_hint_empty">چلانے کے لیے مرحلے ترتیب سے چنیں۔ پہلے انہیں ملانے کے لیے کئی PDFs چنیں۔</string>
+
+  <string name="screen_prev_page">پچھلا صفحہ</string>
+  <string name="screen_next_page">اگلا صفحہ</string>
+
+  <string name="screen_redact_choose">ایک PDF چنیں، پھر جس چیز کو سیاہ کرنا ہو اس پر گھسیٹیں۔</string>
+  <string name="screen_clear_page">صفحہ صاف کریں</string>
+  <string name="screen_redact_summary">%2$s پر %1$s سیاہ کیے جائیں گے۔ ہٹانے کے لیے کسی باکس کو تھپتھپائیں۔</string>
+  <string name="screen_redact_drag">جس چیز کو سیاہ کرنا ہو اس پر گھسیٹیں۔</string>
+  <string name="screen_redact_note">آپ کے نشان شدہ صفحات تصاویر بن جاتے ہیں، اس لیے کسی باکس کے نیچے کی کوئی چیز نہ کاپی ہو سکتی ہے، نہ تلاش ہو سکتی ہے، نہ ظاہر کی جا سکتی ہے۔</string>
+
+  <string name="screen_crop_choose">ایک PDF چنیں، پھر صفحے کا صرف حصہ رکھنے کے لیے کونے اندر کھینچیں۔</string>
+  <string name="screen_resize_note">ہر صفحہ اوپر دیے گئے سائز میں اس کی شکل برقرار رکھتے ہوئے فٹ کیا جاتا ہے۔ کچھ بھی کٹتا نہیں۔</string>
+  <string name="screen_auto_progress">%2$d میں سے %1$d…</string>
+  <string name="screen_cropping">کراپ ہو رہا ہے…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="one">خودکار کراپ نے %2$d میں سے %1$d صفحہ تراشا۔ ایڈجسٹ کرنے کے لیے کوئی بھی کونا گھسیٹیں۔</item>
+    <item quantity="other">خودکار کراپ نے %2$d میں سے %1$d صفحات تراشے۔ ایڈجسٹ کرنے کے لیے کوئی بھی کونا گھسیٹیں۔</item>
+  </plurals>
+  <string name="screen_trimmed">تراشا گیا۔ ایڈجسٹ کرنے کے لیے کوئی بھی کونا گھسیٹیں۔</string>
+  <string name="screen_nothing_all">تراشنے کو کچھ نہیں: ہر صفحہ پہلے ہی اپنے کناروں تک ہے۔</string>
+  <string name="screen_nothing_page">تراشنے کو کچھ نہیں: یہ صفحہ پہلے ہی اپنے کناروں تک ہے۔</string>
+  <string name="screen_err_auto_crop">خودکار کراپ یہ PDF نہیں پڑھ سکا۔</string>
+  <string name="screen_apply_all">سب پر لاگو کریں</string>
+  <string name="screen_reset_page">صفحہ ری سیٹ کریں</string>
+  <string name="screen_auto_crop">خودکار کراپ</string>
+  <string name="screen_auto_crop_all">سب کو خودکار کراپ</string>
+  <plurals name="screen_cropped">
+    <item quantity="one">%d صفحہ کراپ ہوا۔ ہر صفحے کا اپنا فریم ہے — اسے پورا رکھنے کے لیے کسی کو نہ چھیڑیں۔</item>
+    <item quantity="other">%d صفحات کراپ ہوئے۔ ہر صفحے کا اپنا فریم ہے — اسے پورا رکھنے کے لیے کسی کو نہ چھیڑیں۔</item>
+  </plurals>
+  <string name="screen_crop_hint">کونے اندر کھینچیں، یا حاشیے تراشنے کے لیے خودکار کراپ تھپتھپائیں۔ ہر صفحے کا اپنا فریم ہے۔</string>
+
+  <string name="screen_fill_choose">ایک PDF چنیں، پھر اس پر لکھیں اور اپنا دستخط اس جگہ رکھیں جہاں ہونا چاہیے۔</string>
+  <string name="screen_pen_black">سیاہ</string>
+  <string name="screen_pen_blue">نیلا</string>
+  <string name="screen_pen_red">سرخ</string>
+  <string name="screen_pen_green">سبز</string>
+  <string name="screen_pen_grey">سرمئی</string>
+  <string name="screen_edit_text">متن میں ترمیم کریں</string>
+  <string name="screen_smaller">چھوٹا</string>
+  <string name="screen_bigger">بڑا</string>
+  <string name="screen_colour">رنگ</string>
+  <string name="screen_opacity">شفافیت</string>
+  <string name="screen_rotate">گھمائیں</string>
+  <string name="screen_turn_left">بائیں گھمائیں</string>
+  <string name="screen_turn_right">دائیں گھمائیں</string>
+  <string name="screen_straighten">سیدھا کریں</string>
+  <string name="screen_text">متن</string>
+  <string name="screen_signature">دستخط</string>
+  <string name="screen_picture">تصویر</string>
+  <string name="screen_err_picture_format">JPEG یا PNG تصویر چنیں۔ HEIC، WebP اور دوسرے فارمیٹ یہاں PDF میں نہیں جا سکتے۔</string>
+  <plurals name="screen_items_added">
+    <item quantity="one">%d آئٹم شامل ہوا۔ منتقل کرنے کے لیے کوئی بھی چیز گھسیٹیں؛ سائز، رنگ، شفافیت یا گھماؤ کے لیے تھپتھپائیں۔</item>
+    <item quantity="other">%d آئٹمز شامل ہوئے۔ منتقل کرنے کے لیے کوئی بھی چیز گھسیٹیں؛ سائز، رنگ، شفافیت یا گھماؤ کے لیے تھپتھپائیں۔</item>
+  </plurals>
+  <string name="screen_fill_empty">متن کی ایک سطر یا اپنے دستخط کی تصویر شامل کریں، پھر اسے جہاں چاہیں گھسیٹیں۔</string>
+  <string name="screen_add_text">متن شامل کریں</string>
+  <string name="screen_text_placeholder">صفحے پر جو لکھنا ہے وہ ٹائپ کریں</string>
+  <string name="screen_add">شامل کریں</string>
+  <string name="screen_err_text_latin">صفحے کے متن میں صرف لاطینی حروف، ہندسے اور عام علامات استعمال ہو سکتی ہیں۔</string>
+  <string name="screen_err_text_dropped">کچھ حروف PDF صفحے پر نہیں لکھے جا سکتے اور چھوڑ دیے گئے۔</string>
+
+  <string name="screen_sig_title">آپ کا دستخط</string>
+  <string name="screen_sig_drawing">انگلی سے دستخط کریں۔ اگلی بار کے لیے یہ اس فون پر محفوظ ہوگا۔</string>
+  <string name="screen_sig_saved">اس فون پر محفوظ ہے۔</string>
+  <string name="screen_sign_here">یہاں دستخط کریں</string>
+  <string name="screen_sig_saved_desc">آپ کا محفوظ دستخط</string>
+  <string name="screen_clear">صاف کریں</string>
+  <string name="screen_save_use">محفوظ کریں اور استعمال کریں</string>
+  <string name="screen_draw_new">نیا بنائیں</string>
+  <string name="screen_use_it">استعمال کریں</string>
+
+  <string name="screen_err_open">یہ PDF نہیں کھل سکی۔ ہو سکتا ہے یہ خراب ہو۔</string>
+  <string name="screen_err_save_markup">نشان محفوظ نہیں ہو سکے: %1$s</string>
+  <string name="screen_unknown_error">نامعلوم خرابی</string>
+  <string name="screen_close_markup">نشان بند کریں</string>
+  <string name="screen_select_or_draw">متن منتخب کریں یا لکھیں</string>
+  <string name="screen_close_search">تلاش بند کریں</string>
+  <string name="screen_search_hint">اس PDF میں تلاش کریں</string>
+  <string name="screen_prev_match">پچھلا میچ</string>
+  <string name="screen_next_match">اگلا میچ</string>
+  <string name="screen_search">تلاش</string>
+  <string name="screen_mark_up">نشان لگائیں</string>
+  <string name="screen_pdf_tools">اس PDF کے ٹولز</string>
+  <string name="screen_more">مزید</string>
+  <string name="screen_page_thumbnails">صفحات کے تھمب نیلز</string>
+  <string name="screen_discard_markup">نشانات ضائع کریں؟</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="one">%d نشان جو آپ نے محفوظ نہیں کیا، ضائع ہو جائے گا۔</item>
+    <item quantity="other">%d نشانات جو آپ نے محفوظ نہیں کیے، ضائع ہو جائیں گے۔</item>
+  </plurals>
+  <string name="screen_use_tool">اس PDF پر ٹول استعمال کریں</string>
+  <string name="screen_print">پرنٹ</string>
+  <string name="screen_open_other_app">کسی اور ایپ میں کھولیں</string>
+  <string name="screen_pw_open_body">اسے کھولنے کے لیے “%1$s” کا پاس ورڈ درج کریں۔</string>
+</resources>

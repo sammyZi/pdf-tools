@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">هل تريد حفظ التغييرات؟</string>
+  <string name="scan_save_scan_title">هل تريد حفظ هذا المسح؟</string>
+  <string name="scan_edited_after_save">لقد عدّلت هذا المسح بعد حفظ ملف PDF.</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="zero">%d صفحة، لم تُحفظ كملف PDF بعد.</item>
+    <item quantity="one">%d صفحة، لم تُحفظ كملف PDF بعد.</item>
+    <item quantity="two">%d صفحتان، لم تُحفظا كملف PDF بعد.</item>
+    <item quantity="few">%d صفحات، لم تُحفظ كملف PDF بعد.</item>
+    <item quantity="many">%d صفحة، لم تُحفظ كملف PDF بعد.</item>
+    <item quantity="other">%d صفحة، لم تُحفظ كملف PDF بعد.</item>
+  </plurals>
+  <string name="scan_update_pdf">تحديث PDF</string>
+  <string name="scan_save_pdf">حفظ PDF</string>
+  <string name="scan_keep_draft">الاحتفاظ كمسودة</string>
+  <string name="scan_discard_changes">تجاهل التغييرات</string>
+  <string name="scan_discard_scan">تجاهل المسح</string>
+  <string name="scan_drafts_note">تبقى المسودات في المسح ← المسوحات الأخيرة حتى بعد إغلاق التطبيق.</string>
+  <string name="scan_continue_title">هل تريد متابعة المسح غير المحفوظ؟</string>
+  <plurals name="scan_pages">
+    <item quantity="zero">%d صفحة</item>
+    <item quantity="one">%d صفحة</item>
+    <item quantity="two">%d صفحتان</item>
+    <item quantity="few">%d صفحات</item>
+    <item quantity="many">%d صفحة</item>
+    <item quantity="other">%d صفحة</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">متابعة التعديل</string>
+  <string name="scan_start_new">بدء مسح جديد</string>
+  <string name="scan_discard_its_changes">تجاهل تغييراته</string>
+  <string name="scan_discard_it">تجاهله</string>
+  <string name="scan_save_failed_title">تعذّر حفظ ملف PDF</string>
+  <string name="scan_ok">حسنًا</string>
+  <string name="scan_error_generic">حدث خطأ ما.</string>
+  <string name="scan_error_no_pages">يلزم صفحة واحدة على الأقل لإنشاء ملف PDF.</string>
+  <string name="scan_default_name">مسح %1$s</string>
+
+  <string name="scan_kind_whiteboard">السبورة البيضاء</string>
+  <string name="scan_kind_book">كتاب</string>
+  <string name="scan_kind_document">مستند</string>
+  <string name="scan_kind_id_card">بطاقة هوية</string>
+  <string name="scan_kind_business_card">بطاقة عمل</string>
+
+  <string name="scan_status_whiteboard">ضع السبورة البيضاء كاملة داخل الإطار</string>
+  <string name="scan_status_capturing">جارٍ الالتقاط…</string>
+  <string name="scan_status_id_back">اقلب البطاقة والتقط الوجه الخلفي</string>
+  <string name="scan_status_id_front">التقط الوجه الأمامي للبطاقة</string>
+  <string name="scan_status_manual">وازن الصفحة ثم اضغط زر الالتقاط</string>
+  <string name="scan_status_steady_capturing">جارٍ الالتقاط… ثبّت الجهاز</string>
+  <string name="scan_status_not_found">لم يُعثر على مستند. التقط يدويًا.</string>
+  <string name="scan_status_hold_steady">ثبّت الجهاز</string>
+  <string name="scan_status_looking">جارٍ البحث عن مستند</string>
+
+  <string name="scan_close">إغلاق</string>
+  <string name="scan_retake_page">إعادة التقاط الصفحة</string>
+  <string name="scan_recent_scans">المسوحات الأخيرة</string>
+  <string name="scan_flash_off">الفلاش مطفأ</string>
+  <string name="scan_flash_auto">الفلاش تلقائي</string>
+  <string name="scan_flash_on">الفلاش مُشغّل</string>
+  <string name="scan_no_front_flash">لا يوجد فلاش في الكاميرا الأمامية</string>
+  <string name="scan_switch_back">التبديل إلى الكاميرا الخلفية</string>
+  <string name="scan_switch_front">التبديل إلى الكاميرا الأمامية</string>
+  <string name="scan_auto_off_action">إيقاف الالتقاط التلقائي</string>
+  <string name="scan_auto_on_action">تشغيل الالتقاط التلقائي</string>
+  <string name="scan_auto">تلقائي</string>
+  <string name="scan_manual">يدوي</string>
+  <string name="scan_camera_access">اسمح بالوصول إلى الكاميرا لمسح المستندات.</string>
+  <string name="scan_open_settings">فتح الإعدادات</string>
+  <string name="scan_allow_camera">السماح بالكاميرا</string>
+  <string name="scan_front_captured">تم التقاط الوجه الأمامي</string>
+  <string name="scan_capture_back">الآن التقط الوجه الخلفي</string>
+  <string name="scan_retake">إعادة التقاط</string>
+  <string name="scan_open">فتح</string>
+  <string name="scan_share">مشاركة</string>
+  <string name="scan_import_gallery">استيراد من المعرض</string>
+  <string name="scan_capture">التقاط</string>
+  <plurals name="scan_review_pages">
+    <item quantity="zero">مراجعة %d صفحة</item>
+    <item quantity="one">مراجعة %d صفحة</item>
+    <item quantity="two">مراجعة %d صفحتين</item>
+    <item quantity="few">مراجعة %d صفحات</item>
+    <item quantity="many">مراجعة %d صفحة</item>
+    <item quantity="other">مراجعة %d صفحة</item>
+  </plurals>
+
+  <string name="scan_recent_empty">تظهر هنا المسوحات التي تنشئها، لتتمكن من تعديلها مجددًا لاحقًا.</string>
+  <string name="scan_state_draft">مسودة</string>
+  <string name="scan_state_unsaved">تغييرات غير محفوظة</string>
+  <string name="scan_state_saved">محفوظ</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">فتح PDF</string>
+  <string name="scan_delete_scan">حذف المسح</string>
+  <string name="scan_delete_scan_title">هل تريد حذف هذا المسح؟</string>
+  <string name="scan_delete_scan_msg">ستُحذف الصور والتعديلات. ملف PDF الذي حفظته من قبل يبقى في الملفات.</string>
+  <string name="scan_delete">حذف</string>
+
+  <string name="scan_cancel_selection">إلغاء التحديد</string>
+  <string name="scan_selected">تم تحديد %d</string>
+  <string name="scan_select_all">تحديد الكل</string>
+  <string name="scan_back">رجوع</string>
+  <string name="scan_rename">إعادة تسمية</string>
+  <string name="scan_rename_title">إعادة تسمية المسح</string>
+  <string name="scan_add_pages">إضافة صفحات</string>
+  <string name="scan_page_size">حجم الصفحة</string>
+  <string name="scan_apply_all">تطبيق على كل الصفحات</string>
+  <string name="scan_applied_all">تم التطبيق على كل الصفحات</string>
+  <string name="scan_done">تم</string>
+  <string name="scan_cancel">إلغاء</string>
+  <string name="scan_reset">إعادة ضبط</string>
+
+  <string name="scan_tool_add">إضافة</string>
+  <string name="scan_tool_crop">قص</string>
+  <string name="scan_tool_rotate">تدوير</string>
+  <string name="scan_tool_filters">المرشّحات</string>
+  <string name="scan_tool_adjust">ضبط</string>
+  <string name="scan_tool_cleanup">تنظيف</string>
+  <string name="scan_tool_markup">التعليق</string>
+  <string name="scan_tool_resize">تغيير الحجم</string>
+  <string name="scan_tool_reorder">ترتيب</string>
+  <string name="scan_tool_delete">حذف</string>
+
+  <string name="scan_reorder_title">ترتيب الصفحات</string>
+  <string name="scan_reorder_hint">اضغط مطولًا على صفحة واسحبها إلى مكان جديد.</string>
+  <string name="scan_delete_page_title">هل تريد حذف هذه الصفحة؟</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="zero">هل تريد حذف %d صفحة؟</item>
+    <item quantity="one">هل تريد حذف %d صفحة؟</item>
+    <item quantity="two">هل تريد حذف %d صفحتين؟</item>
+    <item quantity="few">هل تريد حذف %d صفحات؟</item>
+    <item quantity="many">هل تريد حذف %d صفحة؟</item>
+    <item quantity="other">هل تريد حذف %d صفحة؟</item>
+  </plurals>
+  <string name="scan_delete_page_msg">سيؤدي هذا إلى إزالة الصفحة من المسح. ولا يمكن التراجع عن ذلك.</string>
+  <string name="scan_reset_page_title">هل تريد إعادة ضبط هذه الصفحة؟</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="zero">هل تريد إعادة ضبط %d صفحة؟</item>
+    <item quantity="one">هل تريد إعادة ضبط %d صفحة؟</item>
+    <item quantity="two">هل تريد إعادة ضبط %d صفحتين؟</item>
+    <item quantity="few">هل تريد إعادة ضبط %d صفحات؟</item>
+    <item quantity="many">هل تريد إعادة ضبط %d صفحة؟</item>
+    <item quantity="other">هل تريد إعادة ضبط %d صفحة؟</item>
+  </plurals>
+  <string name="scan_reset_msg">يعود القص إلى الحواف المكتشفة، وتُمسح الدوران والمرشّح والسطوع والتباين والتنظيف والتعليقات.</string>
+
+  <string name="scan_filter_original">اللون الأصلي</string>
+  <string name="scan_filter_auto">تلوين تلقائي</string>
+  <string name="scan_filter_light">نص فاتح</string>
+  <string name="scan_filter_gray">تدرج رمادي</string>
+  <string name="scan_filter_whiteboard">السبورة البيضاء</string>
+  <string name="scan_brightness">السطوع</string>
+  <string name="scan_contrast">التباين</string>
+
+  <string name="scan_size_fit">الحجم الأصلي</string>
+  <string name="scan_size_a4_portrait">A4 عمودي</string>
+  <string name="scan_size_a4_landscape">A4 أفقي</string>
+  <string name="scan_size_a5_portrait">A5 عمودي</string>
+  <string name="scan_size_a5_landscape">A5 أفقي</string>
+  <string name="scan_size_letter_portrait">Letter عمودي</string>
+  <string name="scan_size_letter_landscape">Letter أفقي</string>
+  <string name="scan_size_legal_portrait">Legal عمودي</string>
+  <string name="scan_size_legal_landscape">Legal أفقي</string>
+
+  <string name="scan_side_front">الأمامي</string>
+  <string name="scan_side_back">الخلفي</string>
+  <string name="scan_auto_detect">اكتشاف تلقائي</string>
+  <string name="scan_no_crop">بلا قص</string>
+
+  <string name="scan_brush">فرشاة</string>
+  <string name="scan_area">منطقة</string>
+  <string name="scan_pen">قلم</string>
+  <string name="scan_rectangle">مستطيل</string>
+  <string name="scan_ellipse">بيضاوي</string>
+  <string name="scan_undo">تراجع</string>
+  <string name="scan_clear">مسح</string>
+  <string name="scan_pen_size">الحجم %d</string>
+  <string name="scan_paper_color">لون الورق</string>
+  <string name="scan_swatch_auto">تلقائي</string>
+  <string name="scan_choose_color">اختر لونًا</string>
+  <string name="scan_pick_color">اختر لونًا من الصفحة</string>
+  <string name="scan_hint_sampling">اضغط الصفحة لاستخدام لونها.</string>
+  <string name="scan_hint_cleanup">ارسم فوق البقع أو البصمات أو العلامات. يستخدم \"تلقائي\" لون الورق.</string>
+</resources>

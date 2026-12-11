@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">الالتقاط</string>
+  <string name="tools_section_combine">الدمج والتقسيم</string>
+  <string name="tools_section_arrange">ترتيب الصفحات</string>
+  <string name="tools_section_fill">التعبئة والتعليق</string>
+  <string name="tools_section_protect">الحماية والتصغير</string>
+  <string name="tools_section_automate">الأتمتة</string>
+
+  <string name="tools_scan_title">مسح مستند</string>
+  <string name="tools_scan_desc">استخدم الكاميرا لمسح أي مستند وتصديره كملف PDF، ويتم ذلك على هاتفك.</string>
+  <string name="tools_scan_cta">إنشاء PDF</string>
+  <string name="tools_scan_doing">جارٍ إنشاء PDF</string>
+
+  <string name="tools_workflow_title">منشئ سير عمل PDF</string>
+  <string name="tools_workflow_desc">اختر ملفًا أو أكثر من PDF، ثم اربط أي أدوات بالترتيب — دمج وعلامة مائية وضغط وتقسيم والمزيد دفعة واحدة.</string>
+  <string name="tools_workflow_cta">تشغيل سير العمل</string>
+  <string name="tools_workflow_doing">جارٍ تنفيذ خطواتك</string>
+
+  <string name="tools_merge_title">دمج ملفات PDF</string>
+  <string name="tools_merge_desc">ادمج عدة ملفات PDF في مستند واحد. رتّب الملفات قبل الدمج.</string>
+  <string name="tools_merge_cta">دمج ملفات PDF</string>
+  <string name="tools_merge_doing">جارٍ الدمج</string>
+
+  <string name="tools_alternate_title">تبادل وخلط PDF</string>
+  <string name="tools_alternate_desc">ادمج صفحات ملفين أو أكثر بالتناوب، صفحة من كل ملف بالدور.</string>
+  <string name="tools_alternate_cta">خلط الصفحات</string>
+  <string name="tools_alternate_doing">جارٍ تبادل الصفحات</string>
+
+  <string name="tools_compress_title">ضغط PDF</string>
+  <string name="tools_compress_desc">صغّر الصور والمسوحات داخل ملف PDF ليصبح الملف أصغر بكثير. يبقى النص واضحًا.</string>
+  <string name="tools_compress_cta">ضغط PDF</string>
+  <string name="tools_compress_doing">جارٍ إعادة ضغط الصور</string>
+
+  <string name="tools_split_title">تقسيم PDF</string>
+  <string name="tools_split_desc">افصل ملف PDF إلى صفحات منفردة أو استخرج نطاقات محددة.</string>
+  <string name="tools_split_cta">تقسيم PDF</string>
+  <string name="tools_split_doing">جارٍ التقسيم</string>
+
+  <string name="tools_split_text_title">تقسيم PDF حسب النص</string>
+  <string name="tools_split_text_desc">ابدأ ملفًا جديدًا عند كل صفحة تحتوي على عبارة تختارها.</string>
+  <string name="tools_split_text_cta">التقسيم حسب النص</string>
+  <string name="tools_split_text_doing">جارٍ قراءة كل صفحة</string>
+
+  <string name="tools_split_bookmarks_title">تقسيم PDF حسب الإشارات المرجعية</string>
+  <string name="tools_split_bookmarks_desc">حوّل كل فصل أو قسم مُشار إليه إلى ملف PDF مستقل.</string>
+  <string name="tools_split_bookmarks_cta">التقسيم حسب الإشارات</string>
+  <string name="tools_split_bookmarks_doing">جارٍ قراءة الإشارات المرجعية</string>
+
+  <string name="tools_split_half_title">تقسيم PDF إلى نصفين</string>
+  <string name="tools_split_half_desc">قسّم ملف PDF إلى ملفين، أو اقسم كل صفحة من المنتصف في مسح الكتب.</string>
+  <string name="tools_split_half_cta">التقسيم إلى نصفين</string>
+  <string name="tools_split_half_doing">جارٍ قص الصفحات</string>
+
+  <string name="tools_split_size_title">تقسيم PDF حسب الحجم</string>
+  <string name="tools_split_size_desc">قسّم ملف PDF كبيرًا إلى أجزاء، كل جزء يبقى دون حد حجم محدد.</string>
+  <string name="tools_split_size_cta">التقسيم حسب الحجم</string>
+  <string name="tools_split_size_doing">جارٍ قياس الأجزاء</string>
+
+  <string name="tools_organize_title">تنظيم الصفحات</string>
+  <string name="tools_organize_desc">دوّر الصفحات أو احذفها أو رتّبها أو أعد ترتيبها بسهولة.</string>
+  <string name="tools_organize_cta">حفظ الصفحات</string>
+  <string name="tools_organize_doing">جارٍ حفظ ترتيب الصفحات</string>
+
+  <string name="tools_rotate_title">تدوير PDF</string>
+  <string name="tools_rotate_desc">دوّر صفحات بعينها أو ملف PDF كاملًا — 90°، 180°، 270°.</string>
+  <string name="tools_rotate_cta">تدوير PDF</string>
+  <string name="tools_rotate_doing">جارٍ التدوير</string>
+
+  <string name="tools_flip_title">قلب PDF</string>
+  <string name="tools_flip_desc">اعكس كل صفحة في ملف PDF أفقيًا أو عموديًا أو في الاتجاهين.</string>
+  <string name="tools_flip_cta">قلب PDF</string>
+  <string name="tools_flip_doing">جارٍ عكس الصفحات</string>
+
+  <string name="tools_nup_title">صفحات متعددة في الورقة</string>
+  <string name="tools_nup_desc">ضع 2 أو 4 أو 6 أو 9 أو 16 صفحة PDF في ورقة واحدة لتوفير الورق.</string>
+  <string name="tools_nup_cta">ترتيب على الأوراق</string>
+  <string name="tools_nup_doing">جارٍ تخطيط الأوراق</string>
+
+  <string name="tools_crop_title">قص وتغيير الحجم</string>
+  <string name="tools_crop_desc">اقطع الهوامش تلقائيًا، أو اسحب الزوايا للإبقاء على الجزء الذي تريده، أو غيّر حجم كل صفحة إلى حجم قياسي (A4 أو Letter).</string>
+  <string name="tools_crop_cta">تطبيق</string>
+  <string name="tools_crop_doing">جارٍ تغيير حجم الصفحات</string>
+
+  <string name="tools_zip_title">PDF إلى ZIP</string>
+  <string name="tools_zip_desc">ادمج عدة ملفات PDF في أرشيف ZIP مضغوط واحد.</string>
+  <string name="tools_zip_cta">إنشاء ZIP</string>
+  <string name="tools_zip_doing">جارٍ الضغط في ZIP</string>
+
+  <string name="tools_fill_sign_title">تعبئة وتوقيع</string>
+  <string name="tools_fill_sign_desc">اكتب مباشرة على نموذج وأضف صورة توقيعك في أي مكان على أي صفحة — سواء كان نموذجًا حقيقيًا أو مسحًا ضوئيًا له.</string>
+  <string name="tools_fill_sign_cta">تطبيق</string>
+  <string name="tools_fill_sign_doing">جارٍ الكتابة على الصفحات</string>
+
+  <string name="tools_watermark_title">إضافة علامة مائية</string>
+  <string name="tools_watermark_desc">اطبع نصًا مائلًا مثل CONFIDENTIAL أو DRAFT على كل صفحة.</string>
+  <string name="tools_watermark_cta">إضافة علامة مائية</string>
+  <string name="tools_watermark_doing">جارٍ طباعة العلامة على كل صفحة</string>
+
+  <string name="tools_page_numbers_title">إضافة أرقام الصفحات</string>
+  <string name="tools_page_numbers_desc">رقّم كل صفحة في الأسفل أو على اليسار أو في المنتصف أو على اليمين.</string>
+  <string name="tools_page_numbers_cta">إضافة أرقام الصفحات</string>
+  <string name="tools_page_numbers_doing">جارٍ ترقيم الصفحات</string>
+
+  <string name="tools_redact_title">تعتيم PDF</string>
+  <string name="tools_redact_desc">عتّم الأسماء والأرقام أو أي معلومات خاصة بشكل دائم، بحيث لا يمكن نسخها أو البحث فيها أو كشفها.</string>
+  <string name="tools_redact_cta">تعتيم PDF</string>
+  <string name="tools_redact_doing">جارٍ التعتيم</string>
+
+  <string name="tools_ocr_title">التعرف الضوئي على ملف PDF ممسوح</string>
+  <string name="tools_ocr_desc">اقرأ النص في ملف PDF ممسوح ضوئيًا وضعه فوق الصفحات بشكل غير مرئي، ليصبح قابلًا للبحث والتحديد والنسخ. يعمل على هاتفك.</string>
+  <string name="tools_ocr_cta">جعله قابلًا للبحث</string>
+  <string name="tools_ocr_doing">جارٍ قراءة كل صفحة</string>
+
+  <string name="tools_unlock_title">إزالة كلمة المرور</string>
+  <string name="tools_unlock_desc">احفظ نسخة من ملف PDF مقفل تُفتح دون كلمة مروره ولا تحتوي على قيود.</string>
+  <string name="tools_unlock_cta">إزالة كلمة المرور</string>
+  <string name="tools_unlock_doing">جارٍ فتح القفل</string>
+
+  <string name="tools_metadata_title">تعديل تفاصيل PDF</string>
+  <string name="tools_metadata_desc">غيّر العنوان والمؤلف والموضوع والكلمات المفتاحية التي تعرضها التطبيقات الأخرى وDrive لملف PDF.</string>
+  <string name="tools_metadata_cta">حفظ التفاصيل</string>
+  <string name="tools_metadata_doing">جارٍ حفظ التفاصيل</string>
+
+  <string name="tools_password_title">تعيين كلمة مرور</string>
+  <string name="tools_password_desc">اقفل ملف PDF بحيث يطلب كلمة مرور قبل فتحه.</string>
+  <string name="tools_password_cta">تعيين كلمة المرور</string>
+  <string name="tools_password_doing">جارٍ التشفير</string>
+
+  <string name="tools_step_resize_pages">تغيير حجم الصفحات</string>
+  <string name="tools_opt_compress_by">الضغط حسب</string>
+  <string name="tools_opt_level">المستوى</string>
+  <string name="tools_opt_fit_size">الملاءمة ضمن حجم</string>
+  <string name="tools_opt_compression_level">مستوى الضغط</string>
+  <string name="tools_opt_light">خفيف</string>
+  <string name="tools_opt_balanced">متوازن</string>
+  <string name="tools_opt_strong">قوي</string>
+  <string name="tools_opt_fit_under_mb">الملاءمة ضمن (ميغابايت)</string>
+  <string name="tools_opt_watermark_text">نص العلامة المائية</string>
+  <string name="tools_opt_size">الحجم</string>
+  <string name="tools_opt_small">صغير</string>
+  <string name="tools_opt_medium">متوسط</string>
+  <string name="tools_opt_large">كبير</string>
+  <string name="tools_opt_opacity">الشفافية</string>
+  <string name="tools_opt_position">الموضع</string>
+  <string name="tools_opt_left">يسار</string>
+  <string name="tools_opt_center">وسط</string>
+  <string name="tools_opt_right">يمين</string>
+  <string name="tools_opt_format">التنسيق</string>
+  <string name="tools_opt_page_of_n">الصفحة 1 من N</string>
+  <string name="tools_opt_rotate_by">تدوير باتجاه عقارب الساعة بمقدار</string>
+  <string name="tools_opt_mirror">انعكاس</string>
+  <string name="tools_opt_horizontal">أفقي</string>
+  <string name="tools_opt_vertical">عمودي</string>
+  <string name="tools_opt_both">كلاهما</string>
+  <string name="tools_opt_pages_per_sheet">عدد الصفحات في الورقة</string>
+  <string name="tools_opt_mode">الوضع</string>
+  <string name="tools_opt_crop_pages">قص الصفحات</string>
+  <string name="tools_opt_page_size">حجم الصفحة</string>
+  <string name="tools_opt_reverse_later">عكس الملفات اللاحقة (الوجه الخلفي لمسح مزدوج الوجه)</string>
+  <string name="tools_opt_split_into">التقسيم إلى</string>
+  <string name="tools_opt_every_page">كل صفحة</string>
+  <string name="tools_opt_custom_ranges">نطاقات مخصصة</string>
+  <string name="tools_opt_page_ranges">نطاقات الصفحات — ملف لكل نطاق</string>
+  <string name="tools_opt_phrase">بدء ملف جديد عند الصفحات التي تحتوي على</string>
+  <string name="tools_opt_phrase_hint">مثال: رقم الفاتورة</string>
+  <string name="tools_opt_how_to_split">طريقة التقسيم</string>
+  <string name="tools_opt_two_files">ملفان</string>
+  <string name="tools_opt_left_right">يسار | يمين</string>
+  <string name="tools_opt_top_bottom">أعلى / أسفل</string>
+  <string name="tools_opt_max_part_mb">الحد الأقصى لحجم الجزء (ميغابايت)</string>
+  <string name="tools_opt_pages_blank_all">الصفحات (اتركه فارغًا للكل)</string>
+  <string name="tools_opt_pages_hint">مثال: 1، 3-5</string>
+  <string name="tools_opt_thin_lines">خطوط رفيعة بين الصفحات</string>
+  <string name="tools_opt_password">كلمة المرور</string>
+  <string name="tools_opt_password_hint">اكتب كلمة مرور</string>
+
+  <string name="tools_section_n">القسم %1$d</string>
+  <string name="tools_front_matter">الصفحات الأمامية</string>
+
+  <string name="tools_mark_highlight">تمييز</string>
+  <string name="tools_mark_underline">تسطير</string>
+  <string name="tools_mark_strike">شطب</string>
+  <string name="tools_mark_stop_drawing">إيقاف الرسم</string>
+  <string name="tools_mark_draw">رسم</string>
+  <string name="tools_mark_pen_colour">لون القلم</string>
+
+  <string name="tools_err_add_step">أضف خطوة واحدة على الأقل.</string>
+  <string name="tools_err_step_gone">إحدى الخطوات في سير العمل هذا لم تعد متاحة. أزلها وحاول مرة أخرى.</string>
+  <string name="tools_err_open_scanner">افتح الماسح من زر المسح.</string>
+  <string name="tools_err_add_text_or_picture">أضف نصًا أو صورة إلى صفحة أولًا.</string>
+  <string name="tools_err_picture_gone">الصورة التي أضفتها في الصفحة %1$d لم تعد متاحة. أزلها وأضفها مرة أخرى.</string>
+  <string name="tools_err_redact_area">اسحب فوق منطقة واحدة على الأقل لتعتيمها.</string>
+  <string name="tools_err_enter_password">أدخل كلمة مرور.</string>
+  <string name="tools_err_already_password">ملف PDF هذا محمي بكلمة مرور بالفعل.</string>
+  <string name="tools_err_pdf_locked">ملف PDF هذا محمي بكلمة مرور. افتح قفله أولًا.</string>
+  <string name="tools_err_pdf_unreadable">تعذّر قراءة ملف PDF هذا. قد يكون الملف تالفًا.</string>
+  <string name="tools_err_enter_ranges">أدخل نطاقات الصفحات، مثل 1-3، 5</string>
+  <string name="tools_err_range_outside">\"%1$s\" خارج الصفحات من 1 إلى %2$d</string>
+  <string name="tools_err_enter_fit_size">أدخل الحجم المطلوب للملاءمة بالميغابايت.</string>
+  <string name="tools_err_enter_phrase">أدخل العبارة التي يُقسَّم عندها الملف.</string>
+  <string name="tools_err_phrase_not_found">لم يُعثر على \"%1$s\" في أي صفحة. إن كان هذا مسحًا ضوئيًا، فشغّل التعرف الضوئي على ملف PDF ممسوح عليه أولًا.</string>
+  <string name="tools_err_no_bookmarks">لا توجد إشارات مرجعية في ملف PDF هذا للتقسيم حسبها.</string>
+  <string name="tools_err_need_two_pages">يلزم صفحتان على الأقل للتقسيم إلى نصفين.</string>
+  <string name="tools_err_enter_size_limit">أدخل حد حجم بالميغابايت.</string>
+  <string name="tools_err_per_sheet">اختر 2 أو 4 أو 6 أو 9 أو 16 صفحة في الورقة.</string>
+  <string name="tools_err_crop_choose">اسحب زوايا صفحة إلى الداخل، أو اضغط قص تلقائي، لتحديد ما تريد الاحتفاظ به.</string>
+  <string name="tools_err_crop_small">القص في الصفحة %1$d صغير جدًا.</string>
+  <string name="tools_err_enter_watermark">أدخل نص العلامة المائية.</string>
+  <string name="tools_err_watermark_latin">يمكن للعلامات المائية استخدام الحروف اللاتينية والأرقام والرموز الشائعة فقط.</string>
+  <string name="tools_err_keep_one_page">احتفظ بصفحة واحدة على الأقل.</string>
+  <string name="tools_err_picture_unreadable">تعذّر قراءة الصورة في الصفحة %1$d.</string>
+  <string name="tools_err_picture_type">الصورة في الصفحة %1$d ليست بصيغة JPEG أو PNG. اختر صورة أخرى.</string>
+  <string name="tools_err_read_file">تعذّر قراءة %1$s</string>
+  <string name="tools_err_ocr_has_text">يحتوي ملف PDF هذا على نص في كل صفحة بالفعل. افتحه في العارض واضغط مطولًا على كلمة لتحديدها ونسخها.</string>
+  <string name="tools_err_ocr_none">لم يُقرأ أي نص في الصفحات. قد تكون فارغة أو مكتوبة بخط اليد أو غير واضحة أو صغيرة جدًا على القراءة.</string>
+</resources>

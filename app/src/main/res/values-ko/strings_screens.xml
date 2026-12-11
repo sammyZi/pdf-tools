@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">옵션</string>
+  <string name="screen_back">뒤로</string>
+  <string name="screen_save">저장</string>
+  <string name="screen_discard">버리기</string>
+  <string name="screen_cancel">취소</string>
+  <string name="screen_open">열기</string>
+  <string name="screen_share">공유</string>
+  <string name="screen_undo">실행 취소</string>
+  <string name="screen_remove">제거</string>
+  <string name="screen_password">암호</string>
+  <string name="screen_err_read">이 PDF를 읽을 수 없어요.</string>
+  <string name="screen_pw_title">암호가 걸린 PDF</string>
+  <string name="screen_pw_wrong">암호가 맞지 않아요. 다시 입력하세요.</string>
+  <string name="screen_show_password">암호 보기</string>
+  <string name="screen_hide_password">암호 숨기기</string>
+  <string name="screen_go_to_page">페이지로 이동</string>
+  <string name="screen_page_number">페이지 번호</string>
+  <string name="screen_go">이동</string>
+  <string name="screen_page_range">1~%1$d</string>
+  <string name="screen_page_n">%1$d 페이지</string>
+  <string name="screen_page_of">%2$d 페이지 중 %1$d 페이지</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="other">페이지 %d장</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="other">영역 %d개</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="other">표시 %d개</item>
+  </plurals>
+
+  <string name="screen_editor_organize">페이지 정리</string>
+  <string name="screen_editor_workflow">단계 추가</string>
+  <string name="screen_editor_redact">가릴 부분 표시하기</string>
+  <string name="screen_editor_crop">자르기 또는 크기 조정</string>
+  <string name="screen_editor_fillsign">작성하고 서명하기</string>
+  <string name="screen_editor_details">세부 정보</string>
+
+  <string name="screen_detail_title">제목</string>
+  <string name="screen_detail_title_hint">제목 없음</string>
+  <string name="screen_detail_author">작성자</string>
+  <string name="screen_detail_author_hint">본인 이름</string>
+  <string name="screen_detail_subject">주제</string>
+  <string name="screen_detail_subject_hint">어떤 내용인지</string>
+  <string name="screen_detail_keywords">키워드</string>
+  <string name="screen_detail_keywords_hint">청구서, 2026, 세금</string>
+  <string name="screen_details_choose">PDF를 선택하면 세부 정보를 보고 바꿀 수 있어요.</string>
+  <string name="screen_details_hint">칸을 비워 두면 해당 정보가 삭제돼요.</string>
+
+  <string name="screen_tools">도구</string>
+  <string name="screen_unpin">홈에서 고정 해제</string>
+  <string name="screen_pin">홈 맨 위에 고정</string>
+  <string name="screen_choose_pdfs">PDF 선택</string>
+  <string name="screen_choose_pdf">PDF 하나 선택</string>
+  <string name="screen_device_storage">기기 저장 공간</string>
+  <string name="screen_device_storage_sub">Drive, 다운로드, 휴대폰</string>
+  <string name="screen_app_files">앱 파일</string>
+  <string name="screen_app_files_sub_drive">여기나 Drive에 저장됨</string>
+  <string name="screen_app_files_sub">PDF Tools에 저장됨</string>
+  <string name="screen_device">기기</string>
+  <string name="screen_reorder_hint">화살표를 쓰거나 파일을 길게 눌러 끌면 순서를 바꿀 수 있어요.</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">미리보기 준비 중…</string>
+  <string name="screen_preview_result">결과 미리보기</string>
+  <string name="screen_err_too_big">이 PDF는 휴대폰에서 한 번에 처리하기에 너무 커요. 먼저 분할해 보세요.</string>
+  <string name="screen_err_generic">이 PDF에 문제가 생겼어요.</string>
+  <plurals name="screen_files_saved">
+    <item quantity="other">파일 %d개 저장됨</item>
+  </plurals>
+  <string name="screen_saved">저장됨</string>
+  <string name="screen_open_files">파일 열기</string>
+  <string name="screen_share_zip">모두 하나의 ZIP으로 공유</string>
+  <string name="screen_use_another">다른 파일 사용</string>
+  <string name="screen_preview">미리보기</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="other">파일 %d개를 만들어요. 하나를 탭해서 여세요.</item>
+  </plurals>
+  <string name="screen_save_as">다른 이름으로 저장</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="other">파일 %d개 각각의 이름이 이 이름으로 시작해요.</item>
+  </plurals>
+  <string name="screen_saved_in_files">파일에 저장했어요.</string>
+  <string name="screen_file_name">파일 이름</string>
+  <string name="screen_move_earlier">앞으로 이동</string>
+  <string name="screen_move_later">뒤로 이동</string>
+  <string name="screen_pw_unlock_body">여기서 사용하려면 “%1$s”의 암호를 입력하세요.</string>
+  <string name="screen_skip">건너뛰기</string>
+  <string name="screen_unlock">잠금 해제</string>
+
+  <string name="screen_organize_empty">PDF를 선택하면 페이지가 여기에 표시돼요.</string>
+  <string name="screen_err_read_damaged">이 PDF를 읽을 수 없어요. 손상되었거나 암호가 걸려 있을 수 있어요.</string>
+  <plurals name="screen_keeping">
+    <item quantity="other">%2$d 페이지 중 %1$d 페이지를 유지해요. 페이지를 길게 눌러 끌 수 있어요.</item>
+  </plurals>
+  <string name="screen_reset">초기화</string>
+  <string name="screen_keep_page">%1$d 페이지 유지</string>
+  <string name="screen_rotate_page">%1$d 페이지 회전</string>
+  <string name="screen_remove_page">%1$d 페이지 제거(%2$d번째 위치)</string>
+
+  <string name="screen_wm_choose">첫 페이지에 워터마크를 미리 보려면 PDF를 선택하세요.</string>
+  <string name="screen_preview_page1">미리보기 · 1페이지</string>
+
+  <string name="screen_step_unavailable">사용할 수 없는 단계</string>
+  <string name="screen_remove_step">단계 제거</string>
+  <string name="screen_reorder">순서 바꾸기</string>
+  <string name="screen_workflow_hint_steps">단계는 위에서 아래로 실행돼요. 병합과 섞기는 모든 파일을 합치고, 다른 단계는 파일마다 실행돼요. 손잡이를 끌어 순서를 바꾸세요. 단계 추가:</string>
+  <string name="screen_workflow_hint_empty">실행할 단계를 순서대로 고르세요. 먼저 합치려면 PDF를 여러 개 선택하세요.</string>
+
+  <string name="screen_prev_page">이전 페이지</string>
+  <string name="screen_next_page">다음 페이지</string>
+
+  <string name="screen_redact_choose">PDF를 선택한 다음, 가리고 싶은 부분을 드래그하세요.</string>
+  <string name="screen_clear_page">페이지 지우기</string>
+  <string name="screen_redact_summary">%2$s의 %1$s을(를) 검게 가릴 거예요. 상자를 탭하면 제거돼요.</string>
+  <string name="screen_redact_drag">가리고 싶은 부분을 드래그하세요.</string>
+  <string name="screen_redact_note">표시한 페이지는 이미지로 바뀌어, 상자 아래 내용은 복사, 검색, 복원할 수 없어요.</string>
+
+  <string name="screen_crop_choose">PDF를 선택한 다음 모서리를 안쪽으로 끌어 페이지의 일부만 남기세요.</string>
+  <string name="screen_resize_note">모든 페이지가 위에서 고른 크기에 맞게 비율을 유지하며 조정돼요. 잘리는 부분은 없어요.</string>
+  <string name="screen_auto_progress">%2$d 중 %1$d…</string>
+  <string name="screen_cropping">자르는 중…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="other">자동 자르기로 %2$d 페이지 중 %1$d 페이지를 다듬었어요. 모서리를 끌어 조정하세요.</item>
+  </plurals>
+  <string name="screen_trimmed">다듬었어요. 모서리를 끌어 조정하세요.</string>
+  <string name="screen_nothing_all">다듬을 여백이 없어요. 모든 페이지가 이미 가장자리까지 채워져 있어요.</string>
+  <string name="screen_nothing_page">다듬을 여백이 없어요. 이 페이지는 이미 가장자리까지 채워져 있어요.</string>
+  <string name="screen_err_auto_crop">자동 자르기로 이 PDF를 읽을 수 없어요.</string>
+  <string name="screen_apply_all">모두 적용</string>
+  <string name="screen_reset_page">페이지 초기화</string>
+  <string name="screen_auto_crop">자동 자르기</string>
+  <string name="screen_auto_crop_all">모두 자동 자르기</string>
+  <plurals name="screen_cropped">
+    <item quantity="other">페이지 %d장을 잘랐어요. 모든 페이지마다 별도의 프레임이 있어요. 자르지 않은 페이지는 그대로 유지돼요.</item>
+  </plurals>
+  <string name="screen_crop_hint">모서리를 안쪽으로 끌거나 자동 자르기를 눌러 여백을 다듬으세요. 모든 페이지마다 별도의 프레임이 있어요.</string>
+
+  <string name="screen_fill_choose">PDF를 선택한 다음 글을 입력하고 서명을 알맞은 위치에 놓으세요.</string>
+  <string name="screen_pen_black">검정</string>
+  <string name="screen_pen_blue">파랑</string>
+  <string name="screen_pen_red">빨강</string>
+  <string name="screen_pen_green">초록</string>
+  <string name="screen_pen_grey">회색</string>
+  <string name="screen_edit_text">텍스트 편집</string>
+  <string name="screen_smaller">작게</string>
+  <string name="screen_bigger">크게</string>
+  <string name="screen_colour">색상</string>
+  <string name="screen_opacity">투명도</string>
+  <string name="screen_rotate">회전</string>
+  <string name="screen_turn_left">왼쪽으로 돌리기</string>
+  <string name="screen_turn_right">오른쪽으로 돌리기</string>
+  <string name="screen_straighten">똑바로 맞추기</string>
+  <string name="screen_text">텍스트</string>
+  <string name="screen_signature">서명</string>
+  <string name="screen_picture">사진</string>
+  <string name="screen_err_picture_format">JPEG 또는 PNG 사진을 선택하세요. HEIC, WebP 등 다른 형식은 PDF에 넣을 수 없어요.</string>
+  <plurals name="screen_items_added">
+    <item quantity="other">항목 %d개를 추가했어요. 끌어서 옮기고, 탭하면 크기 조정, 색 변경, 투명도 조절, 회전을 할 수 있어요.</item>
+  </plurals>
+  <string name="screen_fill_empty">텍스트 한 줄이나 서명 사진을 추가한 다음 알맞은 위치로 끌어다 놓으세요.</string>
+  <string name="screen_add_text">텍스트 추가</string>
+  <string name="screen_text_placeholder">페이지에 넣을 내용을 입력하세요</string>
+  <string name="screen_add">추가</string>
+  <string name="screen_err_text_latin">페이지의 텍스트에는 라틴 문자, 숫자, 일반 기호만 쓸 수 있어요.</string>
+  <string name="screen_err_text_dropped">일부 문자는 PDF 페이지에 쓸 수 없어서 제외되었어요.</string>
+
+  <string name="screen_sig_title">내 서명</string>
+  <string name="screen_sig_drawing">손가락으로 서명하세요. 다음에 쓸 수 있도록 이 휴대폰에 저장돼요.</string>
+  <string name="screen_sig_saved">이 휴대폰에 저장했어요.</string>
+  <string name="screen_sign_here">여기에 서명</string>
+  <string name="screen_sig_saved_desc">저장된 서명</string>
+  <string name="screen_clear">지우기</string>
+  <string name="screen_save_use">저장 후 사용</string>
+  <string name="screen_draw_new">새로 그리기</string>
+  <string name="screen_use_it">사용</string>
+
+  <string name="screen_err_open">이 PDF를 열 수 없어요. 손상되었을 수 있어요.</string>
+  <string name="screen_err_save_markup">마크업을 저장할 수 없어요: %1$s</string>
+  <string name="screen_unknown_error">알 수 없는 오류</string>
+  <string name="screen_close_markup">마크업 닫기</string>
+  <string name="screen_select_or_draw">텍스트 선택 또는 그리기</string>
+  <string name="screen_close_search">검색 닫기</string>
+  <string name="screen_search_hint">이 PDF에서 검색</string>
+  <string name="screen_prev_match">이전 결과</string>
+  <string name="screen_next_match">다음 결과</string>
+  <string name="screen_search">검색</string>
+  <string name="screen_mark_up">마크업</string>
+  <string name="screen_pdf_tools">이 PDF의 도구</string>
+  <string name="screen_more">더보기</string>
+  <string name="screen_page_thumbnails">페이지 미리보기</string>
+  <string name="screen_discard_markup">마크업을 버릴까요?</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="other">저장하지 않은 표시 %d개가 사라져요.</item>
+  </plurals>
+  <string name="screen_use_tool">이 PDF에 도구 사용</string>
+  <string name="screen_print">인쇄</string>
+  <string name="screen_open_other_app">다른 앱에서 열기</string>
+  <string name="screen_pw_open_body">열려면 “%1$s”의 암호를 입력하세요.</string>
+</resources>

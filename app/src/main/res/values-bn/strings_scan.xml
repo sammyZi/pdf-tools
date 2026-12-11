@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">পরিবর্তনগুলো সেভ করবেন?</string>
+  <string name="scan_save_scan_title">এই স্ক্যানটি সেভ করবেন?</string>
+  <string name="scan_edited_after_save">PDF সেভ করার পরে আপনি এই স্ক্যান সম্পাদনা করেছেন।</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="one">%dটি পেজ, এখনও PDF হিসেবে সেভ হয়নি।</item>
+    <item quantity="other">%dটি পেজ, এখনও PDF হিসেবে সেভ হয়নি।</item>
+  </plurals>
+  <string name="scan_update_pdf">PDF হালনাগাদ করুন</string>
+  <string name="scan_save_pdf">PDF সেভ করুন</string>
+  <string name="scan_keep_draft">খসড়া হিসেবে রাখুন</string>
+  <string name="scan_discard_changes">পরিবর্তন বাদ দিন</string>
+  <string name="scan_discard_scan">স্ক্যান বাদ দিন</string>
+  <string name="scan_drafts_note">অ্যাপ বন্ধ করার পরও খসড়াগুলো স্ক্যান → সাম্প্রতিক স্ক্যানে থাকবে।</string>
+  <string name="scan_continue_title">অসম্পূর্ণ স্ক্যান চালিয়ে যাবেন?</string>
+  <plurals name="scan_pages">
+    <item quantity="one">%dটি পেজ</item>
+    <item quantity="other">%dটি পেজ</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">সম্পাদনা চালিয়ে যান</string>
+  <string name="scan_start_new">নতুন স্ক্যান শুরু করুন</string>
+  <string name="scan_discard_its_changes">এর পরিবর্তনগুলো বাদ দিন</string>
+  <string name="scan_discard_it">বাদ দিন</string>
+  <string name="scan_save_failed_title">PDF সেভ করা যায়নি</string>
+  <string name="scan_ok">ঠিক আছে</string>
+  <string name="scan_error_generic">কিছু একটা ভুল হয়েছে।</string>
+  <string name="scan_error_no_pages">PDF বানাতে অন্তত একটি পেজ লাগবে।</string>
+  <string name="scan_default_name">স্ক্যান %1$s</string>
+
+  <string name="scan_kind_whiteboard">হোয়াইটবোর্ড</string>
+  <string name="scan_kind_book">বই</string>
+  <string name="scan_kind_document">নথি</string>
+  <string name="scan_kind_id_card">ID কার্ড</string>
+  <string name="scan_kind_business_card">ব্যবসায়িক কার্ড</string>
+
+  <string name="scan_status_whiteboard">পুরো হোয়াইটবোর্ড ফ্রেমে আনুন</string>
+  <string name="scan_status_capturing">ক্যাপচার হচ্ছে…</string>
+  <string name="scan_status_id_back">কার্ডটি উল্টে পেছনের দিক ক্যাপচার করুন</string>
+  <string name="scan_status_id_front">কার্ডের সামনের দিক ক্যাপচার করুন</string>
+  <string name="scan_status_manual">পেজটি সোজা করে শাটার টিপুন</string>
+  <string name="scan_status_steady_capturing">ক্যাপচার হচ্ছে… স্থির রাখুন</string>
+  <string name="scan_status_not_found">কোনো নথি পাওয়া যায়নি। নিজে ক্যাপচার করুন।</string>
+  <string name="scan_status_hold_steady">স্থির রাখুন</string>
+  <string name="scan_status_looking">নথি খোঁজা হচ্ছে</string>
+
+  <string name="scan_close">বন্ধ করুন</string>
+  <string name="scan_retake_page">পেজটি আবার নিন</string>
+  <string name="scan_recent_scans">সাম্প্রতিক স্ক্যান</string>
+  <string name="scan_flash_off">ফ্ল্যাশ বন্ধ</string>
+  <string name="scan_flash_auto">ফ্ল্যাশ অটো</string>
+  <string name="scan_flash_on">ফ্ল্যাশ চালু</string>
+  <string name="scan_no_front_flash">সামনের ক্যামেরায় ফ্ল্যাশ নেই</string>
+  <string name="scan_switch_back">পেছনের ক্যামেরায় যান</string>
+  <string name="scan_switch_front">সামনের ক্যামেরায় যান</string>
+  <string name="scan_auto_off_action">অটো-ক্যাপচার বন্ধ করুন</string>
+  <string name="scan_auto_on_action">অটো-ক্যাপচার চালু করুন</string>
+  <string name="scan_auto">অটো</string>
+  <string name="scan_manual">ম্যানুয়াল</string>
+  <string name="scan_camera_access">নথি স্ক্যান করতে ক্যামেরার প্রবেশাধিকার দিন।</string>
+  <string name="scan_open_settings">সেটিংস খুলুন</string>
+  <string name="scan_allow_camera">ক্যামেরার অনুমতি দিন</string>
+  <string name="scan_front_captured">সামনের দিক ক্যাপচার হয়েছে</string>
+  <string name="scan_capture_back">এবার পেছনের দিক ক্যাপচার করুন</string>
+  <string name="scan_retake">আবার নিন</string>
+  <string name="scan_open">খুলুন</string>
+  <string name="scan_share">শেয়ার</string>
+  <string name="scan_import_gallery">গ্যালারি থেকে ইমপোর্ট করুন</string>
+  <string name="scan_capture">ক্যাপচার</string>
+  <plurals name="scan_review_pages">
+    <item quantity="one">%dটি পেজ দেখুন</item>
+    <item quantity="other">%dটি পেজ দেখুন</item>
+  </plurals>
+
+  <string name="scan_recent_empty">আপনার বানানো স্ক্যানগুলো এখানে দেখা যাবে, যাতে পরে আবার সম্পাদনা করতে পারেন।</string>
+  <string name="scan_state_draft">খসড়া</string>
+  <string name="scan_state_unsaved">সেভ না হওয়া পরিবর্তন</string>
+  <string name="scan_state_saved">সেভ হয়েছে</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">PDF খুলুন</string>
+  <string name="scan_delete_scan">স্ক্যান মুছুন</string>
+  <string name="scan_delete_scan_title">এই স্ক্যানটি মুছবেন?</string>
+  <string name="scan_delete_scan_msg">ছবি ও সম্পাদনাগুলো মুছে যাবে। আপনি আগে যে PDF সেভ করেছেন, সেটি ফাইলে থাকবে।</string>
+  <string name="scan_delete">মুছুন</string>
+
+  <string name="scan_cancel_selection">বাছাই বাতিল</string>
+  <string name="scan_selected">%dটি বেছে নেওয়া হয়েছে</string>
+  <string name="scan_select_all">সব বেছে নিন</string>
+  <string name="scan_back">ফিরে যান</string>
+  <string name="scan_rename">নাম বদলান</string>
+  <string name="scan_rename_title">স্ক্যানের নাম বদলান</string>
+  <string name="scan_add_pages">পেজ যোগ করুন</string>
+  <string name="scan_page_size">পেজের আকার</string>
+  <string name="scan_apply_all">সব পেজে প্রয়োগ করুন</string>
+  <string name="scan_applied_all">সব পেজে প্রয়োগ হয়েছে</string>
+  <string name="scan_done">হয়েছে</string>
+  <string name="scan_cancel">বাতিল</string>
+  <string name="scan_reset">রিসেট</string>
+
+  <string name="scan_tool_add">যোগ করুন</string>
+  <string name="scan_tool_crop">ক্রপ</string>
+  <string name="scan_tool_rotate">ঘোরান</string>
+  <string name="scan_tool_filters">ফিল্টার</string>
+  <string name="scan_tool_adjust">সমন্বয়</string>
+  <string name="scan_tool_cleanup">পরিষ্কার</string>
+  <string name="scan_tool_markup">মার্কআপ</string>
+  <string name="scan_tool_resize">আকার বদলান</string>
+  <string name="scan_tool_reorder">ক্রম বদলান</string>
+  <string name="scan_tool_delete">মুছুন</string>
+
+  <string name="scan_reorder_title">পেজের ক্রম বদলান</string>
+  <string name="scan_reorder_hint">একটি পেজ ধরে নতুন জায়গায় টেনে আনুন।</string>
+  <string name="scan_delete_page_title">এই পেজটি মুছবেন?</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="one">%dটি পেজ মুছবেন?</item>
+    <item quantity="other">%dটি পেজ মুছবেন?</item>
+  </plurals>
+  <string name="scan_delete_page_msg">এতে পেজটি স্ক্যান থেকে সরে যাবে। এটি ফেরানো যাবে না।</string>
+  <string name="scan_reset_page_title">এই পেজটি রিসেট করবেন?</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="one">%dটি পেজ রিসেট করবেন?</item>
+    <item quantity="other">%dটি পেজ রিসেট করবেন?</item>
+  </plurals>
+  <string name="scan_reset_msg">ক্রপ আগের শনাক্ত করা কিনারায় ফিরে যাবে, এবং ঘোরানো, ফিল্টার, উজ্জ্বলতা, কনট্রাস্ট, পরিষ্কার ও মার্কআপ মুছে যাবে।</string>
+
+  <string name="scan_filter_original">আসল রং</string>
+  <string name="scan_filter_auto">অটো-রং</string>
+  <string name="scan_filter_light">হালকা লেখা</string>
+  <string name="scan_filter_gray">গ্রেস্কেল</string>
+  <string name="scan_filter_whiteboard">হোয়াইটবোর্ড</string>
+  <string name="scan_brightness">উজ্জ্বলতা</string>
+  <string name="scan_contrast">কনট্রাস্ট</string>
+
+  <string name="scan_size_fit">আসল আকার</string>
+  <string name="scan_size_a4_portrait">A4 পোর্ট্রেট</string>
+  <string name="scan_size_a4_landscape">A4 ল্যান্ডস্কেপ</string>
+  <string name="scan_size_a5_portrait">A5 পোর্ট্রেট</string>
+  <string name="scan_size_a5_landscape">A5 ল্যান্ডস্কেপ</string>
+  <string name="scan_size_letter_portrait">Letter পোর্ট্রেট</string>
+  <string name="scan_size_letter_landscape">Letter ল্যান্ডস্কেপ</string>
+  <string name="scan_size_legal_portrait">Legal পোর্ট্রেট</string>
+  <string name="scan_size_legal_landscape">Legal ল্যান্ডস্কেপ</string>
+
+  <string name="scan_side_front">সামনের দিক</string>
+  <string name="scan_side_back">পেছনের দিক</string>
+  <string name="scan_auto_detect">নিজে থেকে শনাক্ত করুন</string>
+  <string name="scan_no_crop">ক্রপ নেই</string>
+
+  <string name="scan_brush">ব্রাশ</string>
+  <string name="scan_area">এলাকা</string>
+  <string name="scan_pen">কলম</string>
+  <string name="scan_rectangle">আয়তক্ষেত্র</string>
+  <string name="scan_ellipse">উপবৃত্ত</string>
+  <string name="scan_undo">ফিরিয়ে আনুন</string>
+  <string name="scan_clear">মুছুন</string>
+  <string name="scan_pen_size">আকার %d</string>
+  <string name="scan_paper_color">কাগজের রং</string>
+  <string name="scan_swatch_auto">অটো</string>
+  <string name="scan_choose_color">একটি রং বেছে নিন</string>
+  <string name="scan_pick_color">পেজ থেকে রং বেছে নিন</string>
+  <string name="scan_hint_sampling">পেজে ট্যাপ করুন, তার রং ব্যবহার করতে।</string>
+  <string name="scan_hint_cleanup">দাগ, আঙুলের ছাপ বা চিহ্নের ওপর রং লাগান। অটো কাগজের রং ব্যবহার করে।</string>
+</resources>

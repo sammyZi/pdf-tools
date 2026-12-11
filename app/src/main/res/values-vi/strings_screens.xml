@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">Tùy chọn</string>
+  <string name="screen_back">Quay lại</string>
+  <string name="screen_save">Lưu</string>
+  <string name="screen_discard">Bỏ</string>
+  <string name="screen_cancel">Hủy</string>
+  <string name="screen_open">Mở</string>
+  <string name="screen_share">Chia sẻ</string>
+  <string name="screen_undo">Hoàn tác</string>
+  <string name="screen_remove">Gỡ</string>
+  <string name="screen_password">Mật khẩu</string>
+  <string name="screen_err_read">Không thể đọc PDF này.</string>
+  <string name="screen_pw_title">PDF được bảo vệ bằng mật khẩu</string>
+  <string name="screen_pw_wrong">Mật khẩu không mở được tệp. Hãy thử lại.</string>
+  <string name="screen_show_password">Hiện mật khẩu</string>
+  <string name="screen_hide_password">Ẩn mật khẩu</string>
+  <string name="screen_go_to_page">Đi tới trang</string>
+  <string name="screen_page_number">Số trang</string>
+  <string name="screen_go">Đi</string>
+  <string name="screen_page_range">1 đến %1$d</string>
+  <string name="screen_page_n">Trang %1$d</string>
+  <string name="screen_page_of">Trang %1$d trên %2$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="other">%d trang</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="other">%d vùng</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="other">%d dấu</item>
+  </plurals>
+
+  <string name="screen_editor_organize">Sắp xếp trang</string>
+  <string name="screen_editor_workflow">Thêm bước</string>
+  <string name="screen_editor_redact">Đánh dấu phần cần che</string>
+  <string name="screen_editor_crop">Cắt hoặc đổi kích thước</string>
+  <string name="screen_editor_fillsign">Điền và ký</string>
+  <string name="screen_editor_details">Chi tiết</string>
+
+  <string name="screen_detail_title">Tiêu đề</string>
+  <string name="screen_detail_title_hint">Chưa đặt tên</string>
+  <string name="screen_detail_author">Tác giả</string>
+  <string name="screen_detail_author_hint">Tên của bạn</string>
+  <string name="screen_detail_subject">Chủ đề</string>
+  <string name="screen_detail_subject_hint">Nội dung về gì</string>
+  <string name="screen_detail_keywords">Từ khóa</string>
+  <string name="screen_detail_keywords_hint">hóa đơn, 2026, thuế</string>
+  <string name="screen_details_choose">Chọn một PDF để xem và đổi chi tiết của tệp.</string>
+  <string name="screen_details_hint">Để trống một ô để xóa thông tin đó.</string>
+
+  <string name="screen_tools">Công cụ</string>
+  <string name="screen_unpin">Bỏ ghim khỏi Trang chủ</string>
+  <string name="screen_pin">Ghim lên đầu Trang chủ</string>
+  <string name="screen_choose_pdfs">Chọn PDF</string>
+  <string name="screen_choose_pdf">Chọn một PDF</string>
+  <string name="screen_device_storage">Bộ nhớ thiết bị</string>
+  <string name="screen_device_storage_sub">Drive, Tải xuống, Điện thoại</string>
+  <string name="screen_app_files">Tệp ứng dụng</string>
+  <string name="screen_app_files_sub_drive">Đã lưu ở đây hoặc trong Drive</string>
+  <string name="screen_app_files_sub">Đã lưu trong PDF Tools</string>
+  <string name="screen_device">Thiết bị</string>
+  <string name="screen_reorder_hint">Dùng mũi tên, hoặc nhấn giữ và kéo tệp, để đổi thứ tự.</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">Đang chuẩn bị xem trước…</string>
+  <string name="screen_preview_result">Xem trước kết quả</string>
+  <string name="screen_err_too_big">PDF này quá lớn để xử lý một lần trên điện thoại. Hãy thử tách nó trước.</string>
+  <string name="screen_err_generic">Đã xảy ra lỗi với PDF này.</string>
+  <plurals name="screen_files_saved">
+    <item quantity="other">Đã lưu %d tệp</item>
+  </plurals>
+  <string name="screen_saved">Đã lưu</string>
+  <string name="screen_open_files">Mở Tệp</string>
+  <string name="screen_share_zip">Chia sẻ tất cả trong một tệp ZIP</string>
+  <string name="screen_use_another">Dùng tệp khác</string>
+  <string name="screen_preview">Xem trước</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="other">Thao tác này tạo %d tệp. Chạm vào một tệp để mở.</item>
+  </plurals>
+  <string name="screen_save_as">Lưu thành</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="other">Mỗi tệp trong số %d tệp đều bắt đầu bằng tên này.</item>
+  </plurals>
+  <string name="screen_saved_in_files">Đã lưu trong Tệp.</string>
+  <string name="screen_file_name">Tên tệp</string>
+  <string name="screen_move_earlier">Chuyển lên trước</string>
+  <string name="screen_move_later">Chuyển xuống sau</string>
+  <string name="screen_pw_unlock_body">Nhập mật khẩu của “%1$s” để dùng tệp này ở đây.</string>
+  <string name="screen_skip">Bỏ qua</string>
+  <string name="screen_unlock">Mở khóa</string>
+
+  <string name="screen_organize_empty">Các trang của bạn sẽ hiện ở đây sau khi bạn chọn một PDF.</string>
+  <string name="screen_err_read_damaged">Không thể đọc PDF này. Tệp có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.</string>
+  <plurals name="screen_keeping">
+    <item quantity="other">Giữ %1$d trên %2$d trang. Nhấn giữ một trang để kéo.</item>
+  </plurals>
+  <string name="screen_reset">Đặt lại</string>
+  <string name="screen_keep_page">Giữ trang %1$d</string>
+  <string name="screen_rotate_page">Xoay trang %1$d</string>
+  <string name="screen_remove_page">Gỡ trang %1$d, vị trí %2$d</string>
+
+  <string name="screen_wm_choose">Chọn một PDF để xem trước hình mờ trên trang đầu tiên.</string>
+  <string name="screen_preview_page1">Xem trước · trang 1</string>
+
+  <string name="screen_step_unavailable">Bước không khả dụng</string>
+  <string name="screen_remove_step">Gỡ bước</string>
+  <string name="screen_reorder">Sắp xếp</string>
+  <string name="screen_workflow_hint_steps">Các bước chạy từ trên xuống dưới. Gộp và Trộn sẽ kết hợp tất cả tệp; các bước khác chạy trên từng tệp. Kéo tay cầm để sắp xếp lại. Thêm bước khác:</string>
+  <string name="screen_workflow_hint_empty">Chọn các bước để chạy, theo thứ tự. Chọn nhiều PDF để gộp chúng trước.</string>
+
+  <string name="screen_prev_page">Trang trước</string>
+  <string name="screen_next_page">Trang sau</string>
+
+  <string name="screen_redact_choose">Chọn một PDF, rồi kéo qua mọi thứ bạn muốn che đen.</string>
+  <string name="screen_clear_page">Xóa trang</string>
+  <string name="screen_redact_summary">%1$s trên %2$s sẽ bị che đen. Chạm vào một hộp để gỡ.</string>
+  <string name="screen_redact_drag">Kéo qua mọi thứ bạn muốn che đen.</string>
+  <string name="screen_redact_note">Các trang bạn đánh dấu sẽ thành ảnh, nên không có gì dưới hộp có thể sao chép, tìm kiếm hay lộ ra.</string>
+
+  <string name="screen_crop_choose">Chọn một PDF, rồi kéo các góc vào để chỉ giữ một phần trang.</string>
+  <string name="screen_resize_note">Mỗi trang được co giãn để vừa với kích thước ở trên, giữ nguyên tỷ lệ. Không có gì bị cắt mất.</string>
+  <string name="screen_auto_progress">%1$d trên %2$d…</string>
+  <string name="screen_cropping">Đang cắt…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="other">Cắt tự động đã xén %1$d trên %2$d trang. Kéo bất kỳ góc nào để chỉnh.</item>
+  </plurals>
+  <string name="screen_trimmed">Đã xén. Kéo bất kỳ góc nào để chỉnh.</string>
+  <string name="screen_nothing_all">Không có gì để xén: mọi trang đều đã chạm tới mép.</string>
+  <string name="screen_nothing_page">Không có gì để xén: trang này đã chạm tới mép.</string>
+  <string name="screen_err_auto_crop">Cắt tự động không thể đọc PDF này.</string>
+  <string name="screen_apply_all">Áp dụng cho tất cả</string>
+  <string name="screen_reset_page">Đặt lại trang</string>
+  <string name="screen_auto_crop">Cắt tự động</string>
+  <string name="screen_auto_crop_all">Cắt tự động tất cả</string>
+  <plurals name="screen_cropped">
+    <item quantity="other">Đã cắt %d trang. Mỗi trang có khung riêng; để nguyên một trang nếu muốn giữ nó nguyên vẹn.</item>
+  </plurals>
+  <string name="screen_crop_hint">Kéo các góc vào, hoặc chạm Cắt tự động để xén lề. Mỗi trang có khung riêng.</string>
+
+  <string name="screen_fill_choose">Chọn một PDF, rồi gõ lên đó và thả chữ ký vào đúng chỗ.</string>
+  <string name="screen_pen_black">Đen</string>
+  <string name="screen_pen_blue">Xanh dương</string>
+  <string name="screen_pen_red">Đỏ</string>
+  <string name="screen_pen_green">Xanh lá</string>
+  <string name="screen_pen_grey">Xám</string>
+  <string name="screen_edit_text">Sửa văn bản</string>
+  <string name="screen_smaller">Nhỏ hơn</string>
+  <string name="screen_bigger">Lớn hơn</string>
+  <string name="screen_colour">Màu</string>
+  <string name="screen_opacity">Độ mờ</string>
+  <string name="screen_rotate">Xoay</string>
+  <string name="screen_turn_left">Xoay trái</string>
+  <string name="screen_turn_right">Xoay phải</string>
+  <string name="screen_straighten">Làm thẳng</string>
+  <string name="screen_text">Văn bản</string>
+  <string name="screen_signature">Chữ ký</string>
+  <string name="screen_picture">Hình ảnh</string>
+  <string name="screen_err_picture_format">Hãy chọn ảnh JPEG hoặc PNG. Ảnh HEIC, WebP và các định dạng khác không thể đưa vào PDF tại đây.</string>
+  <plurals name="screen_items_added">
+    <item quantity="other">Đã thêm %d mục. Kéo để di chuyển; chạm để đổi kích thước, màu, độ mờ hoặc xoay.</item>
+  </plurals>
+  <string name="screen_fill_empty">Thêm một dòng văn bản hoặc ảnh chữ ký của bạn, rồi kéo vào đúng chỗ.</string>
+  <string name="screen_add_text">Thêm văn bản</string>
+  <string name="screen_text_placeholder">Gõ nội dung cần đặt lên trang</string>
+  <string name="screen_add">Thêm</string>
+  <string name="screen_err_text_latin">Văn bản trên trang chỉ có thể dùng chữ Latin, số và ký hiệu thông dụng.</string>
+  <string name="screen_err_text_dropped">Một số ký tự không thể ghi lên trang PDF và đã bị bỏ qua.</string>
+
+  <string name="screen_sig_title">Chữ ký của bạn</string>
+  <string name="screen_sig_drawing">Ký bằng ngón tay. Chữ ký được lưu trên điện thoại này để dùng lần sau.</string>
+  <string name="screen_sig_saved">Đã lưu trên điện thoại này.</string>
+  <string name="screen_sign_here">Ký tại đây</string>
+  <string name="screen_sig_saved_desc">Chữ ký đã lưu</string>
+  <string name="screen_clear">Xóa</string>
+  <string name="screen_save_use">Lưu &amp; dùng</string>
+  <string name="screen_draw_new">Vẽ mới</string>
+  <string name="screen_use_it">Dùng</string>
+
+  <string name="screen_err_open">Không thể mở PDF này. Tệp có thể bị hỏng.</string>
+  <string name="screen_err_save_markup">Không thể lưu phần đánh dấu: %1$s</string>
+  <string name="screen_unknown_error">lỗi không xác định</string>
+  <string name="screen_close_markup">Đóng đánh dấu</string>
+  <string name="screen_select_or_draw">Chọn văn bản hoặc vẽ</string>
+  <string name="screen_close_search">Đóng tìm kiếm</string>
+  <string name="screen_search_hint">Tìm trong PDF này</string>
+  <string name="screen_prev_match">Kết quả trước</string>
+  <string name="screen_next_match">Kết quả sau</string>
+  <string name="screen_search">Tìm kiếm</string>
+  <string name="screen_mark_up">Đánh dấu</string>
+  <string name="screen_pdf_tools">Công cụ cho PDF này</string>
+  <string name="screen_more">Thêm</string>
+  <string name="screen_page_thumbnails">Ảnh thu nhỏ trang</string>
+  <string name="screen_discard_markup">Bỏ phần đánh dấu?</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="other">%d dấu bạn chưa lưu sẽ bị mất.</item>
+  </plurals>
+  <string name="screen_use_tool">Dùng công cụ cho PDF này</string>
+  <string name="screen_print">In</string>
+  <string name="screen_open_other_app">Mở bằng ứng dụng khác</string>
+  <string name="screen_pw_open_body">Nhập mật khẩu của “%1$s” để mở.</string>
+</resources>

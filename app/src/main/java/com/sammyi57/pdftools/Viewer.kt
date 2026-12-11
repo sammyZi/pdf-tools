@@ -49,6 +49,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -116,7 +118,7 @@ fun PdfViewerScreen(path: String, name: String) {
       wrong = password != null
       asking = true
     } catch (_: Exception) {
-      problem = "This PDF couldn’t be opened. It may be damaged."
+      problem = str(R.string.screen_err_open)
     }
   }
   val latest by rememberUpdatedState(doc)
@@ -196,7 +198,7 @@ fun PdfViewerScreen(path: String, name: String) {
           nav.replaceViewer(saved.path, saved.name)
         }
       } catch (e: Exception) {
-        markError = "Couldn't save the markup: ${e.message ?: "unknown error"}"
+        markError = str(R.string.screen_err_save_markup, e.message ?: str(R.string.screen_unknown_error))
       }
       saving = false
     }
@@ -207,26 +209,26 @@ fun PdfViewerScreen(path: String, name: String) {
     AnimatedContent(if (marking) 2 else if (searching) 1 else 0, Modifier.statusBarsPadding(), label = "viewerBar", transitionSpec = { fadeIn(tween(160)) togetherWith fadeOut(tween(120)) }) { bar ->
       Row(Modifier.fillMaxWidth().height(56.dp).padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         if (bar == 2) {
-          IconBtn(I.close, label = "Close markup") { if (marks.isEmpty()) stopMarking() else leaving = true }
-          T(if (marks.isEmpty()) "Select text or draw" else plural(marks.size, "mark"), Type.bold, c.ink, Modifier.weight(1f).padding(horizontal = 4.dp), maxLines = 1)
-          IconBtn(I.undo, label = "Undo", enabled = marks.isNotEmpty() && !saving) { marks.removeAt(marks.lastIndex) }
-          Btn("Save", icon = I.check, busy = saving, enabled = marks.isNotEmpty(), height = 40.dp, onClick = saveMarks)
+          IconBtn(I.close, label = stringResource(R.string.screen_close_markup)) { if (marks.isEmpty()) stopMarking() else leaving = true }
+          T(if (marks.isEmpty()) stringResource(R.string.screen_select_or_draw) else pluralStringResource(R.plurals.screen_marks_count, marks.size, marks.size), Type.bold, c.ink, Modifier.weight(1f).padding(horizontal = 4.dp), maxLines = 1)
+          IconBtn(I.undo, label = stringResource(R.string.screen_undo), enabled = marks.isNotEmpty() && !saving) { marks.removeAt(marks.lastIndex) }
+          Btn(stringResource(R.string.screen_save), icon = I.check, busy = saving, enabled = marks.isNotEmpty(), height = 40.dp, onClick = saveMarks)
         } else if (bar == 1) {
-          IconBtn(I.arrowLeft, label = "Close search") { searching = false; query = "" }
-          Field(query, { query = it }, Modifier.weight(1f), "Search in this PDF", focus = searchFocus)
+          IconBtn(I.arrowLeft, label = stringResource(R.string.screen_close_search)) { searching = false; query = "" }
+          Field(query, { query = it }, Modifier.weight(1f), stringResource(R.string.screen_search_hint), focus = searchFocus)
           T(
             when { query.isBlank() -> ""; !searched -> "…"; matches.isEmpty() -> "0"; else -> "${at + 1}/${matches.size}" },
             Type.num, c.sub, Modifier.padding(horizontal = 6.dp),
           )
-          IconBtn(I.chevronUp, label = "Previous match", enabled = matches.isNotEmpty()) { at = (at - 1 + matches.size) % matches.size }
-          IconBtn(I.chevronDown, label = "Next match", enabled = matches.isNotEmpty()) { at = (at + 1) % matches.size }
+          IconBtn(I.chevronUp, label = stringResource(R.string.screen_prev_match), enabled = matches.isNotEmpty()) { at = (at - 1 + matches.size) % matches.size }
+          IconBtn(I.chevronDown, label = stringResource(R.string.screen_next_match), enabled = matches.isNotEmpty()) { at = (at + 1) % matches.size }
         } else {
-          IconBtn(I.arrowLeft, label = "Back") { nav.back() }
+          IconBtn(I.arrowLeft, label = stringResource(R.string.screen_back)) { nav.back() }
           Marquee(stem(name), Type.bold.copy(fontSize = Type.bold.fontSize * 1.1f), c.ink, Modifier.weight(1f).padding(horizontal = 4.dp))
-          IconBtn(I.magnify, label = "Search", enabled = doc != null) { searching = true }
-          IconBtn(I.pencilOutline, label = "Mark up", enabled = doc != null) { marking = true }
-          IconBtn(I.toolboxOutline, label = "Tools for this PDF") { tools = true }
-          IconBtn(I.dotsVertical, label = "More") { more = true }
+          IconBtn(I.magnify, label = stringResource(R.string.screen_search), enabled = doc != null) { searching = true }
+          IconBtn(I.pencilOutline, label = stringResource(R.string.screen_mark_up), enabled = doc != null) { marking = true }
+          IconBtn(I.toolboxOutline, label = stringResource(R.string.screen_pdf_tools)) { tools = true }
+          IconBtn(I.dotsVertical, label = stringResource(R.string.screen_more)) { more = true }
         }
       }
     }
@@ -257,11 +259,11 @@ fun PdfViewerScreen(path: String, name: String) {
           verticalAlignment = Alignment.CenterVertically,
         ) {
           T(
-            "Page $page of $pages", Type.label, c.onPanel,
-            Modifier.tap(shape = CircleShape, scaleTo = 0.94f, label = "Go to page") { jumping = true }.padding(horizontal = 14.dp, vertical = 8.dp),
+            stringResource(R.string.screen_page_of, page, pages), Type.label, c.onPanel,
+            Modifier.tap(shape = CircleShape, scaleTo = 0.94f, label = stringResource(R.string.screen_go_to_page)) { jumping = true }.padding(horizontal = 14.dp, vertical = 8.dp),
           )
           Box(
-            Modifier.size(36.dp).tap(shape = CircleShape, scaleTo = 0.9f, label = "Page thumbnails") { thumbs = true }.background(c.accent, CircleShape),
+            Modifier.size(36.dp).tap(shape = CircleShape, scaleTo = 0.9f, label = stringResource(R.string.screen_page_thumbnails)) { thumbs = true }.background(c.accent, CircleShape),
             contentAlignment = Alignment.Center,
           ) { Icon(I.viewGridOutline, 18.dp, c.onAccent) }
         }
@@ -270,12 +272,13 @@ fun PdfViewerScreen(path: String, name: String) {
   }
 
   if (leaving) ConfirmDialog(
-    "Discard markup?", "${plural(marks.size, "mark")} you haven't saved will be lost.", "Discard", danger = true,
+    stringResource(R.string.screen_discard_markup), pluralStringResource(R.plurals.screen_marks_unsaved, marks.size, marks.size), stringResource(R.string.screen_discard), danger = true,
     onDismiss = { leaving = false },
   ) { leaving = false; stopMarking() }
 
   if (jumping) PromptDialog(
-    "Go to page", "$page", "1 to $pages", "Page number", "Go", keyboard = KeyboardType.Number, onClose = { jumping = false },
+    stringResource(R.string.screen_go_to_page), "$page", stringResource(R.string.screen_page_range, pages), stringResource(R.string.screen_page_number),
+    stringResource(R.string.screen_go), keyboard = KeyboardType.Number, onClose = { jumping = false },
   ) { typed -> typed.toIntOrNull()?.let { n -> scope.launch { state.scrollToPage((n - 1).coerceIn(0, pages - 1)) } } }
 
   if (thumbs) ModalBottomSheet({ thumbs = false }, containerColor = c.surface) {
@@ -286,7 +289,7 @@ fun PdfViewerScreen(path: String, name: String) {
   // Opens all the way up, so a swipe scrolls the list instead of first dragging the sheet taller.
   if (tools) ModalBottomSheet({ tools = false }, sheetState = androidx.compose.material3.rememberModalBottomSheetState(skipPartiallyExpanded = true), containerColor = c.surface) {
     Column(Modifier.padding(horizontal = 14.dp).padding(bottom = 18.dp).navigationBarsPadding().verticalScroll(rememberScrollState())) {
-      T("Use a tool on this PDF", Type.bold, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp))
+      T(stringResource(R.string.screen_use_tool), Type.bold, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp))
       pdfTools().forEach { t ->
         Row(
           Modifier.fillMaxWidth().tap(pressed = c.sunken, shape = RoundedCornerShape(Radius.tile), label = t.title) { tools = false; nav.toolWith(t.id, path, name) }
@@ -305,9 +308,9 @@ fun PdfViewerScreen(path: String, name: String) {
 
   if (more) ModalBottomSheet({ more = false }, containerColor = c.surface) {
     Column(Modifier.padding(horizontal = 14.dp).padding(bottom = 18.dp).navigationBarsPadding()) {
-      MenuRow(I.shareVariantOutline, "Share") { more = false; share(path, name) }
-      MenuRow(I.printerOutline, "Print") { more = false; printPdf(path, name) }
-      MenuRow(I.openInNew, "Open in another app") { more = false; openExternally(path, name) }
+      MenuRow(I.shareVariantOutline, stringResource(R.string.screen_share)) { more = false; share(path, name) }
+      MenuRow(I.printerOutline, stringResource(R.string.screen_print)) { more = false; printPdf(path, name) }
+      MenuRow(I.openInNew, stringResource(R.string.screen_open_other_app)) { more = false; openExternally(path, name) }
     }
   }
 
@@ -353,14 +356,14 @@ private fun Thumbnails(path: String, pages: Int, current: Int, onPick: (Int) -> 
     itemsIndexed((0 until pages).toList()) { _, i ->
       val t = shots?.getOrNull(i)
       val img = rememberBitmap(t?.path, 300)
-      Column(Modifier.tap(scaleTo = 0.94f, label = "Page ${i + 1}") { onPick(i) }, horizontalAlignment = Alignment.CenterHorizontally) {
+      Column(Modifier.tap(scaleTo = 0.94f, label = stringResource(R.string.screen_page_n, i + 1)) { onPick(i) }, horizontalAlignment = Alignment.CenterHorizontally) {
         val shape = RoundedCornerShape(6.dp)
         Box(
           Modifier.fillMaxWidth().aspectRatio(if (t != null) t.width.toFloat() / t.height else 0.71f).clip(shape).background(c.page)
             .border(if (i == current) 2.5.dp else 0.6.dp, if (i == current) c.accent else c.lineStrong, shape),
           contentAlignment = Alignment.Center,
         ) {
-          if (img != null) Image(img, "Page ${i + 1}", Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
+          if (img != null) Image(img, stringResource(R.string.screen_page_n, i + 1), Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
           else T("${i + 1}", Type.title, c.faint)
         }
         T("${i + 1}", Type.num, if (i == current) c.accent else c.sub, Modifier.padding(top = 4.dp))
@@ -372,12 +375,12 @@ private fun Thumbnails(path: String, pages: Int, current: Int, onPick: (Int) -> 
 @Composable
 private fun PasswordPrompt(name: String, wrong: Boolean, onCancel: () -> Unit, onSubmit: (String) -> Unit) {
   var typed by remember { mutableStateOf("") }
-  AppDialog(onCancel, "Password-protected PDF", "Enter the password for “${stem(name)}” to open it.") {
-    Field(typed, { typed = it }, Modifier.padding(top = 14.dp), "Password", secret = true, error = wrong, onDone = { if (typed.isNotEmpty()) onSubmit(typed) })
-    if (wrong) T("That password didn’t open it. Try again.", Type.small, c.accent, Modifier.padding(top = 6.dp))
+  AppDialog(onCancel, stringResource(R.string.screen_pw_title), stringResource(R.string.screen_pw_open_body, stem(name))) {
+    Field(typed, { typed = it }, Modifier.padding(top = 14.dp), stringResource(R.string.screen_password), secret = true, error = wrong, onDone = { if (typed.isNotEmpty()) onSubmit(typed) })
+    if (wrong) T(stringResource(R.string.screen_pw_wrong), Type.small, c.accent, Modifier.padding(top = 6.dp))
     Row(Modifier.padding(top = 18.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-      Btn("Cancel", Modifier.weight(1f), kind = BtnKind.Secondary, onClick = onCancel)
-      Btn("Open", Modifier.weight(1f), kind = BtnKind.Accent, enabled = typed.isNotEmpty()) { onSubmit(typed) }
+      Btn(stringResource(R.string.screen_cancel), Modifier.weight(1f), kind = BtnKind.Secondary, onClick = onCancel)
+      Btn(stringResource(R.string.screen_open), Modifier.weight(1f), kind = BtnKind.Accent, enabled = typed.isNotEmpty()) { onSubmit(typed) }
     }
   }
 }

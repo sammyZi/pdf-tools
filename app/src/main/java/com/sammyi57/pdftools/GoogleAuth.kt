@@ -34,9 +34,9 @@ object GoogleAuth {
       .setPrompt(AuthorizationRequest.Prompt.SELECT_ACCOUNT).build()
     val first = try { client.authorize(request).await() } catch (e: Exception) { throw UserError(describe(e)) }
     val result = if (!first.hasResolution()) first else {
-      val pending = first.pendingIntent ?: throw UserError("Google sign-in failed.")
+      val pending = first.pendingIntent ?: throw UserError(str(R.string.files_signin_failed))
       val r = awaitResult(ActivityResultContracts.StartIntentSenderForResult(), IntentSenderRequest.Builder(pending).build())
-      if (r.resultCode != Activity.RESULT_OK) throw UserError("Google sign-in was cancelled.")
+      if (r.resultCode != Activity.RESULT_OK) throw UserError(str(R.string.files_signin_cancelled))
       try { client.getAuthorizationResultFromIntent(r.data) } catch (e: ApiException) { throw UserError(describe(e)) }
     }
     return result.toGoogleSignInAccount()?.email
@@ -63,23 +63,23 @@ object GoogleAuth {
       AccountManager.newChooseAccountIntent(null, null, types, true, null, null, null, null)
     }
     val r = awaitResult(ActivityResultContracts.StartActivityForResult(), intent)
-    if (r.resultCode != Activity.RESULT_OK) throw UserError("Google sign-in was cancelled.")
-    return r.data?.getStringExtra(AccountManager.KEY_ACCOUNT_NAME) ?: throw UserError("No account was chosen.")
+    if (r.resultCode != Activity.RESULT_OK) throw UserError(str(R.string.files_signin_cancelled))
+    return r.data?.getStringExtra(AccountManager.KEY_ACCOUNT_NAME) ?: throw UserError(str(R.string.files_no_account))
   }
 
-  class NeedsConsent(email: String) : Exception("Google Drive access for $email needs to be allowed again.")
+  class NeedsConsent(email: String) : Exception(str(R.string.files_needs_consent, email))
 
   /** A drive.file token for exactly this account. Non-interactive never shows UI: it throws NeedsConsent instead. */
   suspend fun token(email: String, interactive: Boolean): String {
     val request = AuthorizationRequest.builder().setRequestedScopes(scopes).setAccount(Account(email, "com.google")).build()
     val result = try { client.authorize(request).await() } catch (e: Exception) { throw UserError(describe(e)) }
-    if (!result.hasResolution()) return result.accessToken ?: throw UserError("Google sign-in failed.")
+    if (!result.hasResolution()) return result.accessToken ?: throw UserError(str(R.string.files_signin_failed))
     val pending = result.pendingIntent
     if (!interactive || pending == null) throw NeedsConsent(email)
     val r = awaitResult(ActivityResultContracts.StartIntentSenderForResult(), IntentSenderRequest.Builder(pending).build())
-    if (r.resultCode != Activity.RESULT_OK) throw UserError("Google sign-in was cancelled.")
+    if (r.resultCode != Activity.RESULT_OK) throw UserError(str(R.string.files_signin_cancelled))
     return try {
-      client.getAuthorizationResultFromIntent(r.data).accessToken ?: throw UserError("Google sign-in failed.")
+      client.getAuthorizationResultFromIntent(r.data).accessToken ?: throw UserError(str(R.string.files_signin_failed))
     } catch (e: ApiException) {
       throw UserError(describe(e))
     }
@@ -92,8 +92,8 @@ object GoogleAuth {
 
   private fun describe(e: Exception): String =
     if (e is ApiException && e.statusCode == 10) {
-      "Google sign-in isn't set up for this app build. Add an Android OAuth client with this package name and signing SHA-1 in Google Cloud."
+      str(R.string.files_signin_not_setup)
     } else {
-      e.message ?: "Google sign-in failed."
+      e.message ?: str(R.string.files_signin_failed)
     }
 }

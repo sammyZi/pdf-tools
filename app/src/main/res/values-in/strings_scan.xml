@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">Simpan perubahan Anda?</string>
+  <string name="scan_save_scan_title">Simpan pindaian ini?</string>
+  <string name="scan_edited_after_save">Anda mengedit pindaian ini setelah menyimpan PDF.</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="other">%d halaman, belum disimpan sebagai PDF.</item>
+  </plurals>
+  <string name="scan_update_pdf">Perbarui PDF</string>
+  <string name="scan_save_pdf">Simpan PDF</string>
+  <string name="scan_keep_draft">Simpan sebagai draf</string>
+  <string name="scan_discard_changes">Buang perubahan</string>
+  <string name="scan_discard_scan">Buang pindaian</string>
+  <string name="scan_drafts_note">Draf tetap ada di Pindai → Pindaian terbaru, bahkan setelah aplikasi ditutup.</string>
+  <string name="scan_continue_title">Lanjutkan pindaian Anda yang belum disimpan?</string>
+  <plurals name="scan_pages">
+    <item quantity="other">%d halaman</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">Lanjutkan mengedit</string>
+  <string name="scan_start_new">Mulai pindaian baru</string>
+  <string name="scan_discard_its_changes">Buang perubahannya</string>
+  <string name="scan_discard_it">Buang</string>
+  <string name="scan_save_failed_title">PDF tidak bisa disimpan</string>
+  <string name="scan_ok">OK</string>
+  <string name="scan_error_generic">Terjadi kesalahan.</string>
+  <string name="scan_error_no_pages">Diperlukan minimal satu halaman untuk membuat PDF.</string>
+  <string name="scan_default_name">Pindaian %1$s</string>
+
+  <string name="scan_kind_whiteboard">Papan tulis</string>
+  <string name="scan_kind_book">Buku</string>
+  <string name="scan_kind_document">Dokumen</string>
+  <string name="scan_kind_id_card">Kartu identitas</string>
+  <string name="scan_kind_business_card">Kartu nama</string>
+
+  <string name="scan_status_whiteboard">Tampilkan seluruh papan tulis dalam bingkai</string>
+  <string name="scan_status_capturing">Mengambil gambar…</string>
+  <string name="scan_status_id_back">Balik kartu dan ambil bagian belakangnya</string>
+  <string name="scan_status_id_front">Ambil bagian depan kartu</string>
+  <string name="scan_status_manual">Luruskan halaman dan ketuk tombol rana</string>
+  <string name="scan_status_steady_capturing">Mengambil gambar… tahan tetap stabil</string>
+  <string name="scan_status_not_found">Dokumen tidak ditemukan. Ambil gambar secara manual.</string>
+  <string name="scan_status_hold_steady">Tahan tetap stabil</string>
+  <string name="scan_status_looking">Mencari dokumen</string>
+
+  <string name="scan_close">Tutup</string>
+  <string name="scan_retake_page">Ambil ulang halaman</string>
+  <string name="scan_recent_scans">Pindaian terbaru</string>
+  <string name="scan_flash_off">Flash mati</string>
+  <string name="scan_flash_auto">Flash otomatis</string>
+  <string name="scan_flash_on">Flash nyala</string>
+  <string name="scan_no_front_flash">Tidak ada flash di kamera depan</string>
+  <string name="scan_switch_back">Beralih ke kamera belakang</string>
+  <string name="scan_switch_front">Beralih ke kamera depan</string>
+  <string name="scan_auto_off_action">Matikan pengambilan otomatis</string>
+  <string name="scan_auto_on_action">Nyalakan pengambilan otomatis</string>
+  <string name="scan_auto">Otomatis</string>
+  <string name="scan_manual">Manual</string>
+  <string name="scan_camera_access">Izinkan akses kamera untuk memindai dokumen.</string>
+  <string name="scan_open_settings">Buka Pengaturan</string>
+  <string name="scan_allow_camera">Izinkan kamera</string>
+  <string name="scan_front_captured">Bagian depan sudah diambil</string>
+  <string name="scan_capture_back">Sekarang ambil bagian belakang</string>
+  <string name="scan_retake">Ambil ulang</string>
+  <string name="scan_open">Buka</string>
+  <string name="scan_share">Bagikan</string>
+  <string name="scan_import_gallery">Impor dari galeri</string>
+  <string name="scan_capture">Ambil</string>
+  <plurals name="scan_review_pages">
+    <item quantity="other">Tinjau %d halaman</item>
+  </plurals>
+
+  <string name="scan_recent_empty">Pindaian yang Anda buat muncul di sini, agar bisa diedit lagi nanti.</string>
+  <string name="scan_state_draft">Draf</string>
+  <string name="scan_state_unsaved">Perubahan belum disimpan</string>
+  <string name="scan_state_saved">Tersimpan</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">Buka PDF</string>
+  <string name="scan_delete_scan">Hapus pindaian</string>
+  <string name="scan_delete_scan_title">Hapus pindaian ini?</string>
+  <string name="scan_delete_scan_msg">Foto dan perubahan akan dihapus. PDF yang sudah Anda simpan tetap ada di File.</string>
+  <string name="scan_delete">Hapus</string>
+
+  <string name="scan_cancel_selection">Batalkan pilihan</string>
+  <string name="scan_selected">%d dipilih</string>
+  <string name="scan_select_all">Pilih semua</string>
+  <string name="scan_back">Kembali</string>
+  <string name="scan_rename">Ganti nama</string>
+  <string name="scan_rename_title">Ganti nama pindaian</string>
+  <string name="scan_add_pages">Tambah halaman</string>
+  <string name="scan_page_size">Ukuran halaman</string>
+  <string name="scan_apply_all">Terapkan ke semua halaman</string>
+  <string name="scan_applied_all">Diterapkan ke semua halaman</string>
+  <string name="scan_done">Selesai</string>
+  <string name="scan_cancel">Batal</string>
+  <string name="scan_reset">Atur ulang</string>
+
+  <string name="scan_tool_add">Tambah</string>
+  <string name="scan_tool_crop">Potong</string>
+  <string name="scan_tool_rotate">Putar</string>
+  <string name="scan_tool_filters">Filter</string>
+  <string name="scan_tool_adjust">Atur</string>
+  <string name="scan_tool_cleanup">Bersihkan</string>
+  <string name="scan_tool_markup">Coret</string>
+  <string name="scan_tool_resize">Ubah ukuran</string>
+  <string name="scan_tool_reorder">Urutkan</string>
+  <string name="scan_tool_delete">Hapus</string>
+
+  <string name="scan_reorder_title">Urutkan halaman</string>
+  <string name="scan_reorder_hint">Tahan halaman lalu seret ke posisi baru.</string>
+  <string name="scan_delete_page_title">Hapus halaman ini?</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="other">Hapus %d halaman?</item>
+  </plurals>
+  <string name="scan_delete_page_msg">Ini menghapus halaman dari pindaian. Tindakan ini tidak bisa dibatalkan.</string>
+  <string name="scan_reset_page_title">Atur ulang halaman ini?</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="other">Atur ulang %d halaman?</item>
+  </plurals>
+  <string name="scan_reset_msg">Potongan kembali ke tepi yang terdeteksi, dan putaran, filter, kecerahan, kontras, pembersihan, serta coretan dihapus.</string>
+
+  <string name="scan_filter_original">Warna asli</string>
+  <string name="scan_filter_auto">Warna otomatis</string>
+  <string name="scan_filter_light">Teks terang</string>
+  <string name="scan_filter_gray">Skala abu-abu</string>
+  <string name="scan_filter_whiteboard">Papan tulis</string>
+  <string name="scan_brightness">Kecerahan</string>
+  <string name="scan_contrast">Kontras</string>
+
+  <string name="scan_size_fit">Ukuran asli</string>
+  <string name="scan_size_a4_portrait">A4 Potret</string>
+  <string name="scan_size_a4_landscape">A4 Lanskap</string>
+  <string name="scan_size_a5_portrait">A5 Potret</string>
+  <string name="scan_size_a5_landscape">A5 Lanskap</string>
+  <string name="scan_size_letter_portrait">Letter Potret</string>
+  <string name="scan_size_letter_landscape">Letter Lanskap</string>
+  <string name="scan_size_legal_portrait">Legal Potret</string>
+  <string name="scan_size_legal_landscape">Legal Lanskap</string>
+
+  <string name="scan_side_front">Depan</string>
+  <string name="scan_side_back">Belakang</string>
+  <string name="scan_auto_detect">Deteksi otomatis</string>
+  <string name="scan_no_crop">Tanpa potong</string>
+
+  <string name="scan_brush">Kuas</string>
+  <string name="scan_area">Area</string>
+  <string name="scan_pen">Pena</string>
+  <string name="scan_rectangle">Persegi panjang</string>
+  <string name="scan_ellipse">Elips</string>
+  <string name="scan_undo">Batalkan</string>
+  <string name="scan_clear">Hapus</string>
+  <string name="scan_pen_size">Ukuran %d</string>
+  <string name="scan_paper_color">Warna kertas</string>
+  <string name="scan_swatch_auto">Otomatis</string>
+  <string name="scan_choose_color">Pilih warna</string>
+  <string name="scan_pick_color">Ambil warna dari halaman</string>
+  <string name="scan_hint_sampling">Ketuk halaman untuk memakai warnanya.</string>
+  <string name="scan_hint_cleanup">Timpa noda, jari, atau tanda. Otomatis memakai warna kertas.</string>
+</resources>

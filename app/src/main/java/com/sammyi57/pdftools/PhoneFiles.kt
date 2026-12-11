@@ -23,6 +23,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -93,7 +94,11 @@ object DevicePdfs {
   fun stale() = System.currentTimeMillis() - cacheFile.lastModified() > STALE_MS
 }
 
-private enum class PhoneFilter(val label: String) { All("All"), Recent("Recent"), Large("5 MB+") }
+private enum class PhoneFilter(@androidx.annotation.StringRes val res: Int) {
+  All(R.string.files_filter_all), Recent(R.string.files_filter_recent), Large(R.string.files_filter_large);
+
+  val label get() = str(res)
+}
 
 /** A row of filter chips that scrolls sideways. */
 @Composable
@@ -125,20 +130,20 @@ fun PhoneFiles(query: String) {
   if (!allowed) {
     Empty(
       { ToolArt("files", 112.dp) },
-      "See every PDF on this phone",
-      if (DevicePdfs.legacy) "Pick a PDF from your phone's files and it opens right here."
-      else "Allow access to your files once, and every PDF on this phone (Downloads, WhatsApp, Documents) shows up here, searchable. Nothing leaves your phone.",
+      stringResource(R.string.files_phone_title),
+      if (DevicePdfs.legacy) stringResource(R.string.files_phone_legacy)
+      else stringResource(R.string.files_phone_allow_hint),
     ) {
-      if (DevicePdfs.legacy) Btn("Browse for a PDF", Modifier.fillMaxWidth(), I.folderOutline) {
+      if (DevicePdfs.legacy) Btn(stringResource(R.string.files_browse_pdf), Modifier.fillMaxWidth(), I.folderOutline) {
         scope.launch { pickPdfs(false).firstOrNull()?.let { openFile(it.path, it.name) } }
-      } else Btn("Allow access", Modifier.fillMaxWidth(), I.folderOutline) { DevicePdfs.openSettings() }
+      } else Btn(stringResource(R.string.files_allow_access), Modifier.fillMaxWidth(), I.folderOutline) { DevicePdfs.openSettings() }
     }
     return
   }
 
   val all = files
   if (all == null) {
-    T("Looking for PDFs…", Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 36.dp), align = TextAlign.Center)
+    T(stringResource(R.string.files_looking), Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 36.dp), align = TextAlign.Center)
     return
   }
   val needle = query.trim().lowercase()
@@ -153,13 +158,13 @@ fun PhoneFiles(query: String) {
     ChipRow(PhoneFilter.entries.map { it to it.label }, filter, Modifier.padding(bottom = 6.dp)) { filter = it }
     if (hits.isEmpty()) {
       T(
-        if (needle.isEmpty()) "No PDFs found on this phone." else "No PDFs match \"${query.trim()}\".",
+        if (needle.isEmpty()) stringResource(R.string.files_phone_none) else stringResource(R.string.files_phone_no_match, query.trim()),
         Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 36.dp), align = TextAlign.Center,
       )
       return@Column
     }
     byDay(hits.take(MAX_SHOWN)) { it.modified }.forEachIndexed { gi, (label, items) ->
-      if (gi == 0) GroupLabel(label, if (busy) "Scanning…" else "Rescan", { if (!busy) scope.launch { rescan() } }, first = true)
+      if (gi == 0) GroupLabel(label, if (busy) stringResource(R.string.files_scanning) else stringResource(R.string.files_rescan), { if (!busy) scope.launch { rescan() } }, first = true)
       else GroupLabel(label)
       Group {
         items.forEachIndexed { i, f ->
@@ -178,7 +183,7 @@ fun PhoneFiles(query: String) {
       }
     }
     if (hits.size > MAX_SHOWN) T(
-      "Showing the newest $MAX_SHOWN of ${hits.size}. Search to narrow it down.",
+      stringResource(R.string.files_showing_newest, MAX_SHOWN, hits.size),
       Type.small, c.sub, Modifier.fillMaxWidth().padding(top = 18.dp), align = TextAlign.Center,
     )
   }

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">Opsi</string>
+  <string name="screen_back">Kembali</string>
+  <string name="screen_save">Simpan</string>
+  <string name="screen_discard">Buang</string>
+  <string name="screen_cancel">Batal</string>
+  <string name="screen_open">Buka</string>
+  <string name="screen_share">Bagikan</string>
+  <string name="screen_undo">Batalkan</string>
+  <string name="screen_remove">Hapus</string>
+  <string name="screen_password">Kata sandi</string>
+  <string name="screen_err_read">Tidak dapat membaca PDF ini.</string>
+  <string name="screen_pw_title">PDF dilindungi kata sandi</string>
+  <string name="screen_pw_wrong">Kata sandi itu tidak membukanya. Coba lagi.</string>
+  <string name="screen_show_password">Tampilkan kata sandi</string>
+  <string name="screen_hide_password">Sembunyikan kata sandi</string>
+  <string name="screen_go_to_page">Buka halaman</string>
+  <string name="screen_page_number">Nomor halaman</string>
+  <string name="screen_go">Buka</string>
+  <string name="screen_page_range">1 sampai %1$d</string>
+  <string name="screen_page_n">Halaman %1$d</string>
+  <string name="screen_page_of">Halaman %1$d dari %2$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="other">%d halaman</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="other">%d area</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="other">%d tanda</item>
+  </plurals>
+
+  <string name="screen_editor_organize">Atur halaman</string>
+  <string name="screen_editor_workflow">Tambah langkah</string>
+  <string name="screen_editor_redact">Tandai yang akan dihitamkan</string>
+  <string name="screen_editor_crop">Potong atau ubah ukuran</string>
+  <string name="screen_editor_fillsign">Isi dan tanda tangani</string>
+  <string name="screen_editor_details">Detail</string>
+
+  <string name="screen_detail_title">Judul</string>
+  <string name="screen_detail_title_hint">Tanpa judul</string>
+  <string name="screen_detail_author">Penulis</string>
+  <string name="screen_detail_author_hint">Nama Anda</string>
+  <string name="screen_detail_subject">Subjek</string>
+  <string name="screen_detail_subject_hint">Tentang apa ini</string>
+  <string name="screen_detail_keywords">Kata kunci</string>
+  <string name="screen_detail_keywords_hint">faktur, 2026, pajak</string>
+  <string name="screen_details_choose">Pilih PDF untuk melihat dan mengubah detailnya.</string>
+  <string name="screen_details_hint">Kosongkan kolom untuk menghapusnya.</string>
+
+  <string name="screen_tools">Alat</string>
+  <string name="screen_unpin">Lepas sematan dari Beranda</string>
+  <string name="screen_pin">Sematkan di atas Beranda</string>
+  <string name="screen_choose_pdfs">Pilih PDF</string>
+  <string name="screen_choose_pdf">Pilih PDF</string>
+  <string name="screen_device_storage">Penyimpanan Perangkat</string>
+  <string name="screen_device_storage_sub">Drive, Unduhan, Ponsel</string>
+  <string name="screen_app_files">File Aplikasi</string>
+  <string name="screen_app_files_sub_drive">Tersimpan di sini atau di Drive</string>
+  <string name="screen_app_files_sub">Tersimpan di PDF Tools</string>
+  <string name="screen_device">Perangkat</string>
+  <string name="screen_reorder_hint">Gunakan panah, atau tahan file lalu seret, untuk mengubah urutan.</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">Menyiapkan pratinjau…</string>
+  <string name="screen_preview_result">Pratinjau hasil</string>
+  <string name="screen_err_too_big">PDF ini terlalu besar untuk diproses sekaligus di ponsel ini. Coba pisahkan dulu.</string>
+  <string name="screen_err_generic">Terjadi kesalahan dengan PDF ini.</string>
+  <plurals name="screen_files_saved">
+    <item quantity="other">%d file tersimpan</item>
+  </plurals>
+  <string name="screen_saved">Tersimpan</string>
+  <string name="screen_open_files">Buka File</string>
+  <string name="screen_share_zip">Bagikan semua sebagai satu ZIP</string>
+  <string name="screen_use_another">Gunakan file lain</string>
+  <string name="screen_preview">Pratinjau</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="other">Ini membuat %d file. Ketuk salah satu untuk membukanya.</item>
+  </plurals>
+  <string name="screen_save_as">Simpan sebagai</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="other">Setiap dari %d file diawali dengan nama ini.</item>
+  </plurals>
+  <string name="screen_saved_in_files">Tersimpan di File.</string>
+  <string name="screen_file_name">Nama file</string>
+  <string name="screen_move_earlier">Pindah lebih awal</string>
+  <string name="screen_move_later">Pindah lebih akhir</string>
+  <string name="screen_pw_unlock_body">Masukkan kata sandi untuk “%1$s” agar bisa dipakai di sini.</string>
+  <string name="screen_skip">Lewati</string>
+  <string name="screen_unlock">Buka kunci</string>
+
+  <string name="screen_organize_empty">Halaman Anda muncul di sini setelah Anda memilih PDF.</string>
+  <string name="screen_err_read_damaged">Tidak dapat membaca PDF ini. Mungkin rusak atau dilindungi kata sandi.</string>
+  <plurals name="screen_keeping">
+    <item quantity="other">Menyimpan %1$d dari %2$d halaman. Tahan halaman untuk menyeretnya.</item>
+  </plurals>
+  <string name="screen_reset">Atur ulang</string>
+  <string name="screen_keep_page">Simpan halaman %1$d</string>
+  <string name="screen_rotate_page">Putar halaman %1$d</string>
+  <string name="screen_remove_page">Hapus halaman %1$d, posisi %2$d</string>
+
+  <string name="screen_wm_choose">Pilih PDF untuk melihat pratinjau watermark di halaman pertamanya.</string>
+  <string name="screen_preview_page1">Pratinjau · halaman 1</string>
+
+  <string name="screen_step_unavailable">Langkah tidak tersedia</string>
+  <string name="screen_remove_step">Hapus langkah</string>
+  <string name="screen_reorder">Urutkan</string>
+  <string name="screen_workflow_hint_steps">Langkah berjalan dari atas ke bawah. Gabung dan Campur menggabungkan semua file; langkah lain berjalan di setiap file. Seret pegangan untuk mengurutkan. Tambah lagi:</string>
+  <string name="screen_workflow_hint_empty">Pilih langkah yang akan dijalankan, sesuai urutan. Pilih beberapa PDF untuk digabungkan lebih dulu.</string>
+
+  <string name="screen_prev_page">Halaman sebelumnya</string>
+  <string name="screen_next_page">Halaman berikutnya</string>
+
+  <string name="screen_redact_choose">Pilih PDF, lalu seret di atas apa pun yang ingin dihitamkan.</string>
+  <string name="screen_clear_page">Hapus halaman</string>
+  <string name="screen_redact_summary">%1$s di %2$s akan dihitamkan. Ketuk kotak untuk menghapusnya.</string>
+  <string name="screen_redact_drag">Seret di atas apa pun yang ingin dihitamkan.</string>
+  <string name="screen_redact_note">Halaman yang Anda tandai menjadi gambar, sehingga apa pun di bawah kotak tidak bisa disalin, dicari, atau dibuka.</string>
+
+  <string name="screen_crop_choose">Pilih PDF, lalu tarik sudutnya ke dalam untuk menyimpan sebagian halaman saja.</string>
+  <string name="screen_resize_note">Setiap halaman diskalakan agar sesuai dengan ukuran di atas, dengan bentuknya tetap. Tidak ada yang terpotong.</string>
+  <string name="screen_auto_progress">%1$d dari %2$d…</string>
+  <string name="screen_cropping">Memotong…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="other">Potong otomatis memangkas %1$d dari %2$d halaman. Seret sudut mana pun untuk menyesuaikan.</item>
+  </plurals>
+  <string name="screen_trimmed">Dipangkas. Seret sudut mana pun untuk menyesuaikan.</string>
+  <string name="screen_nothing_all">Tidak ada yang dipangkas: setiap halaman sudah sampai ke tepinya.</string>
+  <string name="screen_nothing_page">Tidak ada yang dipangkas: halaman ini sudah sampai ke tepinya.</string>
+  <string name="screen_err_auto_crop">Potong otomatis tidak dapat membaca PDF ini.</string>
+  <string name="screen_apply_all">Terapkan ke semua</string>
+  <string name="screen_reset_page">Atur ulang halaman</string>
+  <string name="screen_auto_crop">Potong otomatis</string>
+  <string name="screen_auto_crop_all">Potong otomatis semua</string>
+  <plurals name="screen_cropped">
+    <item quantity="other">%d halaman dipotong. Setiap halaman punya bingkainya sendiri — biarkan satu halaman agar tetap utuh.</item>
+  </plurals>
+  <string name="screen_crop_hint">Tarik sudut ke dalam, atau ketuk Potong otomatis untuk memangkas margin. Setiap halaman punya bingkainya sendiri.</string>
+
+  <string name="screen_fill_choose">Pilih PDF, lalu ketik di atasnya dan letakkan tanda tangan Anda di tempat yang seharusnya.</string>
+  <string name="screen_pen_black">Hitam</string>
+  <string name="screen_pen_blue">Biru</string>
+  <string name="screen_pen_red">Merah</string>
+  <string name="screen_pen_green">Hijau</string>
+  <string name="screen_pen_grey">Abu-abu</string>
+  <string name="screen_edit_text">Edit teks</string>
+  <string name="screen_smaller">Lebih kecil</string>
+  <string name="screen_bigger">Lebih besar</string>
+  <string name="screen_colour">Warna</string>
+  <string name="screen_opacity">Opasitas</string>
+  <string name="screen_rotate">Putar</string>
+  <string name="screen_turn_left">Putar ke kiri</string>
+  <string name="screen_turn_right">Putar ke kanan</string>
+  <string name="screen_straighten">Luruskan</string>
+  <string name="screen_text">Teks</string>
+  <string name="screen_signature">Tanda tangan</string>
+  <string name="screen_picture">Gambar</string>
+  <string name="screen_err_picture_format">Pilih gambar JPEG atau PNG. HEIC, WebP, dan format lain tidak bisa dimasukkan ke PDF di sini.</string>
+  <plurals name="screen_items_added">
+    <item quantity="other">%d item ditambahkan. Seret apa pun untuk memindahkannya; ketuk untuk mengubah ukuran, warna, opasitas, atau memutarnya.</item>
+  </plurals>
+  <string name="screen_fill_empty">Tambahkan satu baris teks atau gambar tanda tangan Anda, lalu seret ke tempat yang seharusnya.</string>
+  <string name="screen_add_text">Tambah teks</string>
+  <string name="screen_text_placeholder">Ketik apa yang akan ada di halaman</string>
+  <string name="screen_add">Tambah</string>
+  <string name="screen_err_text_latin">Teks di halaman hanya bisa memakai huruf Latin, angka, dan simbol umum.</string>
+  <string name="screen_err_text_dropped">Beberapa karakter tidak bisa ditulis di halaman PDF dan dihilangkan.</string>
+
+  <string name="screen_sig_title">Tanda tangan Anda</string>
+  <string name="screen_sig_drawing">Tanda tangan dengan jari. Disimpan di ponsel ini untuk lain kali.</string>
+  <string name="screen_sig_saved">Tersimpan di ponsel ini.</string>
+  <string name="screen_sign_here">Tanda tangan di sini</string>
+  <string name="screen_sig_saved_desc">Tanda tangan tersimpan Anda</string>
+  <string name="screen_clear">Hapus</string>
+  <string name="screen_save_use">Simpan &amp; gunakan</string>
+  <string name="screen_draw_new">Buat baru</string>
+  <string name="screen_use_it">Gunakan</string>
+
+  <string name="screen_err_open">PDF ini tidak bisa dibuka. Mungkin rusak.</string>
+  <string name="screen_err_save_markup">Coretan tidak bisa disimpan: %1$s</string>
+  <string name="screen_unknown_error">kesalahan tidak diketahui</string>
+  <string name="screen_close_markup">Tutup coretan</string>
+  <string name="screen_select_or_draw">Pilih teks atau gambar</string>
+  <string name="screen_close_search">Tutup pencarian</string>
+  <string name="screen_search_hint">Cari di PDF ini</string>
+  <string name="screen_prev_match">Hasil sebelumnya</string>
+  <string name="screen_next_match">Hasil berikutnya</string>
+  <string name="screen_search">Cari</string>
+  <string name="screen_mark_up">Beri coretan</string>
+  <string name="screen_pdf_tools">Alat untuk PDF ini</string>
+  <string name="screen_more">Lainnya</string>
+  <string name="screen_page_thumbnails">Miniatur halaman</string>
+  <string name="screen_discard_markup">Buang coretan?</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="other">%d tanda yang belum Anda simpan akan hilang.</item>
+  </plurals>
+  <string name="screen_use_tool">Gunakan alat pada PDF ini</string>
+  <string name="screen_print">Cetak</string>
+  <string name="screen_open_other_app">Buka di aplikasi lain</string>
+  <string name="screen_pw_open_body">Masukkan kata sandi untuk “%1$s” untuk membukanya.</string>
+</resources>

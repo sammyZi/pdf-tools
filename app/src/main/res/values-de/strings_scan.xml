@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">Änderungen speichern?</string>
+  <string name="scan_save_scan_title">Diesen Scan speichern?</string>
+  <string name="scan_edited_after_save">Dieser Scan wurde nach dem Speichern des PDFs bearbeitet.</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="one">%d Seite, noch nicht als PDF gespeichert.</item>
+    <item quantity="other">%d Seiten, noch nicht als PDF gespeichert.</item>
+  </plurals>
+  <string name="scan_update_pdf">PDF aktualisieren</string>
+  <string name="scan_save_pdf">PDF speichern</string>
+  <string name="scan_keep_draft">Als Entwurf behalten</string>
+  <string name="scan_discard_changes">Änderungen verwerfen</string>
+  <string name="scan_discard_scan">Scan verwerfen</string>
+  <string name="scan_drafts_note">Entwürfe bleiben unter Scannen → Letzte Scans erhalten, auch nach dem Schließen der App.</string>
+  <string name="scan_continue_title">Nicht gespeicherten Scan fortsetzen?</string>
+  <plurals name="scan_pages">
+    <item quantity="one">%d Seite</item>
+    <item quantity="other">%d Seiten</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">Weiter bearbeiten</string>
+  <string name="scan_start_new">Neuen Scan starten</string>
+  <string name="scan_discard_its_changes">Änderungen daran verwerfen</string>
+  <string name="scan_discard_it">Verwerfen</string>
+  <string name="scan_save_failed_title">PDF konnte nicht gespeichert werden</string>
+  <string name="scan_ok">OK</string>
+  <string name="scan_error_generic">Etwas ist schiefgelaufen.</string>
+  <string name="scan_error_no_pages">Mindestens eine Seite ist nötig, um ein PDF zu erstellen.</string>
+  <string name="scan_default_name">Scan %1$s</string>
+
+  <string name="scan_kind_whiteboard">Whiteboard</string>
+  <string name="scan_kind_book">Buch</string>
+  <string name="scan_kind_document">Dokument</string>
+  <string name="scan_kind_id_card">Ausweis</string>
+  <string name="scan_kind_business_card">Visitenkarte</string>
+
+  <string name="scan_status_whiteboard">Das ganze Whiteboard in den Rahmen bringen</string>
+  <string name="scan_status_capturing">Wird aufgenommen…</string>
+  <string name="scan_status_id_back">Karte umdrehen und die Rückseite aufnehmen</string>
+  <string name="scan_status_id_front">Vorderseite der Karte aufnehmen</string>
+  <string name="scan_status_manual">Seite ausrichten und auslösen</string>
+  <string name="scan_status_steady_capturing">Wird aufgenommen… ruhig halten</string>
+  <string name="scan_status_not_found">Kein Dokument gefunden. Manuell aufnehmen.</string>
+  <string name="scan_status_hold_steady">Ruhig halten</string>
+  <string name="scan_status_looking">Dokument wird gesucht</string>
+
+  <string name="scan_close">Schließen</string>
+  <string name="scan_retake_page">Seite neu aufnehmen</string>
+  <string name="scan_recent_scans">Letzte Scans</string>
+  <string name="scan_flash_off">Blitz aus</string>
+  <string name="scan_flash_auto">Blitz automatisch</string>
+  <string name="scan_flash_on">Blitz an</string>
+  <string name="scan_no_front_flash">Die Frontkamera hat keinen Blitz</string>
+  <string name="scan_switch_back">Zur Rückkamera wechseln</string>
+  <string name="scan_switch_front">Zur Frontkamera wechseln</string>
+  <string name="scan_auto_off_action">Automatische Aufnahme ausschalten</string>
+  <string name="scan_auto_on_action">Automatische Aufnahme einschalten</string>
+  <string name="scan_auto">Auto</string>
+  <string name="scan_manual">Manuell</string>
+  <string name="scan_camera_access">Kamerazugriff erlauben, um Dokumente zu scannen.</string>
+  <string name="scan_open_settings">Einstellungen öffnen</string>
+  <string name="scan_allow_camera">Kamera erlauben</string>
+  <string name="scan_front_captured">Vorderseite aufgenommen</string>
+  <string name="scan_capture_back">Jetzt die Rückseite aufnehmen</string>
+  <string name="scan_retake">Neu aufnehmen</string>
+  <string name="scan_open">Öffnen</string>
+  <string name="scan_share">Teilen</string>
+  <string name="scan_import_gallery">Aus Galerie importieren</string>
+  <string name="scan_capture">Aufnehmen</string>
+  <plurals name="scan_review_pages">
+    <item quantity="one">%d Seite prüfen</item>
+    <item quantity="other">%d Seiten prüfen</item>
+  </plurals>
+
+  <string name="scan_recent_empty">Erstellte Scans erscheinen hier, damit sie später wieder bearbeitet werden können.</string>
+  <string name="scan_state_draft">Entwurf</string>
+  <string name="scan_state_unsaved">Nicht gespeicherte Änderungen</string>
+  <string name="scan_state_saved">Gespeichert</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">PDF öffnen</string>
+  <string name="scan_delete_scan">Scan löschen</string>
+  <string name="scan_delete_scan_title">Diesen Scan löschen?</string>
+  <string name="scan_delete_scan_msg">Die Fotos und Bearbeitungen werden entfernt. Ein bereits gespeichertes PDF bleibt unter Dateien erhalten.</string>
+  <string name="scan_delete">Löschen</string>
+
+  <string name="scan_cancel_selection">Auswahl aufheben</string>
+  <string name="scan_selected">%d ausgewählt</string>
+  <string name="scan_select_all">Alle auswählen</string>
+  <string name="scan_back">Zurück</string>
+  <string name="scan_rename">Umbenennen</string>
+  <string name="scan_rename_title">Scan umbenennen</string>
+  <string name="scan_add_pages">Seiten hinzufügen</string>
+  <string name="scan_page_size">Seitengröße</string>
+  <string name="scan_apply_all">Auf alle Seiten anwenden</string>
+  <string name="scan_applied_all">Auf alle Seiten angewendet</string>
+  <string name="scan_done">Fertig</string>
+  <string name="scan_cancel">Abbrechen</string>
+  <string name="scan_reset">Zurücksetzen</string>
+
+  <string name="scan_tool_add">Hinzufügen</string>
+  <string name="scan_tool_crop">Zuschneiden</string>
+  <string name="scan_tool_rotate">Drehen</string>
+  <string name="scan_tool_filters">Filter</string>
+  <string name="scan_tool_adjust">Anpassen</string>
+  <string name="scan_tool_cleanup">Bereinigen</string>
+  <string name="scan_tool_markup">Markierung</string>
+  <string name="scan_tool_resize">Größe ändern</string>
+  <string name="scan_tool_reorder">Sortieren</string>
+  <string name="scan_tool_delete">Löschen</string>
+
+  <string name="scan_reorder_title">Seiten sortieren</string>
+  <string name="scan_reorder_hint">Eine Seite gedrückt halten und an eine neue Stelle ziehen.</string>
+  <string name="scan_delete_page_title">Diese Seite löschen?</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="one">%d Seite löschen?</item>
+    <item quantity="other">%d Seiten löschen?</item>
+  </plurals>
+  <string name="scan_delete_page_msg">Die Seite wird aus dem Scan entfernt. Das lässt sich nicht rückgängig machen.</string>
+  <string name="scan_reset_page_title">Diese Seite zurücksetzen?</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="one">%d Seite zurücksetzen?</item>
+    <item quantity="other">%d Seiten zurücksetzen?</item>
+  </plurals>
+  <string name="scan_reset_msg">Der Zuschnitt wird auf die erkannten Ränder zurückgesetzt; Drehung, Filter, Helligkeit, Kontrast, Bereinigung und Markierung werden entfernt.</string>
+
+  <string name="scan_filter_original">Originalfarbe</string>
+  <string name="scan_filter_auto">Automatische Farbe</string>
+  <string name="scan_filter_light">Heller Text</string>
+  <string name="scan_filter_gray">Graustufen</string>
+  <string name="scan_filter_whiteboard">Whiteboard</string>
+  <string name="scan_brightness">Helligkeit</string>
+  <string name="scan_contrast">Kontrast</string>
+
+  <string name="scan_size_fit">Originalgröße</string>
+  <string name="scan_size_a4_portrait">A4 Hochformat</string>
+  <string name="scan_size_a4_landscape">A4 Querformat</string>
+  <string name="scan_size_a5_portrait">A5 Hochformat</string>
+  <string name="scan_size_a5_landscape">A5 Querformat</string>
+  <string name="scan_size_letter_portrait">Letter Hochformat</string>
+  <string name="scan_size_letter_landscape">Letter Querformat</string>
+  <string name="scan_size_legal_portrait">Legal Hochformat</string>
+  <string name="scan_size_legal_landscape">Legal Querformat</string>
+
+  <string name="scan_side_front">Vorderseite</string>
+  <string name="scan_side_back">Rückseite</string>
+  <string name="scan_auto_detect">Automatisch erkennen</string>
+  <string name="scan_no_crop">Kein Zuschnitt</string>
+
+  <string name="scan_brush">Pinsel</string>
+  <string name="scan_area">Bereich</string>
+  <string name="scan_pen">Stift</string>
+  <string name="scan_rectangle">Rechteck</string>
+  <string name="scan_ellipse">Ellipse</string>
+  <string name="scan_undo">Rückgängig</string>
+  <string name="scan_clear">Leeren</string>
+  <string name="scan_pen_size">Größe %d</string>
+  <string name="scan_paper_color">Papierfarbe</string>
+  <string name="scan_swatch_auto">Auto</string>
+  <string name="scan_choose_color">Farbe wählen</string>
+  <string name="scan_pick_color">Farbe von der Seite aufnehmen</string>
+  <string name="scan_hint_sampling">Auf die Seite tippen, um ihre Farbe zu übernehmen.</string>
+  <string name="scan_hint_cleanup">Flecken, Finger oder Markierungen übermalen. Auto verwendet die Papierfarbe.</string>
+</resources>

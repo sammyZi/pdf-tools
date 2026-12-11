@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_share">Bagikan</string>
+  <string name="app_back">Kembali</string>
+  <string name="app_close">Tutup</string>
+  <string name="app_clear">Hapus</string>
+  <string name="app_cancel">Batal</string>
+  <string name="app_confirm">Konfirmasi</string>
+  <string name="app_save">Simpan</string>
+  <string name="app_discard">Buang</string>
+  <string name="app_open">Buka</string>
+  <string name="app_today">Hari ini</string>
+  <string name="app_yesterday">Kemarin</string>
+  <string name="app_continue">Lanjutkan</string>
+  <string name="app_skip">Lewati</string>
+  <string name="app_all_files">Semua file</string>
+  <string name="app_files_title">File</string>
+  <plurals name="app_files">
+    <item quantity="other">%d file</item>
+  </plurals>
+
+  <string name="app_confirm_type_prompt">Untuk mengonfirmasi, ketik “%1$s” di bawah:</string>
+  <string name="app_confirm_type_placeholder">Ketik \"%1$s\"</string>
+  <string name="app_confirm_word">konfirmasi</string>
+
+  <string name="app_nav_tools">Alat</string>
+  <string name="app_nav_scan">Pindai dokumen</string>
+  <string name="app_nav_files">File</string>
+  <string name="app_nav_settings">Pengaturan</string>
+  <string name="app_star_title">Suka PDF Tools?</string>
+  <string name="app_star_message">Anda sudah membuat 5 PDF dengannya. Aplikasi ini gratis dan open source, dan bintang di GitHub membantu orang lain menemukannya.</string>
+  <string name="app_star_action">Beri bintang di GitHub</string>
+  <string name="app_not_now">Nanti saja</string>
+  <string name="app_resume_discard_title">Buang %1$s?</string>
+  <plurals name="app_resume_discard_message">
+    <item quantity="other">%d file yang Anda pilih dan opsi yang Anda atur akan dihapus. File asli Anda tidak tersentuh.</item>
+  </plurals>
+  <string name="app_resume_continue">Lanjutkan %1$s</string>
+  <plurals name="app_resume_still_open">
+    <item quantity="other">Masih terbuka · %d file</item>
+  </plurals>
+
+  <string name="app_home_title">Alat</string>
+  <string name="app_home_subtitle">%1$d alat. Semuanya berjalan di ponsel ini.</string>
+  <string name="app_home_search">Gabung, pisah, kompres…</string>
+  <string name="app_home_all_tools">Semua alat</string>
+  <string name="app_home_pinned">Disematkan · %1$d</string>
+  <string name="app_home_section_count">%1$s · %2$d</string>
+  <string name="app_home_empty_title">Tidak ada yang cocok dengan \"%1$s\"</string>
+  <string name="app_home_empty_message">Tidak ada alat atau file tersimpan dengan nama itu. Coba \"gabung\", \"pisah\" atau \"kompres\".</string>
+  <string name="app_greeting_morning">Selamat pagi!</string>
+  <string name="app_greeting_afternoon">Selamat siang!</string>
+  <string name="app_greeting_evening">Selamat malam!</string>
+  <string name="app_hero_ready">" Siap "</string>
+  <string name="app_hero_scan">" memindai?"</string>
+  <string name="app_hero_syncing">Menyinkronkan</string>
+  <string name="app_hero_synced">Tersinkron</string>
+  <string name="app_hero_stat_today">Hari ini</string>
+  <string name="app_hero_stat_on_phone">Di ponsel</string>
+  <string name="app_hero_open_camera">Buka kamera</string>
+  <string name="app_home_recent">TERBARU</string>
+  <string name="app_home_open_named">Buka %1$s</string>
+  <string name="app_home_unpin">Lepas sematan %1$s</string>
+  <string name="app_home_pin_top">Sematkan %1$s di atas</string>
+
+  <string name="app_settings_title">Pengaturan</string>
+  <string name="app_settings_download">Unduh %1$s dari GitHub</string>
+  <string name="app_settings_update_title">Pembaruan tersedia · %1$s</string>
+  <string name="app_settings_update_message">Anda memakai %1$s. Ketuk untuk mendapatkan versi baru dari GitHub.</string>
+  <string name="app_settings_appearance">Tampilan</string>
+  <string name="app_settings_language">Bahasa</string>
+  <string name="app_language_phone">Bahasa ponsel</string>
+  <string name="app_settings_wallpaper">Warna wallpaper</string>
+  <string name="app_settings_wallpaper_sub">Ambil warna aplikasi dari wallpaper Anda, bukan Tangerine dan Black Cherry.</string>
+  <string name="app_settings_storage">Penyimpanan</string>
+  <string name="app_settings_saved_files">File tersimpan</string>
+  <string name="app_settings_space_used">Ruang terpakai</string>
+  <string name="app_settings_delete_all">Hapus semua file tersimpan</string>
+  <string name="app_settings_deleting">Menghapus…</string>
+  <string name="app_settings_opening_pdfs">Membuka PDF</string>
+  <string name="app_settings_scanning">Memindai</string>
+  <string name="app_settings_searchable">Jadikan hasil pindai bisa dicari</string>
+  <string name="app_settings_searchable_sub">Membaca teks saat Anda menyimpan hasil pindai, agar bisa dicari dan disalin. Berjalan di ponsel ini; menyimpan jadi sedikit lebih lama.</string>
+  <string name="app_settings_drive">Google Drive</string>
+  <string name="app_settings_privacy">Privasi</string>
+  <string name="app_settings_processed_here">Diproses di ponsel ini</string>
+  <string name="app_settings_processed_here_sub">Setiap alat berjalan di perangkat. PDF Anda hanya disinkronkan ke Google Drive milik Anda sendiri, dan tidak ada orang lain yang melihatnya.</string>
+  <string name="app_settings_stay_here">File tetap di ponsel ini</string>
+  <string name="app_settings_stay_here_sub">Setiap alat berjalan di perangkat. PDF hanya keluar dari ponsel jika Anda mengaktifkan sinkronisasi Google Drive.</string>
+  <string name="app_settings_no_account">Tanpa akun, tanpa pelacakan</string>
+  <string name="app_settings_no_account_sub">Tanpa pendaftaran, tanpa analitik, tanpa iklan.</string>
+  <string name="app_settings_offline">Berfungsi offline</string>
+  <string name="app_settings_offline_sub">Setiap alat berfungsi dalam mode pesawat. Sinkronisasi menunggu sampai Anda online.</string>
+  <string name="app_settings_about">Tentang</string>
+  <string name="app_settings_version">Versi</string>
+  <string name="app_settings_newer_version">Versi yang lebih baru ada di GitHub</string>
+  <string name="app_settings_latest_version">Versi terbaru</string>
+  <string name="app_settings_engine">Mesin PDF</string>
+  <string name="app_settings_terms">Kebijakan Privasi &amp; Ketentuan</string>
+  <string name="app_settings_feedback">Kirim masukan</string>
+  <string name="app_settings_feedback_sub">Beri tahu kami apa yang perlu diperbaiki atau ditambahkan. Membuka formulir singkat.</string>
+  <string name="app_settings_open_source">Open source</string>
+  <string name="app_settings_star">Beri bintang PDF Tools di GitHub</string>
+  <string name="app_settings_star_sub">Aplikasi ini gratis dan open source. Bintang membantu orang lain menemukannya.</string>
+  <string name="app_settings_delete_title">Hapus semua file tersimpan?</string>
+  <plurals name="app_settings_delete_message">
+    <item quantity="other">%d file yang dibuat di PDF Tools akan dihapus. PDF yang Anda pilih sebagai input tidak tersentuh.</item>
+  </plurals>
+  <string name="app_settings_delete_action">Hapus semua</string>
+  <plurals name="app_settings_choice_message">
+    <item quantity="other">%d file yang dibuat di PDF Tools. File ini juga ada di Google Drive Anda.</item>
+  </plurals>
+  <string name="app_settings_delete_phone_only">Hapus dari ponsel ini saja</string>
+  <string name="app_settings_delete_phone_drive">Hapus dari ponsel dan Drive</string>
+  <string name="app_settings_delete_choice_note">Hanya ponsel menyimpan semuanya di Drive; unduh file lagi dari File → Google Drive. Ponsel dan Drive memindahkan salinan Drive ke Sampah Drive selama 30 hari.</string>
+  <string name="app_settings_drive_confirm_title">Hapus dari ponsel dan Drive?</string>
+  <plurals name="app_settings_drive_confirm_message">
+    <item quantity="other">%d file akan dihapus dari ponsel ini. Semua isi folder PDF Tools di Drive Anda, termasuk folder dan file yang hanya ada di Drive, dipindahkan ke Sampah Drive selama 30 hari.</item>
+  </plurals>
+
+  <string name="app_drive_sign_in_failed">Gagal masuk ke Google.</string>
+  <string name="app_drive_status_off">Mati</string>
+  <string name="app_drive_status_syncing">Menyinkronkan…</string>
+  <string name="app_drive_status_attention">Perlu perhatian</string>
+  <string name="app_drive_status_synced">Tersinkron · %1$s</string>
+  <string name="app_drive_status_never">Belum pernah disinkronkan</string>
+  <string name="app_drive_sync">Sinkronkan PDF dengan Google Drive</string>
+  <string name="app_drive_signed_in">Sudah masuk</string>
+  <string name="app_drive_sync_sub">Menjaga PDF dan folder Anda tetap sama di ponsel ini dan di Drive Anda</string>
+  <string name="app_drive_status">Status</string>
+  <string name="app_drive_sync_now">Sinkronkan sekarang</string>
+  <string name="app_drive_change_account">Ganti akun</string>
+  <string name="app_drive_change_account_sub">Sinkronkan dengan akun Google yang berbeda</string>
+  <string name="app_drive_note">Sinkronisasi berlaku dua arah setiap kali Anda menyimpan, mengganti nama, memindahkan, atau menghapus file, dan saat Anda membuka File. File yang dihapus masuk ke Sampah Drive selama 30 hari. Hanya file yang dibuat PDF Tools yang terlihat oleh aplikasi di Drive Anda.</string>
+  <string name="app_drive_off_title">Matikan sinkronisasi Drive?</string>
+  <string name="app_drive_off_message">PDF Tools akan keluar dari Google Drive. File Anda tetap ada di ponsel ini dan di Drive Anda, tetapi berhenti disinkronkan.</string>
+  <string name="app_drive_off_action">Matikan</string>
+
+  <string name="app_theme_system">Sistem</string>
+  <string name="app_theme_light">Terang</string>
+  <string name="app_theme_dark">Gelap</string>
+
+  <string name="app_default_pdf">Aplikasi PDF bawaan</string>
+  <string name="app_default_pdf_us">PDF yang Anda ketuk di aplikasi mana pun akan dibuka di sini.</string>
+  <string name="app_default_pdf_nobody">Buat PDF dari aplikasi mana pun di sini. Ketuk, pilih PDF Tools, lalu Selalu.</string>
+  <string name="app_default_pdf_other">PDF saat ini dibuka di %1$s. Ketuk untuk beralih ke PDF Tools.</string>
+  <string name="app_default_pdf_switch_title">Beralih dari %1$s</string>
+  <string name="app_default_pdf_switch_message">Hanya Anda yang bisa mengubah aplikasi yang membuka PDF. Di pengaturan %1$s, ketuk Buka secara default, lalu Hapus default. Kembali dan ketuk Aplikasi PDF bawaan lagi.</string>
+  <string name="app_default_pdf_open_settings">Buka pengaturan %1$s</string>
+
+  <string name="app_consent_point_local">Setiap alat berjalan di ponsel ini</string>
+  <string name="app_consent_point_private">Tanpa akun, tanpa pelacakan, tanpa iklan</string>
+  <string name="app_consent_point_drive">Cadangan Google Drive bersifat opsional</string>
+  <string name="app_consent_point_offline">Berfungsi tanpa koneksi</string>
+  <string name="app_consent_tagline">Dokumen Anda tidak pernah meninggalkan ponsel ini.</string>
+  <string name="app_consent_read">Saya sudah membaca</string>
+  <string name="app_consent_agree">Saya setuju dengan</string>
+  <string name="app_consent_privacy_policy">Kebijakan Privasi</string>
+  <string name="app_consent_terms_conditions">Syarat &amp; Ketentuan</string>
+  <string name="app_consent_updated">Terakhir diperbarui %1$s</string>
+  <string name="app_consent_privacy_text">1. Apa yang kami kumpulkan\nTidak ada. PDF Tools tidak memiliki akun, analitik, iklan, maupun pelaporan crash. Kami tidak mengumpulkan, menerima, atau menyimpan dokumen, nama, alamat email, atau pengenal apa pun milik Anda.\n\n2. Tempat file Anda disimpan\nSetiap alat berjalan sepenuhnya di perangkat ini. PDF yang disimpan ada di penyimpanan pribadi aplikasi, yang tidak bisa dibaca aplikasi lain. PDF tidak pernah dikirim ke kami, karena tidak ada tempat untuk mengirimnya.\n\n3. Cadangan Google Drive\nNonaktif kecuali Anda mengaktifkannya. Jika diaktifkan, aplikasi masuk ke akun Google yang Anda pilih dan menyalin PDF tersimpan ke Google Drive Anda sendiri. File tersebut dikirim langsung dari ponsel ini ke Google. Anda dapat memutuskan koneksi kapan saja di Pengaturan, yang mencabut akses aplikasi ke akun Anda. Apa yang Google lakukan dengan file di Drive Anda diatur oleh kebijakan privasi Google.\n\n4. Izin\nKamera hanya digunakan saat Anda memindai dokumen. Foto hanya digunakan saat Anda memilih gambar untuk dijadikan PDF atau untuk tanda tangan. Keduanya tidak digunakan di latar belakang, dan aplikasi meminta izin saat pertama kali membutuhkannya.\n\n5. Membaca teks dari hasil pindai\nMembuat PDF hasil pindai dapat dicari menggunakan model pengenalan teks yang ada di dalam aplikasi. Gambar halaman dan teks yang dibaca darinya tidak pernah meninggalkan perangkat, dan tidak memerlukan koneksi.\n\n6. Pemeriksaan pembaruan\nSaat aplikasi dibuka, aplikasi menanyakan API publik GitHub sekali apakah ada versi baru yang diterbitkan. Permintaan ini tidak membawa akun, file, atau pengenal apa pun; GitHub melihatnya seperti kunjungan situs web biasa, sesuai pernyataan privasi GitHub. Tanpa koneksi, pemeriksaan dilewati.\n\n7. Anak-anak\nAplikasi ini tidak ditujukan untuk anak di bawah 13 tahun, dan tidak mengumpulkan data dari siapa pun di usia berapa pun.\n\n8. Perubahan\nJika kebijakan ini berubah secara signifikan, aplikasi akan menampilkannya kembali kepada Anda sebelum Anda melanjutkan.\n\n9. Kontak\nPertanyaan tentang kebijakan ini: %1$s</string>
+  <string name="app_consent_terms_text">1. Aplikasi\nPDF Tools disediakan gratis, apa adanya, untuk digunakan di perangkat Anda sendiri.\n\n2. File Anda adalah tanggung jawab Anda\nAplikasi mengubah dokumen yang Anda pilih, dan beberapa perubahan tidak bisa dibatalkan: redaksi menghapus konten secara permanen, kata sandi mengunci file, dan pemotongan membuang sebagian halaman. Simpan salinan Anda sendiri untuk apa pun yang tidak boleh hilang. Kami tidak punya salinan dan tidak bisa memulihkannya untuk Anda.\n\n3. Penggunaan yang dapat diterima\nJangan gunakan aplikasi untuk mengubah dokumen guna menipu orang lain, memalsukan tanda tangan, atau untuk hal yang melanggar hukum di tempat Anda tinggal. Menempatkan gambar tanda tangan pada dokumen bukan pernyataan tentang status hukum dokumen itu. Apakah PDF bertanda tangan mengikat seseorang bergantung pada hukum setempat dan pihak yang terlibat.\n\n4. Tanpa jaminan\nAplikasi ini tidak memiliki jaminan apa pun. Deteksi halaman, pengenalan teks, dan kompresi bersifat perkiraan, dan alat apa pun dapat mengandung kesalahan. Periksa hasilnya sebelum Anda mengandalkannya.\n\n5. Batas tanggung jawab\nSejauh diizinkan hukum, kami tidak bertanggung jawab atas kehilangan data, kehilangan keuntungan, atau kerugian tidak langsung atau konsekuensial yang timbul dari penggunaan aplikasi.\n\n6. Layanan pihak ketiga\nCadangan Google Drive bersifat opsional dan diatur oleh syarat layanan Google.\n\n7. Perubahan\nJika ketentuan ini berubah, aplikasi akan meminta Anda menyetujuinya lagi. Terus menggunakan aplikasi berarti Anda menerima versi yang ditampilkan.</string>
+
+  <string name="app_onb_get_started">Mulai</string>
+  <string name="app_onb_my_look">Ini gaya saya</string>
+  <string name="app_onb_line_welcome">Tanpa akun. Semuanya tetap di ponsel ini.</string>
+  <string name="app_onb_line_pin">Sematkan sebanyak yang Anda mau. Ubah kapan saja.</string>
+  <string name="app_onb_line_look">Pilihan bisa berubah. Ganti kapan saja di Pengaturan.</string>
+  <string name="app_onb_skip_intro">Lewati pengantar</string>
+  <string name="app_onb_note_scans">Lebih banyak pindai.\nKertas lebih sedikit.</string>
+  <string name="app_onb_note_contract">Kirim kontrak\nitu.</string>
+  <string name="app_onb_note_merge">gabungkan semuanya\njadi satu.</string>
+  <string name="app_onb_note_compress">file kecil,\nlega sekali.</string>
+  <string name="app_onb_tagline">Semua alat PDF.\nSemua di ponsel Anda.\nSemuanya gratis.</string>
+  <string name="app_onb_pin_title">Sematkan\nAlat Favorit Anda</string>
+  <string name="app_onb_pin_sub">Alat yang disematkan ada di bagian atas Beranda.</string>
+  <string name="app_onb_pin">Sematkan %1$s</string>
+  <string name="app_onb_unpin">Lepas sematan %1$s</string>
+  <string name="app_onb_look_title">Tampilan mana\nyang cocok untuk Anda?</string>
+  <string name="app_onb_look_light_chip">TERANG</string>
+  <string name="app_onb_look_light_body">Halaman cerah.\nKertas putih bersih.\nNyaman dibaca\nsiang hari.</string>
+  <string name="app_onb_look_light_name">Siang hari</string>
+  <string name="app_onb_look_light_sub">Selalu terang</string>
+  <string name="app_onb_look_auto_chip">OTOMATIS</string>
+  <string name="app_onb_look_auto_body">Mengikuti ponsel Anda.\nTerang di siang hari,\ngelap di malam hari.\nTidak perlu diatur.</string>
+  <string name="app_onb_look_auto_name">Otomatis</string>
+  <string name="app_onb_look_auto_sub">Sesuai ponsel Anda</string>
+  <string name="app_onb_look_dark_chip">GELAP</string>
+  <string name="app_onb_look_dark_body">Cahaya dibuat redup.\nNyaman untuk mata\nsaat membaca\nlarut malam.</string>
+  <string name="app_onb_look_dark_name">Tengah malam</string>
+  <string name="app_onb_look_dark_sub">Selalu gelap</string>
+</resources>

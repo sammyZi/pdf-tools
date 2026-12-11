@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">文件</string>
+  <string name="files_all_files">所有文件</string>
+  <string name="files_in_drive">在 Google Drive 中</string>
+  <string name="files_sub_drive">与 Google Drive 同步</string>
+  <string name="files_sub_phone">本机上的所有 PDF</string>
+  <string name="files_place_saved">已保存</string>
+  <string name="files_place_phone">手机</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">搜索文件…</string>
+  <string name="files_search_phone">搜索本机上的 PDF…</string>
+  <string name="files_folders">文件夹</string>
+  <string name="files_folders_n">文件夹 · %1$d</string>
+  <string name="files_outside_folder">你在文件夹之外保存的文件会显示在这里。</string>
+  <string name="files_folder_empty">此文件夹为空</string>
+  <string name="files_no_files_yet">暂无文件</string>
+  <string name="files_folder_empty_hint">将文件移动到此文件夹，或生成新的 PDF。</string>
+  <string name="files_no_files_hint">你合并、拆分、压缩或扫描的 PDF 会保存在这里，方便之后再次分享。</string>
+  <string name="files_back_to_all">返回所有文件</string>
+  <string name="files_create_folder">新建文件夹</string>
+  <string name="files_scan_document">扫描文档</string>
+  <string name="files_browse_tools">浏览工具</string>
+  <string name="files_no_match">没有与“%1$s”匹配的文件。</string>
+
+  <string name="files_filter_all">全部</string>
+  <string name="files_filter_recent">最近</string>
+  <string name="files_filter_on_phone">本机</string>
+  <string name="files_filter_drive_only">仅在 Drive 中</string>
+  <string name="files_filter_large">5 MB 以上</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">没有匹配的文件</string>
+  <string name="files_sub_empty_folder">空文件夹</string>
+  <string name="files_sub_across">共 %1$s，位于 %2$s 中 · 本机上有 %3$s</string>
+  <string name="files_sub_on_phone">%1$s · 本机上有 %2$s</string>
+  <plurals name="files_n_files">
+    <item quantity="other">%d 个文件</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="other">%d 个文件夹</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="other">%d 个 PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="other">找到 %d 个 PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="other">已选择 %d 个 PDF</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="other">已选择 %d 个文件</item>
+  </plurals>
+
+  <string name="files_more">更多</string>
+  <string name="files_edit_scan">编辑扫描件</string>
+  <string name="files_share">分享</string>
+  <string name="files_save_word">保存为 Word 文档</string>
+  <string name="files_save_jpeg">保存为 JPEG</string>
+  <string name="files_rename">重命名</string>
+  <string name="files_move_to_folder">移动到文件夹</string>
+  <string name="files_delete">删除</string>
+  <string name="files_cancel">取消</string>
+  <string name="files_ok">确定</string>
+  <string name="files_save">保存</string>
+  <string name="files_create">创建</string>
+  <string name="files_new_folder_title">新建文件夹</string>
+  <string name="files_new_folder_msg">输入此文件夹的名称</string>
+  <string name="files_folder_name">文件夹名称</string>
+  <string name="files_file_name">文件名</string>
+  <string name="files_rename_file_title">重命名文件</string>
+  <string name="files_rename_folder_title">重命名文件夹</string>
+  <string name="files_rename_quoted">重命名“%1$s”</string>
+  <string name="files_delete_file_q">删除此文件？</string>
+  <string name="files_delete_file_msg">“%1$s”将从本机删除。你已分享的副本不受影响。</string>
+  <string name="files_delete_folder_q">删除文件夹？</string>
+  <string name="files_folder_and_files">“%1$s”及其中的 %2$s</string>
+  <string name="files_delete_folder_msg">“%1$s”及其中的 %2$s 将被永久删除。</string>
+  <string name="files_delete_folder_msg_empty">“%1$s”及其中的所有文件将被永久删除。</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="other">%1$s 也在你的 Google Drive 中。</item>
+  </plurals>
+  <string name="files_delete_phone_only">仅从本机删除</string>
+  <string name="files_delete_phone_and_drive">从本机和 Drive 中删除</string>
+  <string name="files_delete_explain">仅从本机删除会保留 Drive 中的副本；之后可在“文件 → Google Drive”中重新下载。从本机和 Drive 中删除会把 Drive 中的副本移入 Drive 回收站，保留 30 天。</string>
+  <string name="files_move_file">移动文件</string>
+  <string name="files_move_root">所有文件（根目录）</string>
+  <string name="files_move_out">移出此文件夹</string>
+  <string name="files_no_folders">还没有文件夹。请先创建文件夹，再整理文件。</string>
+  <string name="files_new_folder_card">新建文件夹</string>
+  <string name="files_open_folder">打开 %1$s</string>
+
+  <string name="files_export_failed">无法转换此 PDF</string>
+  <string name="files_export_failed_hint">它可能设有密码或已损坏。</string>
+  <string name="files_saving_word">正在保存为 Word 文档…</string>
+  <string name="files_saving_jpeg">正在保存为 JPEG…</string>
+  <string name="files_saving_hint">每一页都在本机上转换。</string>
+  <string name="files_word_saved">Word 文档已保存</string>
+  <string name="files_jpegs_saved">JPEG 已保存</string>
+  <string name="files_jpeg_saved">JPEG 已保存</string>
+  <string name="files_saved_sub">%1$s · %2$s · 位于“文件”中</string>
+  <string name="files_open">打开</string>
+  <string name="files_open_word_sub">在你的 Word 或文档应用中打开</string>
+  <string name="files_open_zip_sub">一个 ZIP，每页一张 JPEG</string>
+  <string name="files_open_jpeg_sub">在你的相册或照片应用中打开</string>
+  <string name="files_save_device">保存到设备</string>
+  <string name="files_save_device_sub">选择一个文件夹，例如“下载”</string>
+  <string name="files_saved_to">已保存到 %1$s</string>
+  <string name="files_save_drive">保存到 Google Drive</string>
+  <string name="files_save_drive_sub">PDF Tools 文件夹 · %1$s</string>
+  <string name="files_save_drive_off">请先在设置中开启 Drive 同步</string>
+  <string name="files_uploaded_drive">已上传到 Drive 中的 PDF Tools</string>
+  <string name="files_share_sub">发送给应用或联系人</string>
+  <string name="files_something_wrong">出错了。</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Google Drive 同步已关闭</string>
+  <string name="files_drive_off_hint">开启后，本机与你自己的 Google Drive 中的 PDF 和文件夹会保持一致。</string>
+  <string name="files_turn_on_settings">在设置中开启</string>
+  <string name="files_cancel_selection">取消选择</string>
+  <string name="files_to_download">待下载 %1$s</string>
+  <string name="files_to_download_some">待下载 %1$s · %2$d 个已在本机</string>
+  <string name="files_already_on_phone">已在本机上</string>
+  <string name="files_download">下载</string>
+  <string name="files_downloading">下载中…</string>
+  <string name="files_downloading_n">正在下载 %1$d / %2$d…</string>
+  <string name="files_syncing">同步中…</string>
+  <string name="files_sync_now">立即同步</string>
+  <string name="files_deselect">取消选择</string>
+  <string name="files_select_all">全选</string>
+  <string name="files_none_here">这里没有 %1$s 文件。</string>
+  <string name="files_drive_no_match">Drive 中没有与“%1$s”匹配的文件。</string>
+  <string name="files_drive_folder_empty">此文件夹在 Drive 中还没有 PDF。</string>
+  <string name="files_drive_empty">你的 Drive 文件夹中还没有 PDF。</string>
+  <string name="files_download_all">全部下载</string>
+  <string name="files_renamed_in_drive">已在 Drive 和本机上重命名。</string>
+  <string name="files_delete_drive_folder_msg">“%1$s”及其中的 %2$s 将移入 Drive 回收站保留 30 天，并从本机删除。</string>
+  <string name="files_hint_selecting">点按文件即可添加或移除。</string>
+  <string name="files_hint_hold">长按文件可选择多个。</string>
+
+  <string name="files_getting_from_drive">正在从 Drive 获取“%1$s”…</string>
+  <string name="files_back">返回</string>
+  <string name="files_close">关闭</string>
+  <string name="files_select_pdfs">选择 PDF</string>
+  <string name="files_select_pdf">选择一个 PDF</string>
+  <string name="files_search_in_app">在应用文件中搜索</string>
+  <string name="files_pick_sub_drive">Google Drive · PDF Tools 文件夹</string>
+  <string name="files_pick_sub_app">应用文件 · 已保存的文档</string>
+  <string name="files_this_phone">本机</string>
+  <string name="files_search_drive_pdfs">搜索 Drive 中的 PDF…</string>
+  <string name="files_search_saved_pdfs">搜索已保存的 PDF…</string>
+  <string name="files_browse_storage">浏览手机存储</string>
+  <string name="files_browse_storage_sub">下载、文档和其他文件夹</string>
+  <string name="files_in_root">根目录中的文件</string>
+  <string name="files_all_saved_pdfs">所有已保存的 PDF</string>
+  <string name="files_deselect_all">取消全选</string>
+  <string name="files_no_matching_pdfs">没有匹配的 PDF</string>
+  <string name="files_no_saved_pdfs">未找到已保存的 PDF</string>
+  <string name="files_pdfs_none_match">没有找到与“%1$s”匹配的 PDF 文件。</string>
+  <string name="files_pdfs_will_appear_folder">保存或移动到此文件夹的 PDF 会显示在这里。</string>
+  <string name="files_pdfs_will_appear_drive">Google Drive 中 PDF Tools 文件夹里的 PDF 会显示在这里。</string>
+  <string name="files_pdfs_will_appear">从你的工具保存的 PDF 会显示在这里。</string>
+  <string name="files_none_selected">未选择</string>
+  <string name="files_clear_all">全部清除</string>
+  <string name="files_add_n">添加 (%1$d)</string>
+
+  <string name="files_phone_title">查看本机上的每一个 PDF</string>
+  <string name="files_phone_legacy">从手机文件中选择 PDF，它会直接在这里打开。</string>
+  <string name="files_phone_allow_hint">允许一次访问文件后，本机上的每个 PDF（下载、WhatsApp、文档等）都会显示在这里，并可搜索。内容不会离开你的手机。</string>
+  <string name="files_browse_pdf">浏览 PDF</string>
+  <string name="files_allow_access">允许访问</string>
+  <string name="files_looking">正在查找 PDF…</string>
+  <string name="files_phone_none">本机上未找到 PDF。</string>
+  <string name="files_phone_no_match">没有与“%1$s”匹配的 PDF。</string>
+  <string name="files_scanning">扫描中…</string>
+  <string name="files_rescan">重新扫描</string>
+  <string name="files_showing_newest">显示最新的 %1$d / %2$d 个。搜索可缩小范围。</string>
+
+  <string name="files_cant_save_there">无法保存到该位置。请选择其他文件夹。</string>
+  <string name="files_your_folder">你的文件夹</string>
+
+  <string name="files_err_signin_expired">Google 登录已过期。请在设置中关闭再重新开启同步。</string>
+  <string name="files_err_rate_limit">Google Drive 目前正在限制请求。同步稍后会再次尝试。</string>
+  <string name="files_err_drive">Google Drive 出现问题（错误 %1$d）。同步稍后会再次尝试。</string>
+  <string name="files_err_offline">无法连接 Google Drive。请检查网络；打开“文件”或保存文件时会再次尝试同步。</string>
+  <string name="files_err_sync_off">Google Drive 同步已关闭。</string>
+  <string name="files_err_bad_folder_name">该名称不能用作文件夹名。</string>
+  <string name="files_err_folder_exists">已存在名为“%1$s”的文件夹。</string>
+  <string name="files_err_folder_gone">此文件夹已不在 Drive 中。</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="other">Google Drive 中缺少 %d 个 PDF，因此它们保留在本机上。请从 Drive 回收站恢复，或在此删除以完成同步。</item>
+  </plurals>
+
+  <string name="files_signin_failed">Google 登录失败。</string>
+  <string name="files_signin_cancelled">已取消 Google 登录。</string>
+  <string name="files_no_account">未选择账户。</string>
+  <string name="files_needs_consent">%1$s 的 Google Drive 访问权限需要重新授权。</string>
+  <string name="files_signin_not_setup">此应用版本未设置 Google 登录。请在 Google Cloud 中添加使用此包名和签名 SHA-1 的 Android OAuth 客户端。</string>
+</resources>

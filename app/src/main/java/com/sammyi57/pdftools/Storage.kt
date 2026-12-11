@@ -301,10 +301,10 @@ suspend fun saveToDevice(f: Saved): String {
   val cr = appContext.contentResolver
   val parent = DocumentsContract.buildDocumentUriUsingTree(tree, DocumentsContract.getTreeDocumentId(tree))
   withContext(Dispatchers.IO) {
-    val doc = DocumentsContract.createDocument(cr, parent, mimeOf(f.name), f.name) ?: error("Couldn't save there. Pick another folder.")
+    val doc = DocumentsContract.createDocument(cr, parent, mimeOf(f.name), f.name) ?: error(str(R.string.files_cant_save_there))
     cr.openOutputStream(doc)?.use { out -> File(f.path).inputStream().use { it.copyTo(out) } }
   }
-  return Uri.decode(tree.toString()).split('/', ':').lastOrNull { it.isNotEmpty() } ?: "your folder" // …/tree/primary:Download -> Download
+  return Uri.decode(tree.toString()).split('/', ':').lastOrNull { it.isNotEmpty() } ?: str(R.string.files_your_folder) // …/tree/primary:Download -> Download
 }
 
 /** Save as Word doc / Save as JPEG: converted, then moved in next to the PDF (not synced: Drive sync is PDFs only). */

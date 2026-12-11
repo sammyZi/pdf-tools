@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">변경 사항을 저장할까요?</string>
+  <string name="scan_save_scan_title">이 스캔을 저장할까요?</string>
+  <string name="scan_edited_after_save">PDF를 저장한 뒤에 이 스캔을 수정했어요.</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="other">페이지 %d장이 아직 PDF로 저장되지 않았어요.</item>
+  </plurals>
+  <string name="scan_update_pdf">PDF 업데이트</string>
+  <string name="scan_save_pdf">PDF 저장</string>
+  <string name="scan_keep_draft">임시 저장으로 두기</string>
+  <string name="scan_discard_changes">변경 사항 버리기</string>
+  <string name="scan_discard_scan">스캔 버리기</string>
+  <string name="scan_drafts_note">임시 저장본은 앱을 닫아도 스캔 → 최근 스캔에 남아 있어요.</string>
+  <string name="scan_continue_title">저장하지 않은 스캔을 계속할까요?</string>
+  <plurals name="scan_pages">
+    <item quantity="other">페이지 %d장</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">계속 편집</string>
+  <string name="scan_start_new">새 스캔 시작</string>
+  <string name="scan_discard_its_changes">변경 사항 버리기</string>
+  <string name="scan_discard_it">버리기</string>
+  <string name="scan_save_failed_title">PDF를 저장할 수 없어요</string>
+  <string name="scan_ok">확인</string>
+  <string name="scan_error_generic">문제가 발생했어요.</string>
+  <string name="scan_error_no_pages">PDF를 만들려면 페이지가 한 장 이상 필요해요.</string>
+  <string name="scan_default_name">스캔 %1$s</string>
+
+  <string name="scan_kind_whiteboard">화이트보드</string>
+  <string name="scan_kind_book">책</string>
+  <string name="scan_kind_document">문서</string>
+  <string name="scan_kind_id_card">신분증</string>
+  <string name="scan_kind_business_card">명함</string>
+
+  <string name="scan_status_whiteboard">화이트보드 전체가 화면에 들어오게 맞추세요</string>
+  <string name="scan_status_capturing">촬영 중…</string>
+  <string name="scan_status_id_back">카드를 뒤집어 뒷면을 촬영하세요</string>
+  <string name="scan_status_id_front">카드 앞면을 촬영하세요</string>
+  <string name="scan_status_manual">페이지를 맞추고 셔터를 누르세요</string>
+  <string name="scan_status_steady_capturing">촬영 중… 움직이지 마세요</string>
+  <string name="scan_status_not_found">문서를 찾지 못했어요. 직접 촬영하세요.</string>
+  <string name="scan_status_hold_steady">카메라를 고정하세요</string>
+  <string name="scan_status_looking">문서를 찾는 중</string>
+
+  <string name="scan_close">닫기</string>
+  <string name="scan_retake_page">페이지 다시 찍기</string>
+  <string name="scan_recent_scans">최근 스캔</string>
+  <string name="scan_flash_off">플래시 끔</string>
+  <string name="scan_flash_auto">플래시 자동</string>
+  <string name="scan_flash_on">플래시 켬</string>
+  <string name="scan_no_front_flash">전면 카메라에는 플래시가 없어요</string>
+  <string name="scan_switch_back">후면 카메라로 전환</string>
+  <string name="scan_switch_front">전면 카메라로 전환</string>
+  <string name="scan_auto_off_action">자동 촬영 끄기</string>
+  <string name="scan_auto_on_action">자동 촬영 켜기</string>
+  <string name="scan_auto">자동</string>
+  <string name="scan_manual">수동</string>
+  <string name="scan_camera_access">문서를 스캔하려면 카메라 접근을 허용하세요.</string>
+  <string name="scan_open_settings">설정 열기</string>
+  <string name="scan_allow_camera">카메라 허용</string>
+  <string name="scan_front_captured">앞면 촬영 완료</string>
+  <string name="scan_capture_back">이제 뒷면을 촬영하세요</string>
+  <string name="scan_retake">다시 찍기</string>
+  <string name="scan_open">열기</string>
+  <string name="scan_share">공유</string>
+  <string name="scan_import_gallery">갤러리에서 가져오기</string>
+  <string name="scan_capture">촬영</string>
+  <plurals name="scan_review_pages">
+    <item quantity="other">페이지 %d장 검토</item>
+  </plurals>
+
+  <string name="scan_recent_empty">만든 스캔이 여기에 표시되어 나중에 다시 편집할 수 있어요.</string>
+  <string name="scan_state_draft">임시 저장</string>
+  <string name="scan_state_unsaved">저장되지 않은 변경</string>
+  <string name="scan_state_saved">저장됨</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">PDF 열기</string>
+  <string name="scan_delete_scan">스캔 삭제</string>
+  <string name="scan_delete_scan_title">이 스캔을 삭제할까요?</string>
+  <string name="scan_delete_scan_msg">사진과 편집 내용이 삭제돼요. 이미 저장한 PDF는 파일에 그대로 남아요.</string>
+  <string name="scan_delete">삭제</string>
+
+  <string name="scan_cancel_selection">선택 취소</string>
+  <string name="scan_selected">%d개 선택됨</string>
+  <string name="scan_select_all">모두 선택</string>
+  <string name="scan_back">뒤로</string>
+  <string name="scan_rename">이름 바꾸기</string>
+  <string name="scan_rename_title">스캔 이름 바꾸기</string>
+  <string name="scan_add_pages">페이지 추가</string>
+  <string name="scan_page_size">페이지 크기</string>
+  <string name="scan_apply_all">모든 페이지에 적용</string>
+  <string name="scan_applied_all">모든 페이지에 적용했어요</string>
+  <string name="scan_done">완료</string>
+  <string name="scan_cancel">취소</string>
+  <string name="scan_reset">초기화</string>
+
+  <string name="scan_tool_add">추가</string>
+  <string name="scan_tool_crop">자르기</string>
+  <string name="scan_tool_rotate">회전</string>
+  <string name="scan_tool_filters">필터</string>
+  <string name="scan_tool_adjust">조정</string>
+  <string name="scan_tool_cleanup">정리</string>
+  <string name="scan_tool_markup">마크업</string>
+  <string name="scan_tool_resize">크기 조정</string>
+  <string name="scan_tool_reorder">순서</string>
+  <string name="scan_tool_delete">삭제</string>
+
+  <string name="scan_reorder_title">페이지 순서 바꾸기</string>
+  <string name="scan_reorder_hint">페이지를 길게 누른 다음 원하는 위치로 끌어다 놓으세요.</string>
+  <string name="scan_delete_page_title">이 페이지를 삭제할까요?</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="other">페이지 %d장을 삭제할까요?</item>
+  </plurals>
+  <string name="scan_delete_page_msg">스캔에서 이 페이지가 제거돼요. 되돌릴 수 없어요.</string>
+  <string name="scan_reset_page_title">이 페이지를 초기화할까요?</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="other">페이지 %d장을 초기화할까요?</item>
+  </plurals>
+  <string name="scan_reset_msg">자르기는 감지된 가장자리로 돌아가고, 회전, 필터, 밝기, 대비, 정리, 마크업은 지워져요.</string>
+
+  <string name="scan_filter_original">원본 색상</string>
+  <string name="scan_filter_auto">자동 색상</string>
+  <string name="scan_filter_light">밝은 글씨</string>
+  <string name="scan_filter_gray">회색조</string>
+  <string name="scan_filter_whiteboard">화이트보드</string>
+  <string name="scan_brightness">밝기</string>
+  <string name="scan_contrast">대비</string>
+
+  <string name="scan_size_fit">원본 크기</string>
+  <string name="scan_size_a4_portrait">A4 세로</string>
+  <string name="scan_size_a4_landscape">A4 가로</string>
+  <string name="scan_size_a5_portrait">A5 세로</string>
+  <string name="scan_size_a5_landscape">A5 가로</string>
+  <string name="scan_size_letter_portrait">Letter 세로</string>
+  <string name="scan_size_letter_landscape">Letter 가로</string>
+  <string name="scan_size_legal_portrait">Legal 세로</string>
+  <string name="scan_size_legal_landscape">Legal 가로</string>
+
+  <string name="scan_side_front">앞면</string>
+  <string name="scan_side_back">뒷면</string>
+  <string name="scan_auto_detect">자동 감지</string>
+  <string name="scan_no_crop">자르지 않음</string>
+
+  <string name="scan_brush">브러시</string>
+  <string name="scan_area">영역</string>
+  <string name="scan_pen">펜</string>
+  <string name="scan_rectangle">사각형</string>
+  <string name="scan_ellipse">타원</string>
+  <string name="scan_undo">실행 취소</string>
+  <string name="scan_clear">지우기</string>
+  <string name="scan_pen_size">굵기 %d</string>
+  <string name="scan_paper_color">종이 색</string>
+  <string name="scan_swatch_auto">자동</string>
+  <string name="scan_choose_color">색 고르기</string>
+  <string name="scan_pick_color">페이지에서 색 고르기</string>
+  <string name="scan_hint_sampling">페이지를 탭하면 그 색을 사용해요.</string>
+  <string name="scan_hint_cleanup">얼룩, 손가락 자국, 표시를 덧칠하세요. 자동은 종이 색을 사용해요.</string>
+</resources>

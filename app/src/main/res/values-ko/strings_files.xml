@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">파일</string>
+  <string name="files_all_files">모든 파일</string>
+  <string name="files_in_drive">Google Drive에 있음</string>
+  <string name="files_sub_drive">Google Drive와 동기화됨</string>
+  <string name="files_sub_phone">이 휴대폰의 모든 PDF</string>
+  <string name="files_place_saved">저장됨</string>
+  <string name="files_place_phone">휴대폰</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">파일 검색…</string>
+  <string name="files_search_phone">이 휴대폰의 PDF 검색…</string>
+  <string name="files_folders">폴더</string>
+  <string name="files_folders_n">폴더 · %1$d</string>
+  <string name="files_outside_folder">폴더 밖에 저장한 파일이 여기에 표시돼요.</string>
+  <string name="files_folder_empty">이 폴더는 비어 있어요</string>
+  <string name="files_no_files_yet">아직 파일이 없어요</string>
+  <string name="files_folder_empty_hint">이 폴더로 파일을 옮기거나 새 PDF를 만드세요.</string>
+  <string name="files_no_files_hint">병합, 분할, 압축 또는 스캔한 PDF가 여기에 저장되어 나중에 다시 공유할 수 있어요.</string>
+  <string name="files_back_to_all">모든 파일로 돌아가기</string>
+  <string name="files_create_folder">폴더 만들기</string>
+  <string name="files_scan_document">문서 스캔</string>
+  <string name="files_browse_tools">도구 둘러보기</string>
+  <string name="files_no_match">\"%1$s\"에 맞는 파일이 없어요.</string>
+
+  <string name="files_filter_all">전체</string>
+  <string name="files_filter_recent">최근</string>
+  <string name="files_filter_on_phone">이 휴대폰</string>
+  <string name="files_filter_drive_only">Drive에만</string>
+  <string name="files_filter_large">5MB 이상</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">일치하는 파일이 없어요</string>
+  <string name="files_sub_empty_folder">빈 폴더</string>
+  <string name="files_sub_across">%1$s(%2$s 안) · 휴대폰에 %3$s</string>
+  <string name="files_sub_on_phone">%1$s · 휴대폰에 %2$s</string>
+  <plurals name="files_n_files">
+    <item quantity="other">파일 %d개</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="other">폴더 %d개</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="other">PDF %d개</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="other">PDF %d개 찾음</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="other">PDF %d개 선택됨</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="other">파일 %d개 선택됨</item>
+  </plurals>
+
+  <string name="files_more">더보기</string>
+  <string name="files_edit_scan">스캔 편집</string>
+  <string name="files_share">공유</string>
+  <string name="files_save_word">Word 문서로 저장</string>
+  <string name="files_save_jpeg">JPEG로 저장</string>
+  <string name="files_rename">이름 바꾸기</string>
+  <string name="files_move_to_folder">폴더로 이동</string>
+  <string name="files_delete">삭제</string>
+  <string name="files_cancel">취소</string>
+  <string name="files_ok">확인</string>
+  <string name="files_save">저장</string>
+  <string name="files_create">만들기</string>
+  <string name="files_new_folder_title">새 폴더</string>
+  <string name="files_new_folder_msg">이 폴더의 이름을 입력하세요</string>
+  <string name="files_folder_name">폴더 이름</string>
+  <string name="files_file_name">파일 이름</string>
+  <string name="files_rename_file_title">파일 이름 바꾸기</string>
+  <string name="files_rename_folder_title">폴더 이름 바꾸기</string>
+  <string name="files_rename_quoted">\"%1$s\" 이름 바꾸기</string>
+  <string name="files_delete_file_q">이 파일을 삭제할까요?</string>
+  <string name="files_delete_file_msg">\"%1$s\"이(가) 이 휴대폰에서 삭제돼요. 이미 공유한 사본에는 영향이 없어요.</string>
+  <string name="files_delete_folder_q">폴더를 삭제할까요?</string>
+  <string name="files_folder_and_files">\"%1$s\" 및 그 안의 %2$s</string>
+  <string name="files_delete_folder_msg">\"%1$s\" 및 그 안의 %2$s이(가) 영구적으로 삭제돼요.</string>
+  <string name="files_delete_folder_msg_empty">\"%1$s\" 및 그 안의 모든 파일이 영구적으로 삭제돼요.</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="other">%1$s도 Google Drive에 있어요.</item>
+  </plurals>
+  <string name="files_delete_phone_only">이 휴대폰에서만 삭제</string>
+  <string name="files_delete_phone_and_drive">휴대폰과 Drive에서 삭제</string>
+  <string name="files_delete_explain">휴대폰에서만 삭제하면 Drive 사본은 남아요. 나중에 파일 → Google Drive에서 다시 다운로드할 수 있어요. 휴대폰과 Drive에서 삭제하면 Drive 사본이 30일 동안 Drive 휴지통에 보관돼요.</string>
+  <string name="files_move_file">파일 이동</string>
+  <string name="files_move_root">모든 파일(루트)</string>
+  <string name="files_move_out">이 폴더에서 빼기</string>
+  <string name="files_no_folders">아직 폴더가 없어요. 파일을 정리하려면 먼저 폴더를 만드세요.</string>
+  <string name="files_new_folder_card">새 폴더</string>
+  <string name="files_open_folder">%1$s 열기</string>
+
+  <string name="files_export_failed">이 PDF를 변환할 수 없어요</string>
+  <string name="files_export_failed_hint">암호가 걸려 있거나 손상되었을 수 있어요.</string>
+  <string name="files_saving_word">Word 문서로 저장하는 중…</string>
+  <string name="files_saving_jpeg">JPEG로 저장하는 중…</string>
+  <string name="files_saving_hint">모든 페이지를 이 휴대폰에서 변환하고 있어요.</string>
+  <string name="files_word_saved">Word 문서를 저장했어요</string>
+  <string name="files_jpegs_saved">JPEG 파일을 저장했어요</string>
+  <string name="files_jpeg_saved">JPEG를 저장했어요</string>
+  <string name="files_saved_sub">%1$s · %2$s · 파일에 있음</string>
+  <string name="files_open">열기</string>
+  <string name="files_open_word_sub">Word나 문서 앱에서</string>
+  <string name="files_open_zip_sub">페이지마다 JPEG 한 장씩 든 ZIP</string>
+  <string name="files_open_jpeg_sub">갤러리나 사진 앱에서</string>
+  <string name="files_save_device">기기에 저장</string>
+  <string name="files_save_device_sub">다운로드 같은 폴더 선택</string>
+  <string name="files_saved_to">%1$s에 저장했어요</string>
+  <string name="files_save_drive">Google Drive에 저장</string>
+  <string name="files_save_drive_sub">PDF Tools 폴더 · %1$s</string>
+  <string name="files_save_drive_off">먼저 설정에서 Drive 동기화를 켜세요</string>
+  <string name="files_uploaded_drive">Drive의 PDF Tools에 업로드했어요</string>
+  <string name="files_share_sub">앱이나 연락처로 보내기</string>
+  <string name="files_something_wrong">문제가 발생했어요.</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Google Drive 동기화가 꺼져 있어요</string>
+  <string name="files_drive_off_hint">켜면 이 휴대폰과 본인의 Google Drive에서 PDF와 폴더를 같은 상태로 유지해요.</string>
+  <string name="files_turn_on_settings">설정에서 켜기</string>
+  <string name="files_cancel_selection">선택 취소</string>
+  <string name="files_to_download">다운로드할 %1$s</string>
+  <string name="files_to_download_some">다운로드할 %1$s · 이미 있는 %2$d개</string>
+  <string name="files_already_on_phone">이 휴대폰에 이미 있어요</string>
+  <string name="files_download">다운로드</string>
+  <string name="files_downloading">다운로드 중…</string>
+  <string name="files_downloading_n">%2$d개 중 %1$d개 다운로드 중…</string>
+  <string name="files_syncing">동기화 중…</string>
+  <string name="files_sync_now">지금 동기화</string>
+  <string name="files_deselect">선택 해제</string>
+  <string name="files_select_all">모두 선택</string>
+  <string name="files_none_here">여기에는 %1$s 파일이 없어요.</string>
+  <string name="files_drive_no_match">\"%1$s\"에 맞는 Drive 파일이 없어요.</string>
+  <string name="files_drive_folder_empty">이 폴더에는 아직 Drive의 PDF가 없어요.</string>
+  <string name="files_drive_empty">Drive 폴더에 아직 PDF가 없어요.</string>
+  <string name="files_download_all">모두 다운로드</string>
+  <string name="files_renamed_in_drive">Drive와 이 휴대폰에서 이름을 바꿨어요.</string>
+  <string name="files_delete_drive_folder_msg">\"%1$s\" 및 그 안의 %2$s은(는) 30일 동안 Drive 휴지통에 보관되고, 이 휴대폰에서는 삭제돼요.</string>
+  <string name="files_hint_selecting">파일을 탭해서 추가하거나 제거하세요.</string>
+  <string name="files_hint_hold">파일을 길게 눌러 여러 개를 고르세요.</string>
+
+  <string name="files_getting_from_drive">Drive에서 “%1$s” 가져오는 중…</string>
+  <string name="files_back">뒤로</string>
+  <string name="files_close">닫기</string>
+  <string name="files_select_pdfs">PDF 선택</string>
+  <string name="files_select_pdf">PDF 하나 선택</string>
+  <string name="files_search_in_app">앱 파일에서 검색</string>
+  <string name="files_pick_sub_drive">Google Drive · PDF Tools 폴더</string>
+  <string name="files_pick_sub_app">앱 파일 · 저장된 문서</string>
+  <string name="files_this_phone">이 휴대폰</string>
+  <string name="files_search_drive_pdfs">Drive의 PDF 검색…</string>
+  <string name="files_search_saved_pdfs">저장된 PDF 검색…</string>
+  <string name="files_browse_storage">휴대폰 저장 공간 둘러보기</string>
+  <string name="files_browse_storage_sub">다운로드, 문서 및 기타 폴더</string>
+  <string name="files_in_root">루트의 파일</string>
+  <string name="files_all_saved_pdfs">저장된 모든 PDF</string>
+  <string name="files_deselect_all">모두 선택 해제</string>
+  <string name="files_no_matching_pdfs">일치하는 PDF가 없어요</string>
+  <string name="files_no_saved_pdfs">저장된 PDF를 찾을 수 없어요</string>
+  <string name="files_pdfs_none_match">\"%1$s\"에 맞는 PDF 파일이 없어요.</string>
+  <string name="files_pdfs_will_appear_folder">이 폴더에 저장하거나 옮긴 PDF가 여기에 표시돼요.</string>
+  <string name="files_pdfs_will_appear_drive">Google Drive의 PDF Tools 폴더에 있는 PDF가 여기에 표시돼요.</string>
+  <string name="files_pdfs_will_appear">도구에서 저장한 PDF가 여기에 표시돼요.</string>
+  <string name="files_none_selected">선택한 항목 없음</string>
+  <string name="files_clear_all">모두 지우기</string>
+  <string name="files_add_n">추가 (%1$d)</string>
+
+  <string name="files_phone_title">이 휴대폰의 모든 PDF를 확인하세요</string>
+  <string name="files_phone_legacy">휴대폰 파일에서 PDF를 고르면 여기서 바로 열려요.</string>
+  <string name="files_phone_allow_hint">파일 접근을 한 번 허용하면 이 휴대폰의 모든 PDF(다운로드, WhatsApp, 문서 등)가 여기에 표시되고 검색할 수 있어요. 아무것도 휴대폰 밖으로 나가지 않아요.</string>
+  <string name="files_browse_pdf">PDF 찾아보기</string>
+  <string name="files_allow_access">접근 허용</string>
+  <string name="files_looking">PDF를 찾는 중…</string>
+  <string name="files_phone_none">이 휴대폰에서 PDF를 찾을 수 없어요.</string>
+  <string name="files_phone_no_match">\"%1$s\"에 맞는 PDF가 없어요.</string>
+  <string name="files_scanning">검색 중…</string>
+  <string name="files_rescan">다시 검색</string>
+  <string name="files_showing_newest">%2$d개 중 최신 %1$d개를 표시하고 있어요. 검색해서 범위를 좁히세요.</string>
+
+  <string name="files_cant_save_there">그곳에는 저장할 수 없어요. 다른 폴더를 고르세요.</string>
+  <string name="files_your_folder">내 폴더</string>
+
+  <string name="files_err_signin_expired">Google 로그인이 만료되었어요. 설정에서 동기화를 껐다가 다시 켜세요.</string>
+  <string name="files_err_rate_limit">Google Drive 요청이 일시적으로 제한되었어요. 동기화는 나중에 다시 시도해요.</string>
+  <string name="files_err_drive">Google Drive에 문제가 생겼어요(오류 %1$d). 동기화는 나중에 다시 시도해요.</string>
+  <string name="files_err_offline">Google Drive에 연결할 수 없어요. 인터넷 연결을 확인하세요. 파일을 열거나 저장하면 동기화를 다시 시도해요.</string>
+  <string name="files_err_sync_off">Google Drive 동기화가 꺼져 있어요.</string>
+  <string name="files_err_bad_folder_name">이 이름은 폴더 이름으로 쓸 수 없어요.</string>
+  <string name="files_err_folder_exists">\"%1$s\" 폴더가 이미 있어요.</string>
+  <string name="files_err_folder_gone">이 폴더는 더 이상 Drive에 없어요.</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="other">PDF %d개가 Google Drive에 없어서 이 휴대폰에 남겨 두었어요. Drive 휴지통에서 복원하거나 여기서 삭제하면 동기화가 끝나요.</item>
+  </plurals>
+
+  <string name="files_signin_failed">Google 로그인에 실패했어요.</string>
+  <string name="files_signin_cancelled">Google 로그인이 취소되었어요.</string>
+  <string name="files_no_account">계정을 선택하지 않았어요.</string>
+  <string name="files_needs_consent">%1$s의 Google Drive 접근을 다시 허용해야 해요.</string>
+  <string name="files_signin_not_setup">이 앱 빌드에는 Google 로그인이 설정되어 있지 않아요. 이 패키지 이름과 서명 SHA-1로 Google Cloud에 Android OAuth 클라이언트를 추가하세요.</string>
+</resources>

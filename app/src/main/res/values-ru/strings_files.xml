@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">Файлы</string>
+  <string name="files_all_files">Все файлы</string>
+  <string name="files_in_drive">В Google Drive</string>
+  <string name="files_sub_drive">Синхронизировано с Google Drive</string>
+  <string name="files_sub_phone">Все PDF на этом телефоне</string>
+  <string name="files_place_saved">Сохранённые</string>
+  <string name="files_place_phone">Телефон</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">Поиск файлов…</string>
+  <string name="files_search_phone">Поиск PDF на этом телефоне…</string>
+  <string name="files_folders">Папки</string>
+  <string name="files_folders_n">Папки · %1$d</string>
+  <string name="files_outside_folder">Файлы, сохранённые вне папки, появятся здесь.</string>
+  <string name="files_folder_empty">Эта папка пуста</string>
+  <string name="files_no_files_yet">Файлов пока нет</string>
+  <string name="files_folder_empty_hint">Переместите файлы в эту папку или создайте новые PDF.</string>
+  <string name="files_no_files_hint">PDF, которые вы объединяете, разделяете, сжимаете или сканируете, сохраняются здесь, чтобы ими можно было поделиться позже.</string>
+  <string name="files_back_to_all">Назад ко всем файлам</string>
+  <string name="files_create_folder">Создать папку</string>
+  <string name="files_scan_document">Сканировать документ</string>
+  <string name="files_browse_tools">Смотреть инструменты</string>
+  <string name="files_no_match">Нет файлов по запросу «%1$s».</string>
+
+  <string name="files_filter_all">Все</string>
+  <string name="files_filter_recent">Недавние</string>
+  <string name="files_filter_on_phone">На телефоне</string>
+  <string name="files_filter_drive_only">Только в Drive</string>
+  <string name="files_filter_large">от 5 МБ</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">Нет подходящих файлов</string>
+  <string name="files_sub_empty_folder">Пустая папка</string>
+  <string name="files_sub_across">%1$s в %2$s · %3$s на телефоне</string>
+  <string name="files_sub_on_phone">%1$s · %2$s на телефоне</string>
+  <plurals name="files_n_files">
+    <item quantity="one">%d файл</item>
+    <item quantity="few">%d файла</item>
+    <item quantity="many">%d файлов</item>
+    <item quantity="other">%d файла</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="one">%d папка</item>
+    <item quantity="few">%d папки</item>
+    <item quantity="many">%d папок</item>
+    <item quantity="other">%d папки</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="one">%d PDF</item>
+    <item quantity="few">%d PDF</item>
+    <item quantity="many">%d PDF</item>
+    <item quantity="other">%d PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="one">Найден %d PDF</item>
+    <item quantity="few">Найдено %d PDF</item>
+    <item quantity="many">Найдено %d PDF</item>
+    <item quantity="other">Найдено %d PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="one">Выбран %d PDF</item>
+    <item quantity="few">Выбрано %d PDF</item>
+    <item quantity="many">Выбрано %d PDF</item>
+    <item quantity="other">Выбрано %d PDF</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="one">Выбран %d файл</item>
+    <item quantity="few">Выбрано %d файла</item>
+    <item quantity="many">Выбрано %d файлов</item>
+    <item quantity="other">Выбрано %d файла</item>
+  </plurals>
+
+  <string name="files_more">Ещё</string>
+  <string name="files_edit_scan">Редактировать скан</string>
+  <string name="files_share">Поделиться</string>
+  <string name="files_save_word">Сохранить как документ Word</string>
+  <string name="files_save_jpeg">Сохранить как JPEG</string>
+  <string name="files_rename">Переименовать</string>
+  <string name="files_move_to_folder">Переместить в папку</string>
+  <string name="files_delete">Удалить</string>
+  <string name="files_cancel">Отмена</string>
+  <string name="files_ok">OK</string>
+  <string name="files_save">Сохранить</string>
+  <string name="files_create">Создать</string>
+  <string name="files_new_folder_title">Новая папка</string>
+  <string name="files_new_folder_msg">Введите название папки</string>
+  <string name="files_folder_name">Название папки</string>
+  <string name="files_file_name">Имя файла</string>
+  <string name="files_rename_file_title">Переименовать файл</string>
+  <string name="files_rename_folder_title">Переименовать папку</string>
+  <string name="files_rename_quoted">Переименовать «%1$s»</string>
+  <string name="files_delete_file_q">Удалить этот файл?</string>
+  <string name="files_delete_file_msg">«%1$s» будет удалён с этого телефона. Копии, которыми вы уже поделились, не затрагиваются.</string>
+  <string name="files_delete_folder_q">Удалить папку?</string>
+  <string name="files_folder_and_files">«%1$s» и %2$s внутри</string>
+  <string name="files_delete_folder_msg">«%1$s» и %2$s внутри будут удалены безвозвратно.</string>
+  <string name="files_delete_folder_msg_empty">«%1$s» и все файлы внутри будут удалены безвозвратно.</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="one">%1$s есть также в Google Drive.</item>
+    <item quantity="few">%1$s есть также в Google Drive.</item>
+    <item quantity="many">%1$s есть также в Google Drive.</item>
+    <item quantity="other">%1$s есть также в Google Drive.</item>
+  </plurals>
+  <string name="files_delete_phone_only">Удалить только с телефона</string>
+  <string name="files_delete_phone_and_drive">Удалить с телефона и из Drive</string>
+  <string name="files_delete_explain">При удалении только с телефона копия остаётся в Drive; её можно скачать снова в разделе «Файлы» → Google Drive. При удалении с телефона и из Drive копия в Drive переносится в корзину Drive на 30 дней.</string>
+  <string name="files_move_file">Переместить файл</string>
+  <string name="files_move_root">Все файлы (корень)</string>
+  <string name="files_move_out">Переместить из этой папки</string>
+  <string name="files_no_folders">Папок пока нет. Сначала создайте папку, чтобы упорядочить файлы.</string>
+  <string name="files_new_folder_card">Новая папка</string>
+  <string name="files_open_folder">Открыть %1$s</string>
+
+  <string name="files_export_failed">Не удалось преобразовать этот PDF</string>
+  <string name="files_export_failed_hint">Возможно, он защищён паролем или повреждён.</string>
+  <string name="files_saving_word">Сохранение как документ Word…</string>
+  <string name="files_saving_jpeg">Сохранение как JPEG…</string>
+  <string name="files_saving_hint">Каждая страница преобразуется на этом телефоне.</string>
+  <string name="files_word_saved">Документ Word сохранён</string>
+  <string name="files_jpegs_saved">JPEG сохранены</string>
+  <string name="files_jpeg_saved">JPEG сохранён</string>
+  <string name="files_saved_sub">%1$s · %2$s · в разделе «Файлы»</string>
+  <string name="files_open">Открыть</string>
+  <string name="files_open_word_sub">В приложении Word или документов</string>
+  <string name="files_open_zip_sub">ZIP-архив с одним JPEG на страницу</string>
+  <string name="files_open_jpeg_sub">В галерее или приложении для фото</string>
+  <string name="files_save_device">Сохранить на устройство</string>
+  <string name="files_save_device_sub">Выберите папку, например «Загрузки»</string>
+  <string name="files_saved_to">Сохранено в %1$s</string>
+  <string name="files_save_drive">Сохранить в Google Drive</string>
+  <string name="files_save_drive_sub">Папка PDF Tools · %1$s</string>
+  <string name="files_save_drive_off">Сначала включите синхронизацию с Drive в настройках</string>
+  <string name="files_uploaded_drive">Загружено в PDF Tools в Drive</string>
+  <string name="files_share_sub">Отправить приложению или контакту</string>
+  <string name="files_something_wrong">Что-то пошло не так.</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Синхронизация с Google Drive выключена</string>
+  <string name="files_drive_off_hint">Включите её, чтобы PDF и папки на телефоне и в Google Drive оставались одинаковыми.</string>
+  <string name="files_turn_on_settings">Включить в настройках</string>
+  <string name="files_cancel_selection">Отменить выбор</string>
+  <string name="files_to_download">%1$s для загрузки</string>
+  <string name="files_to_download_some">%1$s для загрузки · %2$d уже здесь</string>
+  <string name="files_already_on_phone">Уже на этом телефоне</string>
+  <string name="files_download">Скачать</string>
+  <string name="files_downloading">Загрузка…</string>
+  <string name="files_downloading_n">Загрузка %1$d из %2$d…</string>
+  <string name="files_syncing">Синхронизация…</string>
+  <string name="files_sync_now">Синхронизировать</string>
+  <string name="files_deselect">Снять выделение</string>
+  <string name="files_select_all">Выбрать все</string>
+  <string name="files_none_here">Здесь нет файлов: %1$s.</string>
+  <string name="files_drive_no_match">В Drive нет файлов по запросу «%1$s».</string>
+  <string name="files_drive_folder_empty">В этой папке пока нет PDF в Drive.</string>
+  <string name="files_drive_empty">В папке Drive пока нет PDF.</string>
+  <string name="files_download_all">Скачать все</string>
+  <string name="files_renamed_in_drive">Переименовано в Drive и на этом телефоне.</string>
+  <string name="files_delete_drive_folder_msg">«%1$s» и %2$s внутри переносятся в корзину Drive на 30 дней и удаляются с этого телефона.</string>
+  <string name="files_hint_selecting">Нажимайте на файлы, чтобы добавить или убрать их.</string>
+  <string name="files_hint_hold">Удерживайте файл, чтобы выбрать несколько.</string>
+
+  <string name="files_getting_from_drive">Загружаем «%1$s» из Drive…</string>
+  <string name="files_back">Назад</string>
+  <string name="files_close">Закрыть</string>
+  <string name="files_select_pdfs">Выбрать PDF</string>
+  <string name="files_select_pdf">Выбрать PDF</string>
+  <string name="files_search_in_app">Поиск в файлах приложения</string>
+  <string name="files_pick_sub_drive">Google Drive · папка PDF Tools</string>
+  <string name="files_pick_sub_app">Файлы приложения · сохранённые документы</string>
+  <string name="files_this_phone">Этот телефон</string>
+  <string name="files_search_drive_pdfs">Поиск PDF в Drive…</string>
+  <string name="files_search_saved_pdfs">Поиск сохранённых PDF…</string>
+  <string name="files_browse_storage">Обзор памяти телефона</string>
+  <string name="files_browse_storage_sub">Загрузки, документы и другие папки</string>
+  <string name="files_in_root">Файлы в корне</string>
+  <string name="files_all_saved_pdfs">Все сохранённые PDF</string>
+  <string name="files_deselect_all">Снять все выделения</string>
+  <string name="files_no_matching_pdfs">Нет подходящих PDF</string>
+  <string name="files_no_saved_pdfs">Сохранённые PDF не найдены</string>
+  <string name="files_pdfs_none_match">PDF-файлов по запросу «%1$s» не найдено.</string>
+  <string name="files_pdfs_will_appear_folder">PDF, сохранённые или перемещённые в эту папку, появятся здесь.</string>
+  <string name="files_pdfs_will_appear_drive">PDF из папки PDF Tools в Google Drive появятся здесь.</string>
+  <string name="files_pdfs_will_appear">PDF, сохранённые из инструментов, появятся здесь.</string>
+  <string name="files_none_selected">Ничего не выбрано</string>
+  <string name="files_clear_all">Очистить всё</string>
+  <string name="files_add_n">Добавить (%1$d)</string>
+
+  <string name="files_phone_title">Все PDF на этом телефоне</string>
+  <string name="files_phone_legacy">Выберите PDF в файлах телефона, и он откроется прямо здесь.</string>
+  <string name="files_phone_allow_hint">Разрешите доступ к файлам один раз, и все PDF на этом телефоне (Загрузки, WhatsApp, Документы) появятся здесь с возможностью поиска. Ничего не покидает телефон.</string>
+  <string name="files_browse_pdf">Найти PDF</string>
+  <string name="files_allow_access">Разрешить доступ</string>
+  <string name="files_looking">Поиск PDF…</string>
+  <string name="files_phone_none">На этом телефоне PDF не найдены.</string>
+  <string name="files_phone_no_match">Нет PDF по запросу «%1$s».</string>
+  <string name="files_scanning">Сканирование…</string>
+  <string name="files_rescan">Сканировать снова</string>
+  <string name="files_showing_newest">Показаны новейшие %1$d из %2$d. Используйте поиск, чтобы сузить список.</string>
+
+  <string name="files_cant_save_there">Не удалось сохранить туда. Выберите другую папку.</string>
+  <string name="files_your_folder">выбранная папка</string>
+
+  <string name="files_err_signin_expired">Срок входа в Google истёк. Выключите и снова включите синхронизацию в настройках.</string>
+  <string name="files_err_rate_limit">Google Drive сейчас ограничивает запросы. Синхронизация повторится позже.</string>
+  <string name="files_err_drive">Возникла проблема с Google Drive (ошибка %1$d). Синхронизация повторится позже.</string>
+  <string name="files_err_offline">Не удалось связаться с Google Drive. Проверьте подключение; синхронизация повторится при открытии «Файлов» или сохранении файла.</string>
+  <string name="files_err_sync_off">Синхронизация с Google Drive выключена.</string>
+  <string name="files_err_bad_folder_name">Это имя нельзя использовать для папки.</string>
+  <string name="files_err_folder_exists">Папка «%1$s» уже существует.</string>
+  <string name="files_err_folder_gone">Этой папки больше нет в Drive.</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="one">%d PDF отсутствует в Google Drive, поэтому он сохранён на этом телефоне. Восстановите его из корзины Drive или удалите здесь, чтобы завершить синхронизацию.</item>
+    <item quantity="few">%d PDF отсутствуют в Google Drive, поэтому они сохранены на этом телефоне. Восстановите их из корзины Drive или удалите здесь, чтобы завершить синхронизацию.</item>
+    <item quantity="many">%d PDF отсутствуют в Google Drive, поэтому они сохранены на этом телефоне. Восстановите их из корзины Drive или удалите здесь, чтобы завершить синхронизацию.</item>
+    <item quantity="other">%d PDF отсутствуют в Google Drive, поэтому они сохранены на этом телефоне. Восстановите их из корзины Drive или удалите здесь, чтобы завершить синхронизацию.</item>
+  </plurals>
+
+  <string name="files_signin_failed">Не удалось войти в Google.</string>
+  <string name="files_signin_cancelled">Вход в Google отменён.</string>
+  <string name="files_no_account">Аккаунт не выбран.</string>
+  <string name="files_needs_consent">Доступ к Google Drive для %1$s нужно разрешить снова.</string>
+  <string name="files_signin_not_setup">Вход в Google не настроен для этой сборки приложения. Добавьте клиент Android OAuth с этим именем пакета и SHA-1 подписи в Google Cloud.</string>
+</resources>

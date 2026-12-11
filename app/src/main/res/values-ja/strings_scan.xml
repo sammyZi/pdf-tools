@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">変更を保存しますか？</string>
+  <string name="scan_save_scan_title">このスキャンを保存しますか？</string>
+  <string name="scan_edited_after_save">PDF を保存した後にこのスキャンを編集しました。</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="other">%d ページ、まだ PDF として保存されていません。</item>
+  </plurals>
+  <string name="scan_update_pdf">PDF を更新</string>
+  <string name="scan_save_pdf">PDF を保存</string>
+  <string name="scan_keep_draft">下書きとして保持</string>
+  <string name="scan_discard_changes">変更を破棄</string>
+  <string name="scan_discard_scan">スキャンを破棄</string>
+  <string name="scan_drafts_note">下書きは、アプリを閉じた後も「スキャン → 最近のスキャン」に残ります。</string>
+  <string name="scan_continue_title">未保存のスキャンを続けますか？</string>
+  <plurals name="scan_pages">
+    <item quantity="other">%d ページ</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">編集を続ける</string>
+  <string name="scan_start_new">新しいスキャンを開始</string>
+  <string name="scan_discard_its_changes">その変更を破棄</string>
+  <string name="scan_discard_it">破棄する</string>
+  <string name="scan_save_failed_title">PDF を保存できませんでした</string>
+  <string name="scan_ok">OK</string>
+  <string name="scan_error_generic">問題が発生しました。</string>
+  <string name="scan_error_no_pages">PDF を作成するには、少なくとも 1 ページが必要です。</string>
+  <string name="scan_default_name">スキャン %1$s</string>
+
+  <string name="scan_kind_whiteboard">ホワイトボード</string>
+  <string name="scan_kind_book">本</string>
+  <string name="scan_kind_document">書類</string>
+  <string name="scan_kind_id_card">身分証</string>
+  <string name="scan_kind_business_card">名刺</string>
+
+  <string name="scan_status_whiteboard">ホワイトボード全体をフレームに収めてください</string>
+  <string name="scan_status_capturing">撮影中…</string>
+  <string name="scan_status_id_back">カードを裏返して裏面を撮影してください</string>
+  <string name="scan_status_id_front">カードの表面を撮影してください</string>
+  <string name="scan_status_manual">ページを合わせてシャッターをタップしてください</string>
+  <string name="scan_status_steady_capturing">撮影中… そのままお待ちください</string>
+  <string name="scan_status_not_found">書類が見つかりません。手動で撮影してください。</string>
+  <string name="scan_status_hold_steady">動かさないでください</string>
+  <string name="scan_status_looking">書類を探しています</string>
+
+  <string name="scan_close">閉じる</string>
+  <string name="scan_retake_page">このページを撮り直す</string>
+  <string name="scan_recent_scans">最近のスキャン</string>
+  <string name="scan_flash_off">フラッシュ オフ</string>
+  <string name="scan_flash_auto">フラッシュ 自動</string>
+  <string name="scan_flash_on">フラッシュ オン</string>
+  <string name="scan_no_front_flash">インカメラにはフラッシュがありません</string>
+  <string name="scan_switch_back">アウトカメラに切り替え</string>
+  <string name="scan_switch_front">インカメラに切り替え</string>
+  <string name="scan_auto_off_action">自動撮影をオフにする</string>
+  <string name="scan_auto_on_action">自動撮影をオンにする</string>
+  <string name="scan_auto">自動</string>
+  <string name="scan_manual">手動</string>
+  <string name="scan_camera_access">書類をスキャンするにはカメラへのアクセスを許可してください。</string>
+  <string name="scan_open_settings">設定を開く</string>
+  <string name="scan_allow_camera">カメラを許可</string>
+  <string name="scan_front_captured">表面を撮影しました</string>
+  <string name="scan_capture_back">裏面を撮影してください</string>
+  <string name="scan_retake">撮り直す</string>
+  <string name="scan_open">開く</string>
+  <string name="scan_share">共有</string>
+  <string name="scan_import_gallery">ギャラリーから読み込む</string>
+  <string name="scan_capture">撮影</string>
+  <plurals name="scan_review_pages">
+    <item quantity="other">%d ページを確認</item>
+  </plurals>
+
+  <string name="scan_recent_empty">作成したスキャンはここに表示され、後から編集できます。</string>
+  <string name="scan_state_draft">下書き</string>
+  <string name="scan_state_unsaved">未保存の変更あり</string>
+  <string name="scan_state_saved">保存済み</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">PDF を開く</string>
+  <string name="scan_delete_scan">スキャンを削除</string>
+  <string name="scan_delete_scan_title">このスキャンを削除しますか？</string>
+  <string name="scan_delete_scan_msg">写真と編集内容が削除されます。保存済みの PDF は「ファイル」に残ります。</string>
+  <string name="scan_delete">削除</string>
+
+  <string name="scan_cancel_selection">選択を解除</string>
+  <string name="scan_selected">%d 件選択中</string>
+  <string name="scan_select_all">すべて選択</string>
+  <string name="scan_back">戻る</string>
+  <string name="scan_rename">名前を変更</string>
+  <string name="scan_rename_title">スキャンの名前を変更</string>
+  <string name="scan_add_pages">ページを追加</string>
+  <string name="scan_page_size">ページサイズ</string>
+  <string name="scan_apply_all">すべてのページに適用</string>
+  <string name="scan_applied_all">すべてのページに適用しました</string>
+  <string name="scan_done">完了</string>
+  <string name="scan_cancel">キャンセル</string>
+  <string name="scan_reset">リセット</string>
+
+  <string name="scan_tool_add">追加</string>
+  <string name="scan_tool_crop">トリミング</string>
+  <string name="scan_tool_rotate">回転</string>
+  <string name="scan_tool_filters">フィルター</string>
+  <string name="scan_tool_adjust">調整</string>
+  <string name="scan_tool_cleanup">クリーンアップ</string>
+  <string name="scan_tool_markup">マークアップ</string>
+  <string name="scan_tool_resize">サイズ変更</string>
+  <string name="scan_tool_reorder">並べ替え</string>
+  <string name="scan_tool_delete">削除</string>
+
+  <string name="scan_reorder_title">ページの並べ替え</string>
+  <string name="scan_reorder_hint">ページを長押ししてドラッグし、新しい位置に移動します。</string>
+  <string name="scan_delete_page_title">このページを削除しますか？</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="other">%d ページを削除しますか？</item>
+  </plurals>
+  <string name="scan_delete_page_msg">スキャンからこのページを削除します。元に戻すことはできません。</string>
+  <string name="scan_reset_page_title">このページをリセットしますか？</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="other">%d ページをリセットしますか？</item>
+  </plurals>
+  <string name="scan_reset_msg">トリミングは検出された端に戻り、回転、フィルター、明るさ、コントラスト、クリーンアップ、マークアップはすべて解除されます。</string>
+
+  <string name="scan_filter_original">元のカラー</string>
+  <string name="scan_filter_auto">自動カラー</string>
+  <string name="scan_filter_light">明るい文字</string>
+  <string name="scan_filter_gray">グレースケール</string>
+  <string name="scan_filter_whiteboard">ホワイトボード</string>
+  <string name="scan_brightness">明るさ</string>
+  <string name="scan_contrast">コントラスト</string>
+
+  <string name="scan_size_fit">元のサイズ</string>
+  <string name="scan_size_a4_portrait">A4 縦</string>
+  <string name="scan_size_a4_landscape">A4 横</string>
+  <string name="scan_size_a5_portrait">A5 縦</string>
+  <string name="scan_size_a5_landscape">A5 横</string>
+  <string name="scan_size_letter_portrait">Letter 縦</string>
+  <string name="scan_size_letter_landscape">Letter 横</string>
+  <string name="scan_size_legal_portrait">Legal 縦</string>
+  <string name="scan_size_legal_landscape">Legal 横</string>
+
+  <string name="scan_side_front">表面</string>
+  <string name="scan_side_back">裏面</string>
+  <string name="scan_auto_detect">自動検出</string>
+  <string name="scan_no_crop">トリミングなし</string>
+
+  <string name="scan_brush">ブラシ</string>
+  <string name="scan_area">範囲</string>
+  <string name="scan_pen">ペン</string>
+  <string name="scan_rectangle">長方形</string>
+  <string name="scan_ellipse">楕円</string>
+  <string name="scan_undo">元に戻す</string>
+  <string name="scan_clear">クリア</string>
+  <string name="scan_pen_size">サイズ %d</string>
+  <string name="scan_paper_color">用紙の色</string>
+  <string name="scan_swatch_auto">自動</string>
+  <string name="scan_choose_color">色を選択</string>
+  <string name="scan_pick_color">ページから色を選択</string>
+  <string name="scan_hint_sampling">ページをタップすると、その色を使用します。</string>
+  <string name="scan_hint_cleanup">汚れ、指の跡、印を塗りつぶします。「自動」は用紙の色を使用します。</string>
+</resources>

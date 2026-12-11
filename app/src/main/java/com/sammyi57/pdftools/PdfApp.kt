@@ -20,6 +20,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.core.content.FileProvider
 import androidx.lifecycle.Lifecycle
@@ -96,11 +97,11 @@ fun DefaultPdfRow() {
   var other by remember { mutableStateOf<DefaultPdf.Holder.Other?>(null) }
   val h = holder
   ListRow(
-    "Default PDF app", first = true, lead = { Lead(I.filePdfBox) }, value = if (h == DefaultPdf.Holder.Us) "PDF Tools" else null,
+    stringResource(R.string.app_default_pdf), first = true, lead = { Lead(I.filePdfBox) }, value = if (h == DefaultPdf.Holder.Us) "PDF Tools" else null,
     subtitle = when (h) {
-      DefaultPdf.Holder.Us -> "PDFs you tap in any app open here."
-      DefaultPdf.Holder.Nobody -> "Make PDFs from any app open here. Tap, pick PDF Tools, then Always."
-      is DefaultPdf.Holder.Other -> "PDFs open in ${h.label} now. Tap to switch to PDF Tools."
+      DefaultPdf.Holder.Us -> stringResource(R.string.app_default_pdf_us)
+      DefaultPdf.Holder.Nobody -> stringResource(R.string.app_default_pdf_nobody)
+      is DefaultPdf.Holder.Other -> stringResource(R.string.app_default_pdf_other, h.label)
     },
     onClick = when (h) {
       DefaultPdf.Holder.Us -> null
@@ -109,8 +110,8 @@ fun DefaultPdfRow() {
     },
   )
   other?.let { o ->
-    AppDialog({ other = null }, "Switch from ${o.label}", "Only you can change which app opens PDFs. In ${o.label}'s settings, tap Open by default, then Clear defaults. Come back and tap Default PDF app again.") {
-      Btn("Open ${o.label} settings", Modifier.fillMaxWidth().padding(top = 18.dp), I.openInNew) { other = null; DefaultPdf.openSettingsOf(o.pkg) }
+    AppDialog({ other = null }, stringResource(R.string.app_default_pdf_switch_title, o.label), stringResource(R.string.app_default_pdf_switch_message, o.label)) {
+      Btn(stringResource(R.string.app_default_pdf_open_settings, o.label), Modifier.fillMaxWidth().padding(top = 18.dp), I.openInNew) { other = null; DefaultPdf.openSettingsOf(o.pkg) }
     }
   }
 }

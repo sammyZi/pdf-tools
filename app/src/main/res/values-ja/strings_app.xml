@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_share">共有</string>
+  <string name="app_back">戻る</string>
+  <string name="app_close">閉じる</string>
+  <string name="app_clear">クリア</string>
+  <string name="app_cancel">キャンセル</string>
+  <string name="app_confirm">確認</string>
+  <string name="app_save">保存</string>
+  <string name="app_discard">破棄</string>
+  <string name="app_open">開く</string>
+  <string name="app_today">今日</string>
+  <string name="app_yesterday">昨日</string>
+  <string name="app_continue">続ける</string>
+  <string name="app_skip">スキップ</string>
+  <string name="app_all_files">すべてのファイル</string>
+  <string name="app_files_title">ファイル</string>
+  <plurals name="app_files">
+    <item quantity="other">%d 件のファイル</item>
+  </plurals>
+
+  <string name="app_confirm_type_prompt">確認のため、下に「%1$s」と入力してください：</string>
+  <string name="app_confirm_type_placeholder">「%1$s」と入力</string>
+  <string name="app_confirm_word">確認</string>
+
+  <string name="app_nav_tools">ツール</string>
+  <string name="app_nav_scan">書類をスキャン</string>
+  <string name="app_nav_files">ファイル</string>
+  <string name="app_nav_settings">設定</string>
+  <string name="app_star_title">PDF Tools はお気に入りですか？</string>
+  <string name="app_star_message">このアプリで PDF を 5 件作成しました。無料のオープンソースです。GitHub でスターを付けると、他の人にも見つけてもらいやすくなります。</string>
+  <string name="app_star_action">GitHub でスターを付ける</string>
+  <string name="app_not_now">今はしない</string>
+  <string name="app_resume_discard_title">%1$s を破棄しますか？</string>
+  <plurals name="app_resume_discard_message">
+    <item quantity="other">選択した %d 件のファイルと設定したオプションは消去されます。ファイル自体は変更されません。</item>
+  </plurals>
+  <string name="app_resume_continue">%1$s の続き</string>
+  <plurals name="app_resume_still_open">
+    <item quantity="other">未完了 · %d 件のファイル</item>
+  </plurals>
+
+  <string name="app_home_title">ツール</string>
+  <string name="app_home_subtitle">全 %1$d 種類のツール。すべてこの端末内で動作します。</string>
+  <string name="app_home_search">結合、分割、圧縮…</string>
+  <string name="app_home_all_tools">すべてのツール</string>
+  <string name="app_home_pinned">ピン留め · %1$d</string>
+  <string name="app_home_section_count">%1$s · %2$d</string>
+  <string name="app_home_empty_title">「%1$s」に一致するものはありません</string>
+  <string name="app_home_empty_message">その名前のツールや保存済みファイルはありません。「結合」「分割」「圧縮」などで試してください。</string>
+  <string name="app_greeting_morning">おはようございます！</string>
+  <string name="app_greeting_afternoon">こんにちは！</string>
+  <string name="app_greeting_evening">こんばんは！</string>
+  <string name="app_hero_ready">"今すぐ "</string>
+  <string name="app_hero_scan">" スキャンしましょう"</string>
+  <string name="app_hero_syncing">同期中</string>
+  <string name="app_hero_synced">同期済み</string>
+  <string name="app_hero_stat_today">今日</string>
+  <string name="app_hero_stat_on_phone">この端末内</string>
+  <string name="app_hero_open_camera">カメラを開く</string>
+  <string name="app_home_recent">最近</string>
+  <string name="app_home_open_named">%1$s を開く</string>
+  <string name="app_home_unpin">%1$s のピン留めを解除</string>
+  <string name="app_home_pin_top">%1$s を一番上にピン留め</string>
+
+  <string name="app_settings_title">設定</string>
+  <string name="app_settings_download">GitHub から %1$s をダウンロード</string>
+  <string name="app_settings_update_title">更新があります · %1$s</string>
+  <string name="app_settings_update_message">現在のバージョンは %1$s です。タップすると GitHub から新しいバージョンを入手できます。</string>
+  <string name="app_settings_appearance">外観</string>
+  <string name="app_settings_language">言語</string>
+  <string name="app_language_phone">端末の言語</string>
+  <string name="app_settings_wallpaper">壁紙の色</string>
+  <string name="app_settings_wallpaper_sub">タンジェリンとブラックチェリーではなく、壁紙からアプリの色を取得します。</string>
+  <string name="app_settings_storage">ストレージ</string>
+  <string name="app_settings_saved_files">保存したファイル</string>
+  <string name="app_settings_space_used">使用容量</string>
+  <string name="app_settings_delete_all">保存したファイルをすべて削除</string>
+  <string name="app_settings_deleting">削除中…</string>
+  <string name="app_settings_opening_pdfs">PDF を開く</string>
+  <string name="app_settings_scanning">スキャン</string>
+  <string name="app_settings_searchable">スキャンを検索可能にする</string>
+  <string name="app_settings_searchable_sub">スキャンを保存するときに文字を読み取り、検索やコピーができるようにします。この端末内で処理されるため、保存に少し時間がかかります。</string>
+  <string name="app_settings_drive">Google Drive</string>
+  <string name="app_settings_privacy">プライバシー</string>
+  <string name="app_settings_processed_here">この端末内で処理</string>
+  <string name="app_settings_processed_here_sub">すべてのツールは端末内で動作します。PDF は自分の Google Drive とだけ同期され、他の人には見えません。</string>
+  <string name="app_settings_stay_here">ファイルはこの端末に残ります</string>
+  <string name="app_settings_stay_here_sub">すべてのツールは端末内で動作します。Google Drive の同期をオンにした場合のみ、PDF が端末の外に出ます。</string>
+  <string name="app_settings_no_account">アカウント不要、トラッキングなし</string>
+  <string name="app_settings_no_account_sub">登録不要、アナリティクスも広告もありません。</string>
+  <string name="app_settings_offline">オフラインで使える</string>
+  <string name="app_settings_offline_sub">すべてのツールは機内モードでも使えます。同期はオンラインになってから行われます。</string>
+  <string name="app_settings_about">このアプリについて</string>
+  <string name="app_settings_version">バージョン</string>
+  <string name="app_settings_newer_version">GitHub に新しいバージョンがあります</string>
+  <string name="app_settings_latest_version">最新バージョン</string>
+  <string name="app_settings_engine">PDF エンジン</string>
+  <string name="app_settings_terms">プライバシーポリシーと利用規約</string>
+  <string name="app_settings_feedback">フィードバックを送る</string>
+  <string name="app_settings_feedback_sub">修正や追加してほしい点を教えてください。短いフォームが開きます。</string>
+  <string name="app_settings_open_source">オープンソース</string>
+  <string name="app_settings_star">GitHub で PDF Tools にスターを付ける</string>
+  <string name="app_settings_star_sub">無料のオープンソースです。スターは他の人に見つけてもらう助けになります。</string>
+  <string name="app_settings_delete_title">保存したファイルをすべて削除しますか？</string>
+  <plurals name="app_settings_delete_message">
+    <item quantity="other">PDF Tools で作成した %d 件のファイルが削除されます。入力として選んだ PDF は変更されません。</item>
+  </plurals>
+  <string name="app_settings_delete_action">すべて削除</string>
+  <plurals name="app_settings_choice_message">
+    <item quantity="other">PDF Tools で作成した %d 件のファイルです。Google Drive にもあります。</item>
+  </plurals>
+  <string name="app_settings_delete_phone_only">この端末からのみ削除</string>
+  <string name="app_settings_delete_phone_drive">端末と Drive から削除</string>
+  <string name="app_settings_delete_choice_note">「この端末からのみ削除」ではすべてのファイルが Drive に残ります。「ファイル → Google Drive」から再ダウンロードできます。「端末と Drive から削除」では、Drive 上のコピーが 30 日間 Drive のゴミ箱に移動します。</string>
+  <string name="app_settings_drive_confirm_title">端末と Drive から削除しますか？</string>
+  <plurals name="app_settings_drive_confirm_message">
+    <item quantity="other">この端末から %d 件のファイルが削除されます。Drive 内の PDF Tools フォルダにあるもの（フォルダや Drive のみのファイルを含む）は、すべて 30 日間 Drive のゴミ箱に移動します。</item>
+  </plurals>
+
+  <string name="app_drive_sign_in_failed">Google へのサインインに失敗しました。</string>
+  <string name="app_drive_status_off">オフ</string>
+  <string name="app_drive_status_syncing">同期中…</string>
+  <string name="app_drive_status_attention">確認が必要</string>
+  <string name="app_drive_status_synced">同期済み · %1$s</string>
+  <string name="app_drive_status_never">まだ同期されていません</string>
+  <string name="app_drive_sync">PDF を Google Drive と同期</string>
+  <string name="app_drive_signed_in">サインイン済み</string>
+  <string name="app_drive_sync_sub">この端末と Drive で PDF とフォルダの状態を揃えます</string>
+  <string name="app_drive_status">状態</string>
+  <string name="app_drive_sync_now">今すぐ同期</string>
+  <string name="app_drive_change_account">アカウントを変更</string>
+  <string name="app_drive_change_account_sub">別の Google アカウントと同期</string>
+  <string name="app_drive_note">ファイルの保存、名前変更、移動、削除を行ったときと、「ファイル」を開いたときに双方向で同期します。削除したファイルは 30 日間 Drive のゴミ箱に移動します。アプリから見えるのは、Drive 内で PDF Tools が作成したファイルだけです。</string>
+  <string name="app_drive_off_title">Drive の同期をオフにしますか？</string>
+  <string name="app_drive_off_message">PDF Tools から Google Drive をサインアウトします。ファイルはこの端末と Drive に残りますが、同期は停止します。</string>
+  <string name="app_drive_off_action">オフにする</string>
+
+  <string name="app_theme_system">システム</string>
+  <string name="app_theme_light">ライト</string>
+  <string name="app_theme_dark">ダーク</string>
+
+  <string name="app_default_pdf">既定の PDF アプリ</string>
+  <string name="app_default_pdf_us">どのアプリでも PDF をタップすると、ここで開きます。</string>
+  <string name="app_default_pdf_nobody">どのアプリからでも、PDF をここで開けるようにします。PDF をタップして PDF Tools を選び、「常に」をタップしてください。</string>
+  <string name="app_default_pdf_other">現在、PDF は %1$s で開きます。タップすると PDF Tools に切り替えます。</string>
+  <string name="app_default_pdf_switch_title">%1$s から切り替え</string>
+  <string name="app_default_pdf_switch_message">PDF を開くアプリを変更できるのは、ご自身だけです。%1$s の設定で「デフォルトで開く」をタップし、「デフォルトをクリア」をタップしてください。戻ったら、もう一度「既定の PDF アプリ」をタップしてください。</string>
+  <string name="app_default_pdf_open_settings">%1$s の設定を開く</string>
+
+  <string name="app_consent_point_local">すべてのツールはこの端末で動作します</string>
+  <string name="app_consent_point_private">アカウント不要、トラッキングなし、広告なし</string>
+  <string name="app_consent_point_drive">Google Drive へのバックアップは任意です</string>
+  <string name="app_consent_point_offline">接続がなくても使えます</string>
+  <string name="app_consent_tagline">ドキュメントがこの端末の外に出ることはありません。</string>
+  <string name="app_consent_read">次の内容を読みました：</string>
+  <string name="app_consent_agree">以下に同意します：</string>
+  <string name="app_consent_privacy_policy">プライバシーポリシー</string>
+  <string name="app_consent_terms_conditions">利用規約</string>
+  <string name="app_consent_updated">最終更新日 %1$s</string>
+  <string name="app_consent_privacy_text">1. 収集する情報\n何も収集しません。PDF Tools にはアカウント、アナリティクス、広告、クラッシュレポートのいずれもありません。お客様のドキュメント、名前、メールアドレス、その他の識別子を収集・受信・保存することはありません。\n\n2. ファイルの保存先\nすべてのツールはこの端末内でのみ動作します。保存した PDF はアプリ専用の非公開ストレージに保存され、他のアプリからは読み取れません。当社に送信されることはありません。送信先がないためです。\n\n3. Google Drive へのバックアップ\nオンにしない限り、無効のままです。オンにすると、アプリは選択した Google アカウントにサインインし、保存した PDF を個人の Google Drive にコピーします。これらのファイルはこの端末から Google に直接送信されます。設定画面でいつでも接続を解除でき、アプリのアカウントへのアクセス権も取り消されます。Drive 内のファイルを Google がどう扱うかは、Google 自身のプライバシーポリシーが適用されます。\n\n4. 権限\nカメラは書類をスキャンしている間のみ使用します。写真は、画像を PDF に変換するときや署名を配置するときにのみ使用します。どちらもバックグラウンドで使用されることはなく、それぞれ初めて必要になったときに確認します。\n\n5. スキャンからのテキスト読み取り\nスキャンした PDF を検索可能にする際は、アプリに組み込まれた文字認識モデルを使用します。ページの画像と読み取った文字がこの端末の外に出ることはなく、接続も不要です。\n\n6. 更新の確認\nアプリを開くと、新しいバージョンが公開されているかを GitHub の公開 API に一度問い合わせます。このリクエストにはアカウント、ファイル、識別子は含まれません。GitHub にとっては一般的なウェブサイトへのアクセスと同じで、GitHub 自身のプライバシーステートメントが適用されます。接続がない場合、確認はスキップされます。\n\n7. 子どもについて\nこのアプリは 13 歳未満の子どもを対象としておらず、どの年齢の人からもデータを収集しません。\n\n8. 変更\nこのポリシーに重要な変更があった場合、アプリは次に進む前に再度内容を表示します。\n\n9. 連絡先\nこのポリシーに関するお問い合わせ：%1$s</string>
+  <string name="app_consent_terms_text">1. アプリについて\nPDF Tools は無償で提供され、ご自身の端末での利用を前提に現状のまま提供されます。\n\n2. ファイルの責任について\nアプリはお客様が選択したドキュメントを変更しますが、中には取り消せない変更もあります。黒塗りは内容を完全に削除し、パスワードはファイルをロックし、トリミングはページの一部を破棄します。失うと困るものは、必ずご自身でコピーを保管してください。当社はコピーを持っておらず、復元することもできません。\n\n3. 利用上の注意\nアプリを使って、他人を欺くために文書を改ざんしたり、署名を偽造したり、お住まいの地域で違法な行為をしたりしないでください。文書に署名画像を配置しても、その文書の法的効力を保証するものではありません。署名済みの PDF が誰かを拘束するかどうかは、お住まいの地域の法律と関係当事者によって異なります。\n\n4. 保証の否認\nアプリは、いかなる種類の保証も伴わずに提供されます。ページ検出、文字認識、圧縮は性質上おおよその結果となり、どのツールにも誤りが含まれる可能性があります。結果に依拠する前に必ずご確認ください。\n\n5. 責任の制限\n法律で認められる範囲において、アプリの利用から生じたデータの消失、逸失利益、または間接的・付随的な損害について、当社は責任を負いません。\n\n6. サードパーティのサービス\nGoogle Drive へのバックアップは任意であり、Google 自身の利用規約が適用されます。\n\n7. 変更\nこれらの規約が変更された場合、アプリは再度同意を求めます。引き続きご利用いただくことで、表示されているバージョンに同意したものとみなされます。</string>
+
+  <string name="app_onb_get_started">はじめる</string>
+  <string name="app_onb_my_look">これにする</string>
+  <string name="app_onb_line_welcome">アカウントは不要です。すべてこの端末内に保存されます。</string>
+  <string name="app_onb_line_pin">好きなだけピン留めできます。いつでも変更できます。</string>
+  <string name="app_onb_line_look">好みの外観はあとから変更できます。設定でいつでも切り替えられます。</string>
+  <string name="app_onb_skip_intro">イントロをスキップ</string>
+  <string name="app_onb_note_scans">スキャンが増える。\n紙が減る。</string>
+  <string name="app_onb_note_contract">あの契約書\n送った。</string>
+  <string name="app_onb_note_merge">全部まとめて\n一つにした。</string>
+  <string name="app_onb_note_compress">小さなファイル、\n大きな安心。</string>
+  <string name="app_onb_tagline">すべての PDF ツール。\nスマホで完結。\nすべて無料。</string>
+  <string name="app_onb_pin_title">お気に入りの\nツールをピン留め</string>
+  <string name="app_onb_pin_sub">ピン留めしたツールはホームの上部に表示されます。</string>
+  <string name="app_onb_pin">%1$s をピン留め</string>
+  <string name="app_onb_unpin">%1$s のピン留めを解除</string>
+  <string name="app_onb_look_title">どの外観が\nお好みですか？</string>
+  <string name="app_onb_look_light_chip">ライト</string>
+  <string name="app_onb_look_light_body">明るいページ。\n清潔な白い紙。\n昼間の読書に\n最適です。</string>
+  <string name="app_onb_look_light_name">デイライト</string>
+  <string name="app_onb_look_light_sub">常にライト</string>
+  <string name="app_onb_look_auto_chip">自動</string>
+  <string name="app_onb_look_auto_body">スマホの設定に従います。\n昼は明るく、\n夜は暗く。\n設定は不要です。</string>
+  <string name="app_onb_look_auto_name">自動</string>
+  <string name="app_onb_look_auto_sub">スマホに合わせる</string>
+  <string name="app_onb_look_dark_chip">ダーク</string>
+  <string name="app_onb_look_dark_body">明かりを落として。\n夜の読書でも\n目に優しく。</string>
+  <string name="app_onb_look_dark_name">ミッドナイト</string>
+  <string name="app_onb_look_dark_sub">常にダーク</string>
+</resources>

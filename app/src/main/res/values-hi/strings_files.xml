@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">फ़ाइलें</string>
+  <string name="files_all_files">सभी फ़ाइलें</string>
+  <string name="files_in_drive">Google Drive में</string>
+  <string name="files_sub_drive">Google Drive के साथ सिंक</string>
+  <string name="files_sub_phone">इस फ़ोन की हर PDF</string>
+  <string name="files_place_saved">सेव की गई</string>
+  <string name="files_place_phone">फ़ोन</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">फ़ाइलें खोजें…</string>
+  <string name="files_search_phone">इस फ़ोन की PDF खोजें…</string>
+  <string name="files_folders">फ़ोल्डर</string>
+  <string name="files_folders_n">फ़ोल्डर · %1$d</string>
+  <string name="files_outside_folder">फ़ोल्डर के बाहर सेव की गई फ़ाइलें यहां दिखती हैं।</string>
+  <string name="files_folder_empty">यह फ़ोल्डर खाली है</string>
+  <string name="files_no_files_yet">अभी कोई फ़ाइल नहीं है</string>
+  <string name="files_folder_empty_hint">फ़ाइलें इस फ़ोल्डर में ले जाएं, या नई PDF बनाएं।</string>
+  <string name="files_no_files_hint">जो PDF आप मर्ज, स्प्लिट, कंप्रेस या स्कैन करते हैं, वे यहां सेव होती हैं, ताकि आप उन्हें बाद में फिर शेयर कर सकें।</string>
+  <string name="files_back_to_all">सभी फ़ाइलों पर वापस</string>
+  <string name="files_create_folder">फ़ोल्डर बनाएं</string>
+  <string name="files_scan_document">दस्तावेज़ स्कैन करें</string>
+  <string name="files_browse_tools">टूल देखें</string>
+  <string name="files_no_match">\"%1$s\" से कोई फ़ाइल मेल नहीं खाती।</string>
+
+  <string name="files_filter_all">सभी</string>
+  <string name="files_filter_recent">हाल की</string>
+  <string name="files_filter_on_phone">इस फ़ोन पर</string>
+  <string name="files_filter_drive_only">सिर्फ़ Drive में</string>
+  <string name="files_filter_large">5 MB+</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">कोई मेल खाती फ़ाइल नहीं</string>
+  <string name="files_sub_empty_folder">खाली फ़ोल्डर</string>
+  <string name="files_sub_across">%1$s, %2$s में · इस फ़ोन पर %3$s</string>
+  <string name="files_sub_on_phone">%1$s · इस फ़ोन पर %2$s</string>
+  <plurals name="files_n_files">
+    <item quantity="one">%d फ़ाइल</item>
+    <item quantity="other">%d फ़ाइलें</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="one">%d फ़ोल्डर</item>
+    <item quantity="other">%d फ़ोल्डर</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="one">%d PDF</item>
+    <item quantity="other">%d PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="one">%d PDF मिली</item>
+    <item quantity="other">%d PDF मिलीं</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="one">%d PDF चुनी गई</item>
+    <item quantity="other">%d PDF चुनी गईं</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="one">%d फ़ाइल चुनी गई</item>
+    <item quantity="other">%d फ़ाइलें चुनी गईं</item>
+  </plurals>
+
+  <string name="files_more">और</string>
+  <string name="files_edit_scan">स्कैन एडिट करें</string>
+  <string name="files_share">शेयर करें</string>
+  <string name="files_save_word">Word doc के रूप में सेव करें</string>
+  <string name="files_save_jpeg">JPEG के रूप में सेव करें</string>
+  <string name="files_rename">नाम बदलें</string>
+  <string name="files_move_to_folder">फ़ोल्डर में ले जाएं</string>
+  <string name="files_delete">हटाएं</string>
+  <string name="files_cancel">रद्द करें</string>
+  <string name="files_ok">ठीक है</string>
+  <string name="files_save">सेव करें</string>
+  <string name="files_create">बनाएं</string>
+  <string name="files_new_folder_title">नया फ़ोल्डर</string>
+  <string name="files_new_folder_msg">इस फ़ोल्डर का नाम लिखें</string>
+  <string name="files_folder_name">फ़ोल्डर का नाम</string>
+  <string name="files_file_name">फ़ाइल का नाम</string>
+  <string name="files_rename_file_title">फ़ाइल का नाम बदलें</string>
+  <string name="files_rename_folder_title">फ़ोल्डर का नाम बदलें</string>
+  <string name="files_rename_quoted">\"%1$s\" का नाम बदलें</string>
+  <string name="files_delete_file_q">यह फ़ाइल हटाएं?</string>
+  <string name="files_delete_file_msg">\"%1$s\" इस फ़ोन से हटा दी जाएगी। जो कॉपी आप पहले ही शेयर कर चुके हैं, उस पर कोई असर नहीं होगा।</string>
+  <string name="files_delete_folder_q">फ़ोल्डर हटाएं?</string>
+  <string name="files_folder_and_files">\"%1$s\" और अंदर की %2$s</string>
+  <string name="files_delete_folder_msg">\"%1$s\" और अंदर की %2$s हमेशा के लिए हटा दी जाएंगी।</string>
+  <string name="files_delete_folder_msg_empty">\"%1$s\" और अंदर की कोई भी फ़ाइल हमेशा के लिए हटा दी जाएगी।</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="one">%1$s आपके Google Drive में भी है।</item>
+    <item quantity="other">%1$s आपके Google Drive में भी हैं।</item>
+  </plurals>
+  <string name="files_delete_phone_only">सिर्फ़ इस फ़ोन से हटाएं</string>
+  <string name="files_delete_phone_and_drive">फ़ोन और Drive से हटाएं</string>
+  <string name="files_delete_explain">सिर्फ़ फ़ोन से हटाने पर Drive की कॉपी रहती है; उसे फ़ाइलें → Google Drive से फिर डाउनलोड कर सकते हैं। फ़ोन और Drive से हटाने पर Drive की कॉपी 30 दिनों के लिए Drive के ट्रैश में चली जाती है।</string>
+  <string name="files_move_file">फ़ाइल ले जाएं</string>
+  <string name="files_move_root">सभी फ़ाइलें (रूट)</string>
+  <string name="files_move_out">इस फ़ोल्डर से बाहर ले जाएं</string>
+  <string name="files_no_folders">अभी कोई फ़ोल्डर नहीं है। फ़ाइलें व्यवस्थित करने के लिए पहले एक फ़ोल्डर बनाएं।</string>
+  <string name="files_new_folder_card">नया फ़ोल्डर</string>
+  <string name="files_open_folder">%1$s खोलें</string>
+
+  <string name="files_export_failed">यह PDF बदली नहीं जा सकी</string>
+  <string name="files_export_failed_hint">हो सकता है यह पासवर्ड से सुरक्षित हो या खराब हो।</string>
+  <string name="files_saving_word">Word doc के रूप में सेव हो रहा है…</string>
+  <string name="files_saving_jpeg">JPEG के रूप में सेव हो रहा है…</string>
+  <string name="files_saving_hint">हर पेज इसी फ़ोन पर बदला जाता है।</string>
+  <string name="files_word_saved">Word doc सेव हो गया</string>
+  <string name="files_jpegs_saved">JPEG सेव हो गईं</string>
+  <string name="files_jpeg_saved">JPEG सेव हो गई</string>
+  <string name="files_saved_sub">%1$s · %2$s · फ़ाइलें ऐप में</string>
+  <string name="files_open">खोलें</string>
+  <string name="files_open_word_sub">आपके Word या docs ऐप में</string>
+  <string name="files_open_zip_sub">एक ZIP, जिसमें हर पेज की एक JPEG है</string>
+  <string name="files_open_jpeg_sub">आपकी गैलरी या फ़ोटो ऐप में</string>
+  <string name="files_save_device">फ़ोन में सेव करें</string>
+  <string name="files_save_device_sub">एक फ़ोल्डर चुनें, जैसे डाउनलोड्स</string>
+  <string name="files_saved_to">%1$s में सेव हुई</string>
+  <string name="files_save_drive">Google Drive में सेव करें</string>
+  <string name="files_save_drive_sub">PDF Tools फ़ोल्डर · %1$s</string>
+  <string name="files_save_drive_off">पहले सेटिंग में Drive सिंक चालू करें</string>
+  <string name="files_uploaded_drive">आपके Drive में PDF Tools में अपलोड हो गई</string>
+  <string name="files_share_sub">किसी ऐप या संपर्क को भेजें</string>
+  <string name="files_something_wrong">कुछ गड़बड़ हो गई।</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Google Drive सिंक बंद है</string>
+  <string name="files_drive_off_hint">इसे चालू करें, ताकि आपकी PDF और फ़ोल्डर इस फ़ोन और आपके अपने Google Drive में एक जैसे रहें।</string>
+  <string name="files_turn_on_settings">सेटिंग में चालू करें</string>
+  <string name="files_cancel_selection">चयन रद्द करें</string>
+  <string name="files_to_download">डाउनलोड करने के लिए %1$s</string>
+  <string name="files_to_download_some">डाउनलोड करने के लिए %1$s · %2$d पहले से यहां हैं</string>
+  <string name="files_already_on_phone">इस फ़ोन पर पहले से है</string>
+  <string name="files_download">डाउनलोड करें</string>
+  <string name="files_downloading">डाउनलोड हो रहा है…</string>
+  <string name="files_downloading_n">%1$d/%2$d डाउनलोड हो रहा है…</string>
+  <string name="files_syncing">सिंक हो रहा है…</string>
+  <string name="files_sync_now">अभी सिंक करें</string>
+  <string name="files_deselect">चयन हटाएं</string>
+  <string name="files_select_all">सभी चुनें</string>
+  <string name="files_none_here">यहां कोई %1$s फ़ाइल नहीं है।</string>
+  <string name="files_drive_no_match">\"%1$s\" से कोई Drive फ़ाइल मेल नहीं खाती।</string>
+  <string name="files_drive_folder_empty">इस फ़ोल्डर में Drive पर अभी कोई PDF नहीं है।</string>
+  <string name="files_drive_empty">आपके Drive फ़ोल्डर में अभी कोई PDF नहीं है।</string>
+  <string name="files_download_all">सभी डाउनलोड करें</string>
+  <string name="files_renamed_in_drive">Drive और इस फ़ोन पर नाम बदल दिया गया।</string>
+  <string name="files_delete_drive_folder_msg">\"%1$s\" और अंदर की %2$s 30 दिनों के लिए Drive के ट्रैश में चली जाएंगी, और इस फ़ोन से हटा दी जाएंगी।</string>
+  <string name="files_hint_selecting">फ़ाइलें जोड़ने या हटाने के लिए टैप करें।</string>
+  <string name="files_hint_hold">कई फ़ाइलें चुनने के लिए एक फ़ाइल को दबाकर रखें।</string>
+
+  <string name="files_getting_from_drive">Drive से “%1$s” ला रहे हैं…</string>
+  <string name="files_back">वापस</string>
+  <string name="files_close">बंद करें</string>
+  <string name="files_select_pdfs">PDF चुनें</string>
+  <string name="files_select_pdf">एक PDF चुनें</string>
+  <string name="files_search_in_app">ऐप की फ़ाइलों में खोजें</string>
+  <string name="files_pick_sub_drive">Google Drive · PDF Tools फ़ोल्डर</string>
+  <string name="files_pick_sub_app">ऐप फ़ाइलें · सेव किए गए दस्तावेज़</string>
+  <string name="files_this_phone">यह फ़ोन</string>
+  <string name="files_search_drive_pdfs">Drive की PDF खोजें…</string>
+  <string name="files_search_saved_pdfs">सेव की गई PDF खोजें…</string>
+  <string name="files_browse_storage">फ़ोन का स्टोरेज देखें</string>
+  <string name="files_browse_storage_sub">डाउनलोड्स, दस्तावेज़ और दूसरे फ़ोल्डर</string>
+  <string name="files_in_root">रूट में फ़ाइलें</string>
+  <string name="files_all_saved_pdfs">सभी सेव की गई PDF</string>
+  <string name="files_deselect_all">सभी का चयन हटाएं</string>
+  <string name="files_no_matching_pdfs">कोई मेल खाती PDF नहीं</string>
+  <string name="files_no_saved_pdfs">कोई सेव की गई PDF नहीं मिली</string>
+  <string name="files_pdfs_none_match">\"%1$s\" से मेल खाती कोई PDF नहीं मिली।</string>
+  <string name="files_pdfs_will_appear_folder">इस फ़ोल्डर में सेव या ले जाई गई PDF यहां दिखेंगी।</string>
+  <string name="files_pdfs_will_appear_drive">आपके Google Drive के PDF Tools फ़ोल्डर की PDF यहां दिखेंगी।</string>
+  <string name="files_pdfs_will_appear">आपके टूल से सेव की गई PDF यहां दिखेंगी।</string>
+  <string name="files_none_selected">कुछ नहीं चुना गया</string>
+  <string name="files_clear_all">सब साफ़ करें</string>
+  <string name="files_add_n">जोड़ें (%1$d)</string>
+
+  <string name="files_phone_title">इस फ़ोन की हर PDF देखें</string>
+  <string name="files_phone_legacy">अपने फ़ोन की फ़ाइलों में से एक PDF चुनें, और वह यहीं खुल जाएगी।</string>
+  <string name="files_phone_allow_hint">अपनी फ़ाइलों तक एक बार पहुंच दें, और इस फ़ोन की हर PDF (डाउनलोड्स, WhatsApp, Documents) यहां दिखेगी, खोजने लायक। कुछ भी फ़ोन से बाहर नहीं जाता।</string>
+  <string name="files_browse_pdf">PDF ढूंढें</string>
+  <string name="files_allow_access">पहुंच दें</string>
+  <string name="files_looking">PDF ढूंढी जा रही हैं…</string>
+  <string name="files_phone_none">इस फ़ोन पर कोई PDF नहीं मिली।</string>
+  <string name="files_phone_no_match">\"%1$s\" से मेल खाती कोई PDF नहीं है।</string>
+  <string name="files_scanning">स्कैन हो रहा है…</string>
+  <string name="files_rescan">फिर से स्कैन करें</string>
+  <string name="files_showing_newest">%2$d में से सबसे नई %1$d दिखाई जा रही हैं। खोजकर सीमित करें।</string>
+
+  <string name="files_cant_save_there">वहां सेव नहीं हो सका। कोई दूसरा फ़ोल्डर चुनें।</string>
+  <string name="files_your_folder">आपका फ़ोल्डर</string>
+
+  <string name="files_err_signin_expired">Google साइन-इन की अवधि खत्म हो गई। सेटिंग में सिंक बंद करके फिर चालू करें।</string>
+  <string name="files_err_rate_limit">Google Drive अभी अनुरोध सीमित कर रहा है। सिंक बाद में फिर कोशिश करेगा।</string>
+  <string name="files_err_drive">Google Drive में एक समस्या आई (त्रुटि %1$d)। सिंक बाद में फिर कोशिश करेगा।</string>
+  <string name="files_err_offline">Google Drive तक नहीं पहुंच सके। अपना कनेक्शन जांचें; फ़ाइलें खोलने या फ़ाइल सेव करने पर सिंक फिर कोशिश करेगा।</string>
+  <string name="files_err_sync_off">Google Drive सिंक बंद है।</string>
+  <string name="files_err_bad_folder_name">यह नाम फ़ोल्डर के लिए इस्तेमाल नहीं हो सकता।</string>
+  <string name="files_err_folder_exists">\"%1$s\" नाम का फ़ोल्डर पहले से है।</string>
+  <string name="files_err_folder_gone">यह फ़ोल्डर अब Drive में नहीं है।</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="one">%d PDF Google Drive से गायब है, इसलिए इसे इस फ़ोन पर रखा गया है। इसे Drive के ट्रैश से वापस लाएं, या सिंक पूरा करने के लिए यहां से हटा दें।</item>
+    <item quantity="other">%d PDF Google Drive से गायब हैं, इसलिए इन्हें इस फ़ोन पर रखा गया है। इन्हें Drive के ट्रैश से वापस लाएं, या सिंक पूरा करने के लिए यहां से हटा दें।</item>
+  </plurals>
+
+  <string name="files_signin_failed">Google साइन-इन विफल रहा।</string>
+  <string name="files_signin_cancelled">Google साइन-इन रद्द कर दिया गया।</string>
+  <string name="files_no_account">कोई अकाउंट नहीं चुना गया।</string>
+  <string name="files_needs_consent">%1$s के लिए Google Drive की पहुंच फिर से देनी होगी।</string>
+  <string name="files_signin_not_setup">इस ऐप बिल्ड के लिए Google साइन-इन सेट नहीं है। Google Cloud में इस पैकेज नाम और साइनिंग SHA-1 के साथ एक Android OAuth क्लाइंट जोड़ें।</string>
+</resources>

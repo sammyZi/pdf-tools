@@ -38,6 +38,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.CornerRadius
@@ -80,12 +81,13 @@ private const val PAGES = 3
 private val TITLE = TextStyle(fontFamily = Poppins, fontWeight = FontWeight.SemiBold, fontSize = 31.sp, lineHeight = 38.sp, letterSpacing = (-0.8).sp)
 private val SMALL = TextStyle(fontFamily = Poppins, fontWeight = FontWeight.Normal, fontSize = 11.5.sp, lineHeight = 16.sp)
 
-private class Look(val pref: ThemePref, val tint: Color, val chip: String, val body: String, val name: String, val sub: String, val kind: Int)
+// The texts are string resource ids, resolved where they are drawn.
+private class Look(val pref: ThemePref, val tint: Color, val chip: Int, val body: Int, val name: Int, val sub: Int, val kind: Int)
 
 private val LOOKS = listOf(
-  Look(ThemePref.Light, Color(0xFFECE8FE), "LIGHT", "Bright pages.\nClean white paper.\nEasy daytime\nreading.", "Daylight", "Always light", 1),
-  Look(ThemePref.System, Color(0xFFFDDDD2), "AUTO", "Follows your phone.\nLight by day,\ndark by night.\nNothing to set.", "Auto", "Matches your phone", 0),
-  Look(ThemePref.Dark, Color(0xFFDDE9E1), "DARK", "Lights down low.\nEasy on the eyes\nfor late-night\nreading.", "Midnight", "Always dark", 2),
+  Look(ThemePref.Light, Color(0xFFECE8FE), R.string.app_onb_look_light_chip, R.string.app_onb_look_light_body, R.string.app_onb_look_light_name, R.string.app_onb_look_light_sub, 1),
+  Look(ThemePref.System, Color(0xFFFDDDD2), R.string.app_onb_look_auto_chip, R.string.app_onb_look_auto_body, R.string.app_onb_look_auto_name, R.string.app_onb_look_auto_sub, 0),
+  Look(ThemePref.Dark, Color(0xFFDDE9E1), R.string.app_onb_look_dark_chip, R.string.app_onb_look_dark_body, R.string.app_onb_look_dark_name, R.string.app_onb_look_dark_sub, 2),
 )
 
 @Composable
@@ -126,8 +128,8 @@ private fun OnboardingBody(themeDark: Boolean, onDone: () -> Unit) {
     if (LOOKS[looks.currentPage].pref != ThemeState.pref) ThemeState.set(LOOKS[looks.currentPage].pref)
     onDone()
   }
-  val label = listOf("Get started", "Continue", "That's my look")[page]
-  val line = listOf("No account needed. Everything stays on this phone.", "Pin as many as you like. Change these anytime.", "A good fit can change. Switch anytime in Settings.")[page]
+  val label = stringResource(listOf(R.string.app_onb_get_started, R.string.app_continue, R.string.app_onb_my_look)[page])
+  val line = stringResource(listOf(R.string.app_onb_line_welcome, R.string.app_onb_line_pin, R.string.app_onb_line_look)[page])
 
   Column(Modifier.fillMaxSize().background(Color.White).statusBarsPadding().navigationBarsPadding()) {
     Box(Modifier.weight(1f).fillMaxWidth()) {
@@ -138,10 +140,10 @@ private fun OnboardingBody(themeDark: Boolean, onDone: () -> Unit) {
           else -> PageLook(looks)
         }
       }
-      if (page > 0) Box(Modifier.padding(start = 12.dp, top = 6.dp)) { IconBtn(I.chevronLeft, 26.dp, DARK, "Back") { go(page - 1) } }
+      if (page > 0) Box(Modifier.padding(start = 12.dp, top = 6.dp)) { IconBtn(I.chevronLeft, 26.dp, DARK, stringResource(R.string.app_back)) { go(page - 1) } }
       if (page < last) T(
-        "Skip", Type.med.copy(fontSize = 14.sp), DARK,
-        Modifier.align(Alignment.TopEnd).padding(end = 12.dp, top = 8.dp).tap(shape = CircleShape, scaleTo = 0.92f, label = "Skip the intro", onClick = onDone).padding(horizontal = 14.dp, vertical = 10.dp),
+        stringResource(R.string.app_skip), Type.med.copy(fontSize = 14.sp), DARK,
+        Modifier.align(Alignment.TopEnd).padding(end = 12.dp, top = 8.dp).tap(shape = CircleShape, scaleTo = 0.92f, label = stringResource(R.string.app_onb_skip_intro), onClick = onDone).padding(horizontal = 14.dp, vertical = 10.dp),
       )
     }
     Box(
@@ -179,28 +181,28 @@ private fun PageWelcome() {
 
     Sticky(Color(0xFFFFF0B0), -2f, Modifier.offset(x = (-8).dp, y = h * 0.03f).size(112.dp, 124.dp), fold = true) {
       Icon(I.pin, 26.dp, Color(0xFFE5483B), Modifier.align(Alignment.TopStart).offset(x = 50.dp, y = (-13).dp).graphicsLayer { rotationZ = 22f })
-      Hand("More scans.\nLess paper.", Modifier.align(Alignment.TopStart).padding(start = 18.dp, top = 40.dp))
+      Hand(stringResource(R.string.app_onb_note_scans), Modifier.align(Alignment.TopStart).padding(start = 18.dp, top = 40.dp))
       Canvas(Modifier.align(Alignment.BottomStart).padding(start = 16.dp, bottom = 22.dp).size(74.dp, 8.dp)) {
         for (k in 0..1) drawLine(DARK.copy(alpha = 0.3f), Offset(0f, 2.dp.toPx() + k * 4.dp.toPx()), Offset(size.width, 2.dp.toPx() + k * 3.dp.toPx()), 1.2.dp.toPx(), StrokeCap.Round)
       }
     }
     Sticky(Color(0xFFF6F3F0), 4f, Modifier.align(Alignment.TopEnd).offset(x = 14.dp, y = h * 0.14f).size(112.dp, 130.dp)) {
       Icon(I.paperclip, 34.dp, Color(0xFF6F6AA8), Modifier.align(Alignment.TopStart).offset(x = 12.dp, y = (-10).dp))
-      Hand("Sent that\ncontract.", Modifier.align(Alignment.TopStart).padding(start = 14.dp, top = 52.dp))
+      Hand(stringResource(R.string.app_onb_note_contract), Modifier.align(Alignment.TopStart).padding(start = 14.dp, top = 52.dp))
       Icon(I.star, 16.dp, Color(0xFFF0B429), Modifier.align(Alignment.BottomStart).padding(start = 18.dp, bottom = 14.dp))
     }
     Sticky(Color(0xFFE7E1F8), -3f, Modifier.offset(x = (-14).dp, y = h * 0.68f).size(110.dp, 118.dp)) {
       Box(Modifier.align(Alignment.TopCenter).offset(y = (-7).dp).size(64.dp, 15.dp).graphicsLayer { rotationZ = -3f }.background(Color(0xFFBBD3EE).copy(alpha = 0.8f), RoundedCornerShape(1.dp)))
-      Hand("merged them\nall in one.", Modifier.align(Alignment.TopStart).padding(start = 22.dp, top = 22.dp))
+      Hand(stringResource(R.string.app_onb_note_merge), Modifier.align(Alignment.TopStart).padding(start = 22.dp, top = 22.dp))
       Icon(I.heartOutline, 18.dp, Color(0xFF6F6AA8), Modifier.align(Alignment.BottomStart).padding(start = 36.dp, bottom = 14.dp))
     }
     Sticky(Color(0xFFFBD9D2), 3f, Modifier.align(Alignment.TopEnd).offset(x = 16.dp, y = h * 0.72f).size(112.dp, 108.dp)) {
       Icon(I.heart, 22.dp, Color(0xFFE5483B), Modifier.align(Alignment.TopStart).padding(start = 12.dp, top = 8.dp))
-      Hand("tiny files,\nbig relief.", Modifier.align(Alignment.TopStart).padding(start = 14.dp, top = 44.dp))
+      Hand(stringResource(R.string.app_onb_note_compress), Modifier.align(Alignment.TopStart).padding(start = 14.dp, top = 44.dp))
     }
 
     T(
-      "Every PDF tool.\nAll on your phone.\nAll free.",
+      stringResource(R.string.app_onb_tagline),
       TextStyle(fontFamily = Poppins, fontWeight = FontWeight.Medium, fontSize = 27.sp, lineHeight = 36.sp, letterSpacing = (-0.6).sp),
       DARK, Modifier.align(Alignment.TopCenter).offset(y = h * 0.43f), align = TextAlign.Center,
     )
@@ -250,14 +252,14 @@ private fun Hand(text: String, modifier: Modifier) {
 private fun PageTools(pinned: List<String>, onToggle: (String) -> Unit) {
   Column(Modifier.fillMaxSize().padding(horizontal = 20.dp).verticalScroll(rememberScrollState())) {
     Spacer(Modifier.height(64.dp))
-    Title("Pin Your\nFavourite Tools", "Pinned tools sit at the top of Home.")
+    Title(stringResource(R.string.app_onb_pin_title), stringResource(R.string.app_onb_pin_sub))
     Spacer(Modifier.height(22.dp))
     TOOLS.forEach { t ->
       val on = t.id in pinned || t.id in Pins.ids
       val shape = RoundedCornerShape(20.dp)
       Row(
         Modifier.padding(bottom = 8.dp).fillMaxWidth().height(64.dp)
-          .tap(shape = shape, scaleTo = 0.98f, label = if (on) "Unpin ${t.title}" else "Pin ${t.title}") { if (t.id !in Pins.ids) onToggle(t.id) }
+          .tap(shape = shape, scaleTo = 0.98f, label = stringResource(if (on) R.string.app_onb_unpin else R.string.app_onb_pin, t.title)) { if (t.id !in Pins.ids) onToggle(t.id) }
           .background(ROW, shape).padding(start = 12.dp, end = 18.dp),
         verticalAlignment = Alignment.CenterVertically,
       ) {
@@ -277,7 +279,7 @@ private fun PageLook(looks: PagerState) {
   val look = LOOKS[looks.currentPage]
   Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
     Spacer(Modifier.height(56.dp))
-    Column(Modifier.padding(horizontal = 20.dp)) { Title("Which Look\nSuits You?") }
+    Column(Modifier.padding(horizontal = 20.dp)) { Title(stringResource(R.string.app_onb_look_title)) }
     Spacer(Modifier.height(8.dp))
     HorizontalPager(looks, Modifier.fillMaxWidth(), contentPadding = PaddingValues(horizontal = 56.dp), pageSpacing = 12.dp) { i ->
       val l = LOOKS[i]
@@ -285,13 +287,13 @@ private fun PageLook(looks: PagerState) {
         Box(Modifier.padding(top = 78.dp).fillMaxSize().background(l.tint, RoundedCornerShape(34.dp)))
         Character(l.kind, Modifier.fillMaxWidth().height(176.dp).padding(top = 6.dp))
         Column(Modifier.padding(top = 188.dp).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-          T(l.chip, Type.caption.copy(fontSize = 10.sp, letterSpacing = 1.2.sp), DARK, Modifier.background(Color.White, RoundedCornerShape(8.dp)).padding(horizontal = 12.dp, vertical = 5.dp))
-          T(l.body, TextStyle(fontFamily = Poppins, fontWeight = FontWeight.Medium, fontSize = 16.sp, lineHeight = 25.sp), DARK, Modifier.padding(top = 12.dp), align = TextAlign.Center)
+          T(stringResource(l.chip), Type.caption.copy(fontSize = 10.sp, letterSpacing = 1.2.sp), DARK, Modifier.background(Color.White, RoundedCornerShape(8.dp)).padding(horizontal = 12.dp, vertical = 5.dp))
+          T(stringResource(l.body), TextStyle(fontFamily = Poppins, fontWeight = FontWeight.Medium, fontSize = 16.sp, lineHeight = 25.sp), DARK, Modifier.padding(top = 12.dp), align = TextAlign.Center)
         }
       }
     }
-    T(look.name, TextStyle(fontFamily = Poppins, fontWeight = FontWeight.SemiBold, fontSize = 22.sp, lineHeight = 28.sp, letterSpacing = (-0.4).sp), DARK, Modifier.padding(top = 10.dp))
-    T(look.sub, Type.small.copy(fontSize = 12.sp), SUB, Modifier.padding(top = 2.dp))
+    T(stringResource(look.name), TextStyle(fontFamily = Poppins, fontWeight = FontWeight.SemiBold, fontSize = 22.sp, lineHeight = 28.sp, letterSpacing = (-0.4).sp), DARK, Modifier.padding(top = 10.dp))
+    T(stringResource(look.sub), Type.small.copy(fontSize = 12.sp), SUB, Modifier.padding(top = 2.dp))
     Row(Modifier.padding(top = 14.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
       repeat(LOOKS.size) { i ->
         val on = i == looks.currentPage

@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">촬영</string>
+  <string name="tools_section_combine">병합 및 분할</string>
+  <string name="tools_section_arrange">페이지 정리</string>
+  <string name="tools_section_fill">작성 및 표시</string>
+  <string name="tools_section_protect">보호 및 압축</string>
+  <string name="tools_section_automate">자동화</string>
+
+  <string name="tools_scan_title">문서 스캔</string>
+  <string name="tools_scan_desc">카메라로 문서를 스캔해서 PDF로 내보내세요. 모든 처리는 휴대폰에서 이뤄져요.</string>
+  <string name="tools_scan_cta">PDF 만들기</string>
+  <string name="tools_scan_doing">PDF 만드는 중</string>
+
+  <string name="tools_workflow_title">PDF 워크플로 빌더</string>
+  <string name="tools_workflow_desc">PDF를 하나 이상 고른 다음 도구를 원하는 순서로 연결하세요. 병합, 워터마크, 압축, 분할 등을 한 번에 실행할 수 있어요.</string>
+  <string name="tools_workflow_cta">워크플로 실행</string>
+  <string name="tools_workflow_doing">단계 실행 중</string>
+
+  <string name="tools_merge_title">PDF 병합</string>
+  <string name="tools_merge_desc">여러 PDF를 하나의 문서로 합쳐요. 병합하기 전에 파일 순서를 바꿀 수 있어요.</string>
+  <string name="tools_merge_cta">PDF 병합</string>
+  <string name="tools_merge_doing">병합 중</string>
+
+  <string name="tools_alternate_title">PDF 번갈아 섞기</string>
+  <string name="tools_alternate_desc">두 개 이상의 PDF 페이지를 각 파일에서 한 장씩 번갈아 섞어요.</string>
+  <string name="tools_alternate_cta">페이지 섞기</string>
+  <string name="tools_alternate_doing">페이지 섞는 중</string>
+
+  <string name="tools_compress_title">PDF 압축</string>
+  <string name="tools_compress_desc">PDF 안의 사진과 스캔 이미지를 줄여서 파일을 훨씬 작게 만들어요. 텍스트는 선명하게 유지돼요.</string>
+  <string name="tools_compress_cta">PDF 압축</string>
+  <string name="tools_compress_doing">이미지 다시 압축 중</string>
+
+  <string name="tools_split_title">PDF 분할</string>
+  <string name="tools_split_desc">PDF를 페이지별로 나누거나 원하는 범위만 추출해요.</string>
+  <string name="tools_split_cta">PDF 분할</string>
+  <string name="tools_split_doing">분할 중</string>
+
+  <string name="tools_split_text_title">텍스트로 PDF 분할</string>
+  <string name="tools_split_text_desc">선택한 문구가 들어 있는 페이지마다 새 파일을 시작해요.</string>
+  <string name="tools_split_text_cta">텍스트로 분할</string>
+  <string name="tools_split_text_doing">모든 페이지 읽는 중</string>
+
+  <string name="tools_split_bookmarks_title">책갈피로 PDF 분할</string>
+  <string name="tools_split_bookmarks_desc">각 장이나 책갈피 구간을 별도의 PDF 파일로 만들어요.</string>
+  <string name="tools_split_bookmarks_cta">책갈피로 분할</string>
+  <string name="tools_split_bookmarks_doing">책갈피 읽는 중</string>
+
+  <string name="tools_split_half_title">PDF 반으로 나누기</string>
+  <string name="tools_split_half_desc">PDF를 두 파일로 나누거나, 책 스캔을 위해 모든 페이지를 가운데로 자르세요.</string>
+  <string name="tools_split_half_cta">반으로 나누기</string>
+  <string name="tools_split_half_doing">페이지 자르는 중</string>
+
+  <string name="tools_split_size_title">크기로 PDF 분할</string>
+  <string name="tools_split_size_desc">큰 PDF를 각각 파일 크기 제한 이하인 부분으로 나눠요.</string>
+  <string name="tools_split_size_cta">크기로 분할</string>
+  <string name="tools_split_size_doing">부분 크기 계산 중</string>
+
+  <string name="tools_organize_title">페이지 정리</string>
+  <string name="tools_organize_desc">PDF 페이지를 쉽게 회전, 삭제, 순서 변경, 재배치하세요.</string>
+  <string name="tools_organize_cta">페이지 저장</string>
+  <string name="tools_organize_doing">페이지 순서 저장 중</string>
+
+  <string name="tools_rotate_title">PDF 회전</string>
+  <string name="tools_rotate_desc">개별 페이지 또는 PDF 전체를 90°, 180°, 270° 회전해요.</string>
+  <string name="tools_rotate_cta">PDF 회전</string>
+  <string name="tools_rotate_doing">회전 중</string>
+
+  <string name="tools_flip_title">PDF 뒤집기</string>
+  <string name="tools_flip_desc">PDF의 모든 페이지를 가로, 세로, 또는 둘 다로 뒤집어요.</string>
+  <string name="tools_flip_cta">PDF 뒤집기</string>
+  <string name="tools_flip_doing">페이지 뒤집는 중</string>
+
+  <string name="tools_nup_title">한 장에 여러 페이지</string>
+  <string name="tools_nup_desc">PDF 페이지 2, 4, 6, 9 또는 16장을 한 장에 배치해 종이를 아껴요.</string>
+  <string name="tools_nup_cta">장에 배치</string>
+  <string name="tools_nup_doing">장 배치 중</string>
+
+  <string name="tools_crop_title">자르기 및 크기 조정</string>
+  <string name="tools_crop_desc">여백을 자동으로 다듬거나 모서리를 안쪽으로 끌어 원하는 부분만 남기세요. 모든 페이지를 표준 크기(A4, Letter)로 맞출 수도 있어요.</string>
+  <string name="tools_crop_cta">적용</string>
+  <string name="tools_crop_doing">페이지 크기 조정 중</string>
+
+  <string name="tools_zip_title">PDF를 ZIP으로</string>
+  <string name="tools_zip_desc">여러 PDF를 압축된 ZIP 파일 하나로 묶어요.</string>
+  <string name="tools_zip_cta">ZIP 만들기</string>
+  <string name="tools_zip_doing">ZIP 만드는 중</string>
+
+  <string name="tools_fill_sign_title">작성 및 서명</string>
+  <string name="tools_fill_sign_desc">양식에 바로 입력하고 서명 사진을 어느 페이지의 원하는 곳에든 넣으세요. 실제 양식이든 스캔본이든 가능해요.</string>
+  <string name="tools_fill_sign_cta">적용</string>
+  <string name="tools_fill_sign_doing">페이지에 쓰는 중</string>
+
+  <string name="tools_watermark_title">워터마크 추가</string>
+  <string name="tools_watermark_desc">CONFIDENTIAL이나 DRAFT 같은 대각선 텍스트를 모든 페이지에 찍어요.</string>
+  <string name="tools_watermark_cta">워터마크 추가</string>
+  <string name="tools_watermark_doing">모든 페이지에 찍는 중</string>
+
+  <string name="tools_page_numbers_title">페이지 번호 추가</string>
+  <string name="tools_page_numbers_desc">모든 페이지의 아래쪽, 왼쪽, 가운데 또는 오른쪽에 번호를 매겨요.</string>
+  <string name="tools_page_numbers_cta">페이지 번호 추가</string>
+  <string name="tools_page_numbers_doing">페이지 번호 매기는 중</string>
+
+  <string name="tools_redact_title">PDF 가리기</string>
+  <string name="tools_redact_desc">이름, 번호 등 민감한 내용을 영구히 검게 가려서 복사, 검색, 복원할 수 없게 해요.</string>
+  <string name="tools_redact_cta">PDF 가리기</string>
+  <string name="tools_redact_doing">검게 가리는 중</string>
+
+  <string name="tools_ocr_title">스캔 PDF OCR</string>
+  <string name="tools_ocr_desc">스캔한 PDF의 텍스트를 읽어 페이지 위에 보이지 않게 넣어서 검색, 선택, 복사할 수 있게 해요. 휴대폰에서 실행돼요.</string>
+  <string name="tools_ocr_cta">검색 가능하게 만들기</string>
+  <string name="tools_ocr_doing">모든 페이지 읽는 중</string>
+
+  <string name="tools_unlock_title">암호 제거</string>
+  <string name="tools_unlock_desc">잠긴 PDF의 사본을 저장해요. 이 사본은 암호 없이 열리며 제한이 없어요.</string>
+  <string name="tools_unlock_cta">암호 제거</string>
+  <string name="tools_unlock_doing">잠금 해제 중</string>
+
+  <string name="tools_metadata_title">PDF 세부 정보 편집</string>
+  <string name="tools_metadata_desc">다른 앱과 Drive에 표시되는 PDF의 제목, 작성자, 주제, 키워드를 바꿔요.</string>
+  <string name="tools_metadata_cta">세부 정보 저장</string>
+  <string name="tools_metadata_doing">세부 정보 저장 중</string>
+
+  <string name="tools_password_title">암호 설정</string>
+  <string name="tools_password_desc">PDF를 열 때 암호를 묻도록 잠가요.</string>
+  <string name="tools_password_cta">암호 설정</string>
+  <string name="tools_password_doing">암호화 중</string>
+
+  <string name="tools_step_resize_pages">페이지 크기 조정</string>
+  <string name="tools_opt_compress_by">압축 방식</string>
+  <string name="tools_opt_level">수준</string>
+  <string name="tools_opt_fit_size">용량 맞추기</string>
+  <string name="tools_opt_compression_level">압축 수준</string>
+  <string name="tools_opt_light">약하게</string>
+  <string name="tools_opt_balanced">균형</string>
+  <string name="tools_opt_strong">강하게</string>
+  <string name="tools_opt_fit_under_mb">이 용량 이하로 (MB)</string>
+  <string name="tools_opt_watermark_text">워터마크 텍스트</string>
+  <string name="tools_opt_size">크기</string>
+  <string name="tools_opt_small">작게</string>
+  <string name="tools_opt_medium">중간</string>
+  <string name="tools_opt_large">크게</string>
+  <string name="tools_opt_opacity">투명도</string>
+  <string name="tools_opt_position">위치</string>
+  <string name="tools_opt_left">왼쪽</string>
+  <string name="tools_opt_center">가운데</string>
+  <string name="tools_opt_right">오른쪽</string>
+  <string name="tools_opt_format">형식</string>
+  <string name="tools_opt_page_of_n">페이지 1 / N</string>
+  <string name="tools_opt_rotate_by">시계 방향으로 회전</string>
+  <string name="tools_opt_mirror">뒤집기</string>
+  <string name="tools_opt_horizontal">가로</string>
+  <string name="tools_opt_vertical">세로</string>
+  <string name="tools_opt_both">둘 다</string>
+  <string name="tools_opt_pages_per_sheet">장당 페이지 수</string>
+  <string name="tools_opt_mode">모드</string>
+  <string name="tools_opt_crop_pages">페이지 자르기</string>
+  <string name="tools_opt_page_size">페이지 크기</string>
+  <string name="tools_opt_reverse_later">다음 파일은 역순으로 (양면 스캔의 뒷면)</string>
+  <string name="tools_opt_split_into">나누는 방식</string>
+  <string name="tools_opt_every_page">모든 페이지</string>
+  <string name="tools_opt_custom_ranges">사용자 지정 범위</string>
+  <string name="tools_opt_page_ranges">페이지 범위 — 범위마다 파일 하나</string>
+  <string name="tools_opt_phrase">다음 문구가 있는 페이지에서 새 파일 시작</string>
+  <string name="tools_opt_phrase_hint">예: Invoice No.</string>
+  <string name="tools_opt_how_to_split">나누는 방법</string>
+  <string name="tools_opt_two_files">파일 두 개</string>
+  <string name="tools_opt_left_right">왼쪽 | 오른쪽</string>
+  <string name="tools_opt_top_bottom">위 / 아래</string>
+  <string name="tools_opt_max_part_mb">파트당 최대 크기 (MB)</string>
+  <string name="tools_opt_pages_blank_all">페이지 (비우면 전체)</string>
+  <string name="tools_opt_pages_hint">예: 1, 3-5</string>
+  <string name="tools_opt_thin_lines">페이지 사이에 얇은 선</string>
+  <string name="tools_opt_password">암호</string>
+  <string name="tools_opt_password_hint">암호 입력</string>
+
+  <string name="tools_section_n">섹션 %1$d</string>
+  <string name="tools_front_matter">앞부분</string>
+
+  <string name="tools_mark_highlight">형광펜</string>
+  <string name="tools_mark_underline">밑줄</string>
+  <string name="tools_mark_strike">취소선</string>
+  <string name="tools_mark_stop_drawing">그리기 끝내기</string>
+  <string name="tools_mark_draw">그리기</string>
+  <string name="tools_mark_pen_colour">펜 색상</string>
+
+  <string name="tools_err_add_step">단계를 한 개 이상 추가하세요.</string>
+  <string name="tools_err_step_gone">이 워크플로의 단계를 더 이상 사용할 수 없어요. 제거한 뒤 다시 시도하세요.</string>
+  <string name="tools_err_open_scanner">스캔 버튼으로 스캐너를 여세요.</string>
+  <string name="tools_err_add_text_or_picture">먼저 페이지에 텍스트나 사진을 추가하세요.</string>
+  <string name="tools_err_picture_gone">%1$d 페이지에 추가한 사진을 더 이상 사용할 수 없어요. 제거한 뒤 다시 추가하세요.</string>
+  <string name="tools_err_redact_area">검게 가릴 영역을 한 개 이상 드래그하세요.</string>
+  <string name="tools_err_enter_password">암호를 입력하세요.</string>
+  <string name="tools_err_already_password">이 PDF에는 이미 암호가 있어요.</string>
+  <string name="tools_err_pdf_locked">이 PDF는 암호로 보호되어 있어요. 먼저 잠금을 해제하세요.</string>
+  <string name="tools_err_pdf_unreadable">이 PDF를 읽을 수 없어요. 파일이 손상되었을 수 있어요.</string>
+  <string name="tools_err_enter_ranges">페이지 범위를 입력하세요. 예: 1-3, 5</string>
+  <string name="tools_err_range_outside">\"%1$s\"은(는) 1–%2$d 페이지 범위를 벗어나요.</string>
+  <string name="tools_err_enter_fit_size">맞출 용량을 MB 단위로 입력하세요.</string>
+  <string name="tools_err_enter_phrase">분할할 기준 문구를 입력하세요.</string>
+  <string name="tools_err_phrase_not_found">\"%1$s\"을(를) 어느 페이지에서도 찾지 못했어요. 스캔본이라면 먼저 스캔 PDF OCR을 실행하세요.</string>
+  <string name="tools_err_no_bookmarks">이 PDF에는 나눌 책갈피가 없어요.</string>
+  <string name="tools_err_need_two_pages">반으로 나누려면 페이지가 두 장 이상 필요해요.</string>
+  <string name="tools_err_enter_size_limit">용량 제한을 MB 단위로 입력하세요.</string>
+  <string name="tools_err_per_sheet">장당 2, 4, 6, 9 또는 16페이지 중에서 고르세요.</string>
+  <string name="tools_err_crop_choose">남길 부분을 정하려면 페이지 모서리를 안쪽으로 끌거나 자동 자르기를 누르세요.</string>
+  <string name="tools_err_crop_small">%1$d 페이지의 자르기 영역이 너무 작아요.</string>
+  <string name="tools_err_enter_watermark">워터마크 텍스트를 입력하세요.</string>
+  <string name="tools_err_watermark_latin">워터마크에는 라틴 문자, 숫자, 일반 기호만 쓸 수 있어요.</string>
+  <string name="tools_err_keep_one_page">페이지를 한 장 이상 남겨 두세요.</string>
+  <string name="tools_err_picture_unreadable">%1$d 페이지의 사진을 읽을 수 없어요.</string>
+  <string name="tools_err_picture_type">%1$d 페이지의 사진은 JPEG나 PNG가 아니에요. 다른 사진을 고르세요.</string>
+  <string name="tools_err_read_file">%1$s을(를) 읽을 수 없어요</string>
+  <string name="tools_err_ocr_has_text">이 PDF는 모든 페이지에 이미 텍스트가 있어요. 뷰어에서 열고 단어를 길게 눌러 선택하고 복사하세요.</string>
+  <string name="tools_err_ocr_none">페이지에서 텍스트를 읽을 수 없었어요. 빈 페이지이거나 손글씨이거나 너무 흐리거나 작을 수 있어요.</string>
+</resources>

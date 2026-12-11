@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Shared -->
+  <string name="screen_options">Options</string>
+  <string name="screen_back">Back</string>
+  <string name="screen_save">Save</string>
+  <string name="screen_discard">Discard</string>
+  <string name="screen_cancel">Cancel</string>
+  <string name="screen_open">Open</string>
+  <string name="screen_share">Share</string>
+  <string name="screen_undo">Undo</string>
+  <string name="screen_remove">Remove</string>
+  <string name="screen_password">Password</string>
+  <string name="screen_err_read">Could not read this PDF.</string>
+  <string name="screen_pw_title">Password-protected PDF</string>
+  <string name="screen_pw_wrong">That password didn’t open it. Try again.</string>
+  <string name="screen_show_password">Show password</string>
+  <string name="screen_hide_password">Hide password</string>
+  <string name="screen_go_to_page">Go to page</string>
+  <string name="screen_page_number">Page number</string>
+  <!-- Button that confirms the page-number dialog -->
+  <string name="screen_go">Go</string>
+  <string name="screen_page_range">1 to %1$d</string>
+  <string name="screen_page_n">Page %1$d</string>
+  <string name="screen_page_of">Page %1$d of %2$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="one">%d page</item>
+    <item quantity="other">%d pages</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="one">%d area</item>
+    <item quantity="other">%d areas</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="one">%d mark</item>
+    <item quantity="other">%d marks</item>
+  </plurals>
+
+  <!-- Editor step titles -->
+  <string name="screen_editor_organize">Arrange pages</string>
+  <string name="screen_editor_workflow">Add steps</string>
+  <string name="screen_editor_redact">Mark what to black out</string>
+  <string name="screen_editor_crop">Crop or resize</string>
+  <string name="screen_editor_fillsign">Fill in and sign</string>
+  <string name="screen_editor_details">Details</string>
+
+  <!-- PDF details fields -->
+  <string name="screen_detail_title">Title</string>
+  <string name="screen_detail_title_hint">Untitled</string>
+  <string name="screen_detail_author">Author</string>
+  <string name="screen_detail_author_hint">Your name</string>
+  <string name="screen_detail_subject">Subject</string>
+  <string name="screen_detail_subject_hint">What it\'s about</string>
+  <string name="screen_detail_keywords">Keywords</string>
+  <string name="screen_detail_keywords_hint">invoice, 2026, tax</string>
+  <string name="screen_details_choose">Choose a PDF to see and change its details.</string>
+  <string name="screen_details_hint">Leave a field empty to remove it.</string>
+
+  <!-- Tool screen -->
+  <string name="screen_tools">Tools</string>
+  <string name="screen_unpin">Unpin from Home</string>
+  <string name="screen_pin">Pin to top of Home</string>
+  <string name="screen_choose_pdfs">Choose PDFs</string>
+  <string name="screen_choose_pdf">Choose a PDF</string>
+  <string name="screen_device_storage">Device Storage</string>
+  <string name="screen_device_storage_sub">Drive, Downloads, Phone</string>
+  <string name="screen_app_files">App Files</string>
+  <string name="screen_app_files_sub_drive">Saved here or in Drive</string>
+  <string name="screen_app_files_sub">Saved in PDF Tools</string>
+  <string name="screen_device">Device</string>
+  <string name="screen_reorder_hint">Use the arrows, or hold a file and drag it, to change the order.</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">Preparing preview…</string>
+  <string name="screen_preview_result">Preview result</string>
+  <string name="screen_err_too_big">This PDF is too big to work on in one go on this phone. Try splitting it first.</string>
+  <string name="screen_err_generic">Something went wrong with this PDF.</string>
+  <plurals name="screen_files_saved">
+    <item quantity="one">%d file saved</item>
+    <item quantity="other">%d files saved</item>
+  </plurals>
+  <string name="screen_saved">Saved</string>
+  <string name="screen_open_files">Open Files</string>
+  <string name="screen_share_zip">Share all as one ZIP</string>
+  <string name="screen_use_another">Use another file</string>
+  <string name="screen_preview">Preview</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="one">This makes %d file. Tap one to open it.</item>
+    <item quantity="other">This makes %d files. Tap one to open it.</item>
+  </plurals>
+  <string name="screen_save_as">Save as</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="one">Each of the %d file starts with this name.</item>
+    <item quantity="other">Each of the %d files starts with this name.</item>
+  </plurals>
+  <string name="screen_saved_in_files">Saved in Files.</string>
+  <string name="screen_file_name">File name</string>
+  <string name="screen_move_earlier">Move earlier</string>
+  <string name="screen_move_later">Move later</string>
+  <string name="screen_pw_unlock_body">Enter the password for “%1$s” to use it here.</string>
+  <string name="screen_skip">Skip</string>
+  <string name="screen_unlock">Unlock</string>
+
+  <!-- Organize -->
+  <string name="screen_organize_empty">Your pages appear here once you choose a PDF.</string>
+  <string name="screen_err_read_damaged">Could not read this PDF. It may be damaged or password-protected.</string>
+  <plurals name="screen_keeping">
+    <item quantity="one">Keeping %1$d of %2$d page. Hold a page to drag it.</item>
+    <item quantity="other">Keeping %1$d of %2$d pages. Hold a page to drag it.</item>
+  </plurals>
+  <string name="screen_reset">Reset</string>
+  <string name="screen_keep_page">Keep page %1$d</string>
+  <string name="screen_rotate_page">Rotate page %1$d</string>
+  <string name="screen_remove_page">Remove page %1$d, position %2$d</string>
+
+  <!-- Watermark -->
+  <string name="screen_wm_choose">Choose a PDF to preview the watermark on its first page.</string>
+  <string name="screen_preview_page1">Preview · page 1</string>
+
+  <!-- Workflow -->
+  <string name="screen_step_unavailable">Unavailable step</string>
+  <string name="screen_remove_step">Remove step</string>
+  <string name="screen_reorder">Reorder</string>
+  <string name="screen_workflow_hint_steps">Steps run top to bottom. Merge and Mix combine all files; other steps run on each file. Drag the handles to reorder. Add another:</string>
+  <string name="screen_workflow_hint_empty">Pick the steps to run, in order. Choose several PDFs to merge them first.</string>
+
+  <!-- Page editors: page bar -->
+  <string name="screen_prev_page">Previous page</string>
+  <string name="screen_next_page">Next page</string>
+
+  <!-- Redact -->
+  <string name="screen_redact_choose">Choose a PDF, then drag across anything you want blacked out.</string>
+  <string name="screen_clear_page">Clear page</string>
+  <!-- %1$s is a count of areas, %2$s a count of pages, e.g. "2 areas on 1 page" -->
+  <string name="screen_redact_summary">%1$s on %2$s will be blacked out. Tap a box to remove it.</string>
+  <string name="screen_redact_drag">Drag across anything you want blacked out.</string>
+  <string name="screen_redact_note">Pages you mark become images, so nothing under a box can be copied, searched or uncovered.</string>
+
+  <!-- Crop and resize -->
+  <string name="screen_crop_choose">Choose a PDF, then pull the corners in to keep just part of the page.</string>
+  <string name="screen_resize_note">Every page is scaled to fit the size above, keeping its shape. Nothing is cut off.</string>
+  <string name="screen_auto_progress">%1$d of %2$d…</string>
+  <string name="screen_cropping">Cropping…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="one">Auto crop trimmed %1$d page of %2$d. Drag any corner to adjust.</item>
+    <item quantity="other">Auto crop trimmed %1$d pages of %2$d. Drag any corner to adjust.</item>
+  </plurals>
+  <string name="screen_trimmed">Trimmed. Drag any corner to adjust.</string>
+  <string name="screen_nothing_all">Nothing to trim: every page already runs to its edges.</string>
+  <string name="screen_nothing_page">Nothing to trim: this page already runs to its edges.</string>
+  <string name="screen_err_auto_crop">Auto crop could not read this PDF.</string>
+  <string name="screen_apply_all">Apply to all</string>
+  <string name="screen_reset_page">Reset page</string>
+  <string name="screen_auto_crop">Auto crop</string>
+  <string name="screen_auto_crop_all">Auto crop all</string>
+  <plurals name="screen_cropped">
+    <item quantity="one">%d page cropped. Every page has its own frame — leave one alone to keep it whole.</item>
+    <item quantity="other">%d pages cropped. Every page has its own frame — leave one alone to keep it whole.</item>
+  </plurals>
+  <string name="screen_crop_hint">Pull the corners in, or tap Auto crop to trim the margins. Every page has its own frame.</string>
+
+  <!-- Fill and sign -->
+  <string name="screen_fill_choose">Choose a PDF, then type on it and drop your signature where it belongs.</string>
+  <string name="screen_pen_black">Black</string>
+  <string name="screen_pen_blue">Blue</string>
+  <string name="screen_pen_red">Red</string>
+  <string name="screen_pen_green">Green</string>
+  <string name="screen_pen_grey">Grey</string>
+  <string name="screen_edit_text">Edit text</string>
+  <string name="screen_smaller">Smaller</string>
+  <string name="screen_bigger">Bigger</string>
+  <string name="screen_colour">Colour</string>
+  <string name="screen_opacity">Opacity</string>
+  <string name="screen_rotate">Rotate</string>
+  <string name="screen_turn_left">Turn left</string>
+  <string name="screen_turn_right">Turn right</string>
+  <string name="screen_straighten">Straighten</string>
+  <!-- Button: add a line of text to the page -->
+  <string name="screen_text">Text</string>
+  <string name="screen_signature">Signature</string>
+  <!-- Button: add a picture to the page -->
+  <string name="screen_picture">Picture</string>
+  <string name="screen_err_picture_format">Pick a JPEG or PNG picture. HEIC, WebP and other formats can’t go into a PDF here.</string>
+  <plurals name="screen_items_added">
+    <item quantity="one">%d item added. Drag anything to move it; tap it to resize, recolour, fade or turn it.</item>
+    <item quantity="other">%d items added. Drag anything to move it; tap it to resize, recolour, fade or turn it.</item>
+  </plurals>
+  <string name="screen_fill_empty">Add a line of text or a picture of your signature, then drag it where it belongs.</string>
+  <string name="screen_add_text">Add text</string>
+  <string name="screen_text_placeholder">Type what goes on the page</string>
+  <string name="screen_add">Add</string>
+  <string name="screen_err_text_latin">Text on the page can only use Latin letters, numbers and common symbols.</string>
+  <string name="screen_err_text_dropped">Some characters can’t be written on a PDF page and were left out.</string>
+
+  <!-- Signature pad -->
+  <string name="screen_sig_title">Your signature</string>
+  <string name="screen_sig_drawing">Sign with your finger. It\'s saved on this phone for next time.</string>
+  <string name="screen_sig_saved">Saved on this phone.</string>
+  <string name="screen_sign_here">Sign here</string>
+  <string name="screen_sig_saved_desc">Your saved signature</string>
+  <string name="screen_clear">Clear</string>
+  <string name="screen_save_use">Save &amp; use</string>
+  <string name="screen_draw_new">Draw new</string>
+  <string name="screen_use_it">Use it</string>
+
+  <!-- Viewer -->
+  <string name="screen_err_open">This PDF couldn’t be opened. It may be damaged.</string>
+  <string name="screen_err_save_markup">Couldn\'t save the markup: %1$s</string>
+  <string name="screen_unknown_error">unknown error</string>
+  <string name="screen_close_markup">Close markup</string>
+  <string name="screen_select_or_draw">Select text or draw</string>
+  <string name="screen_close_search">Close search</string>
+  <string name="screen_search_hint">Search in this PDF</string>
+  <string name="screen_prev_match">Previous match</string>
+  <string name="screen_next_match">Next match</string>
+  <string name="screen_search">Search</string>
+  <string name="screen_mark_up">Mark up</string>
+  <string name="screen_pdf_tools">Tools for this PDF</string>
+  <string name="screen_more">More</string>
+  <string name="screen_page_thumbnails">Page thumbnails</string>
+  <string name="screen_discard_markup">Discard markup?</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="one">%d mark you haven\'t saved will be lost.</item>
+    <item quantity="other">%d marks you haven\'t saved will be lost.</item>
+  </plurals>
+  <string name="screen_use_tool">Use a tool on this PDF</string>
+  <string name="screen_print">Print</string>
+  <string name="screen_open_other_app">Open in another app</string>
+  <string name="screen_pw_open_body">Enter the password for “%1$s” to open it.</string>
+</resources>

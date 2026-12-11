@@ -2,6 +2,8 @@ package com.sammyi57.pdftools
 
 import android.graphics.PointF
 import android.graphics.RectF
+import androidx.annotation.StringRes
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -47,10 +49,10 @@ import java.util.Calendar
 // Positions are page points from the top-left, as the viewer reports them.
 // ponytail: rotated pages aren't mapped yet (marks land unrotated); handle /Rotate when someone hits it.
 
-enum class MarkKind(val label: String, val glyph: Int, val subtype: String) {
-  Highlight("Highlight", I.marker, PDAnnotationTextMarkup.SUB_TYPE_HIGHLIGHT),
-  Underline("Underline", I.formatUnderline, PDAnnotationTextMarkup.SUB_TYPE_UNDERLINE),
-  Strike("Strike out", I.formatStrikethrough, PDAnnotationTextMarkup.SUB_TYPE_STRIKEOUT),
+enum class MarkKind(@StringRes val labelRes: Int, val glyph: Int, val subtype: String) {
+  Highlight(R.string.tools_mark_highlight, I.marker, PDAnnotationTextMarkup.SUB_TYPE_HIGHLIGHT),
+  Underline(R.string.tools_mark_underline, I.formatUnderline, PDAnnotationTextMarkup.SUB_TYPE_UNDERLINE),
+  Strike(R.string.tools_mark_strike, I.formatStrikethrough, PDAnnotationTextMarkup.SUB_TYPE_STRIKEOUT),
 }
 
 sealed interface Mark { val page: Int; val color: Int }
@@ -122,16 +124,17 @@ fun Modifier.penInput(state: PdfViewerState, color: Int, onLive: (InkMark?) -> U
 fun MarkupBar(hasSelection: Boolean, pen: Boolean, color: Int, onMark: (MarkKind) -> Unit, onPen: () -> Unit, onColor: (Int) -> Unit) {
   Column(Modifier.background(c.panel.copy(alpha = 0.95f), androidx.compose.foundation.shape.RoundedCornerShape(Radius.card)).padding(6.dp)) {
     Row(verticalAlignment = Alignment.CenterVertically) {
-      MarkKind.entries.forEach { k -> IconBtn(k.glyph, 22.dp, if (hasSelection) c.onPanel else c.onPanel.copy(alpha = 0.35f), k.label, enabled = hasSelection) { onMark(k) } }
+      MarkKind.entries.forEach { k -> IconBtn(k.glyph, 22.dp, if (hasSelection) c.onPanel else c.onPanel.copy(alpha = 0.35f), stringResource(k.labelRes), enabled = hasSelection) { onMark(k) } }
       Box(Modifier.padding(horizontal = 4.dp).size(1.dp, 24.dp).background(c.onPanel.copy(alpha = 0.2f)))
-      Box(Modifier.background(if (pen) c.accent else Color.Transparent, CircleShape)) { IconBtn(I.draw, 22.dp, if (pen) c.onAccent else c.onPanel, if (pen) "Stop drawing" else "Draw") { onPen() } }
+      Box(Modifier.background(if (pen) c.accent else Color.Transparent, CircleShape)) { IconBtn(I.draw, 22.dp, if (pen) c.onAccent else c.onPanel, stringResource(if (pen) R.string.tools_mark_stop_drawing else R.string.tools_mark_draw)) { onPen() } }
     }
     if (pen) Row(
       Modifier.padding(top = 4.dp, start = 6.dp).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
+      val penColour = stringResource(R.string.tools_mark_pen_colour)
       INKS.forEach { ink ->
         Box(
-          Modifier.size(24.dp).tap(shape = CircleShape, scaleTo = 0.85f, label = "Pen colour") { onColor(ink) }.background(Color(ink), CircleShape)
+          Modifier.size(24.dp).tap(shape = CircleShape, scaleTo = 0.85f, label = penColour) { onColor(ink) }.background(Color(ink), CircleShape)
             .border(if (ink == color) 2.5.dp else 1.dp, if (ink == color) c.onPanel else c.onPanel.copy(alpha = 0.3f), CircleShape),
         )
       }

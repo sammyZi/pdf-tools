@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">Pindai</string>
+  <string name="tools_section_combine">Gabung &amp; pisah</string>
+  <string name="tools_section_arrange">Atur halaman</string>
+  <string name="tools_section_fill">Isi &amp; beri coretan</string>
+  <string name="tools_section_protect">Lindungi &amp; perkecil</string>
+  <string name="tools_section_automate">Otomatis</string>
+
+  <string name="tools_scan_title">Pindai Dokumen</string>
+  <string name="tools_scan_desc">Gunakan kamera untuk memindai dokumen apa pun dan ekspor sebagai PDF, diproses di ponsel Anda.</string>
+  <string name="tools_scan_cta">Buat PDF</string>
+  <string name="tools_scan_doing">Membuat PDF</string>
+
+  <string name="tools_workflow_title">Pembuat Alur Kerja PDF</string>
+  <string name="tools_workflow_desc">Pilih satu atau lebih PDF, lalu rangkai alat apa pun secara berurutan — gabung, watermark, kompres, pisah, dan lainnya sekaligus.</string>
+  <string name="tools_workflow_cta">Jalankan alur kerja</string>
+  <string name="tools_workflow_doing">Menjalankan langkah Anda</string>
+
+  <string name="tools_merge_title">Gabungkan PDF</string>
+  <string name="tools_merge_desc">Gabungkan beberapa PDF menjadi satu dokumen. Urutkan file sebelum menggabungkan.</string>
+  <string name="tools_merge_cta">Gabungkan PDF</string>
+  <string name="tools_merge_doing">Menggabungkan</string>
+
+  <string name="tools_alternate_title">Selang-seling &amp; Campur PDF</string>
+  <string name="tools_alternate_desc">Selang-selingkan halaman dari dua atau lebih PDF, satu halaman dari masing-masing secara bergantian.</string>
+  <string name="tools_alternate_cta">Campur halaman</string>
+  <string name="tools_alternate_doing">Menyelang-selingkan halaman</string>
+
+  <string name="tools_compress_title">Kompres PDF</string>
+  <string name="tools_compress_desc">Perkecil foto dan pindaian di dalam PDF agar file jauh lebih kecil. Teks tetap tajam.</string>
+  <string name="tools_compress_cta">Kompres PDF</string>
+  <string name="tools_compress_doing">Mengompres ulang gambar</string>
+
+  <string name="tools_split_title">Pisah PDF</string>
+  <string name="tools_split_desc">Pisahkan PDF menjadi halaman terpisah atau ambil rentang tertentu.</string>
+  <string name="tools_split_cta">Pisah PDF</string>
+  <string name="tools_split_doing">Memisahkan</string>
+
+  <string name="tools_split_text_title">Pisah PDF berdasarkan Teks</string>
+  <string name="tools_split_text_desc">Mulai file baru di setiap halaman yang memuat frasa pilihan Anda.</string>
+  <string name="tools_split_text_cta">Pisah berdasarkan teks</string>
+  <string name="tools_split_text_doing">Membaca setiap halaman</string>
+
+  <string name="tools_split_bookmarks_title">Pisah PDF berdasarkan Bookmark</string>
+  <string name="tools_split_bookmarks_desc">Ubah setiap bab atau bagian yang di-bookmark menjadi file PDF sendiri.</string>
+  <string name="tools_split_bookmarks_cta">Pisah berdasarkan bookmark</string>
+  <string name="tools_split_bookmarks_doing">Membaca bookmark</string>
+
+  <string name="tools_split_half_title">Pisah PDF Menjadi Dua</string>
+  <string name="tools_split_half_desc">Potong PDF menjadi dua file, atau iris setiap halaman di tengah untuk pindaian buku.</string>
+  <string name="tools_split_half_cta">Pisah menjadi dua</string>
+  <string name="tools_split_half_doing">Memotong halaman</string>
+
+  <string name="tools_split_size_title">Pisah PDF berdasarkan Ukuran</string>
+  <string name="tools_split_size_desc">Pecah PDF besar menjadi bagian yang masing-masing berukuran di bawah batas ukuran file.</string>
+  <string name="tools_split_size_cta">Pisah berdasarkan ukuran</string>
+  <string name="tools_split_size_doing">Mengukur bagian</string>
+
+  <string name="tools_organize_title">Atur Halaman</string>
+  <string name="tools_organize_desc">Putar, hapus, urutkan ulang, atau susun ulang halaman PDF dengan mudah.</string>
+  <string name="tools_organize_cta">Simpan halaman</string>
+  <string name="tools_organize_doing">Menyimpan urutan halaman Anda</string>
+
+  <string name="tools_rotate_title">Putar PDF</string>
+  <string name="tools_rotate_desc">Putar halaman satu per satu atau seluruh PDF — 90°, 180°, 270°.</string>
+  <string name="tools_rotate_cta">Putar PDF</string>
+  <string name="tools_rotate_doing">Memutar</string>
+
+  <string name="tools_flip_title">Balik PDF</string>
+  <string name="tools_flip_desc">Cerminkan setiap halaman PDF secara horizontal, vertikal, atau keduanya.</string>
+  <string name="tools_flip_cta">Balik PDF</string>
+  <string name="tools_flip_doing">Mencerminkan halaman</string>
+
+  <string name="tools_nup_title">Beberapa Halaman per Lembar</string>
+  <string name="tools_nup_desc">Letakkan 2, 4, 6, 9, atau 16 halaman PDF di satu lembar untuk menghemat kertas.</string>
+  <string name="tools_nup_cta">Susun di lembar</string>
+  <string name="tools_nup_doing">Menyusun lembar</string>
+
+  <string name="tools_crop_title">Potong &amp; Ubah Ukuran</string>
+  <string name="tools_crop_desc">Pangkas margin otomatis atau tarik sudut ke dalam untuk menyimpan bagian yang Anda mau, atau ubah ukuran setiap halaman ke ukuran standar (A4, Letter).</string>
+  <string name="tools_crop_cta">Terapkan</string>
+  <string name="tools_crop_doing">Mengubah ukuran halaman</string>
+
+  <string name="tools_zip_title">PDF ke ZIP</string>
+  <string name="tools_zip_desc">Gabungkan beberapa PDF menjadi satu arsip ZIP terkompresi.</string>
+  <string name="tools_zip_cta">Buat ZIP</string>
+  <string name="tools_zip_doing">Mengompres</string>
+
+  <string name="tools_fill_sign_title">Isi &amp; Tanda Tangani</string>
+  <string name="tools_fill_sign_desc">Ketik langsung di formulir dan letakkan gambar tanda tangan Anda di mana saja pada halaman mana pun — formulir asli atau hasil pindainya.</string>
+  <string name="tools_fill_sign_cta">Terapkan</string>
+  <string name="tools_fill_sign_doing">Menulis di halaman</string>
+
+  <string name="tools_watermark_title">Tambah Watermark</string>
+  <string name="tools_watermark_desc">Cap teks diagonal seperti CONFIDENTIAL atau DRAFT di setiap halaman.</string>
+  <string name="tools_watermark_cta">Tambah watermark</string>
+  <string name="tools_watermark_doing">Memberi cap setiap halaman</string>
+
+  <string name="tools_page_numbers_title">Tambah Nomor Halaman</string>
+  <string name="tools_page_numbers_desc">Beri nomor setiap halaman di bawah, kiri, tengah, atau kanan.</string>
+  <string name="tools_page_numbers_cta">Tambah nomor halaman</string>
+  <string name="tools_page_numbers_doing">Memberi nomor halaman</string>
+
+  <string name="tools_redact_title">Redaksi PDF</string>
+  <string name="tools_redact_desc">Hitamkan nama, nomor, atau apa pun yang pribadi secara permanen, sehingga tidak bisa disalin, dicari, atau dibuka.</string>
+  <string name="tools_redact_cta">Redaksi PDF</string>
+  <string name="tools_redact_doing">Menghitamkan</string>
+
+  <string name="tools_ocr_title">OCR PDF Hasil Pindai</string>
+  <string name="tools_ocr_desc">Baca teks dalam PDF hasil pindai dan letakkan secara tak terlihat di atas halaman, sehingga bisa dicari, dipilih, dan disalin. Berjalan di ponsel Anda.</string>
+  <string name="tools_ocr_cta">Buat bisa dicari</string>
+  <string name="tools_ocr_doing">Membaca setiap halaman</string>
+
+  <string name="tools_unlock_title">Hapus Kata Sandi</string>
+  <string name="tools_unlock_desc">Simpan salinan PDF terkunci yang bisa dibuka tanpa kata sandinya dan tanpa batasan.</string>
+  <string name="tools_unlock_cta">Hapus kata sandi</string>
+  <string name="tools_unlock_doing">Membuka kunci</string>
+
+  <string name="tools_metadata_title">Edit Detail PDF</string>
+  <string name="tools_metadata_desc">Ubah judul, penulis, subjek, dan kata kunci yang ditampilkan aplikasi lain dan Drive untuk PDF.</string>
+  <string name="tools_metadata_cta">Simpan detail</string>
+  <string name="tools_metadata_doing">Menyimpan detail</string>
+
+  <string name="tools_password_title">Atur Kata Sandi</string>
+  <string name="tools_password_desc">Kunci PDF sehingga meminta kata sandi sebelum dibuka.</string>
+  <string name="tools_password_cta">Atur kata sandi</string>
+  <string name="tools_password_doing">Mengenkripsi</string>
+
+  <string name="tools_step_resize_pages">Ubah ukuran halaman</string>
+  <string name="tools_opt_compress_by">Kompres dengan</string>
+  <string name="tools_opt_level">Tingkat</string>
+  <string name="tools_opt_fit_size">Sesuaikan agar di bawah ukuran</string>
+  <string name="tools_opt_compression_level">Tingkat kompresi</string>
+  <string name="tools_opt_light">Ringan</string>
+  <string name="tools_opt_balanced">Seimbang</string>
+  <string name="tools_opt_strong">Kuat</string>
+  <string name="tools_opt_fit_under_mb">Maks (MB)</string>
+  <string name="tools_opt_watermark_text">Teks watermark</string>
+  <string name="tools_opt_size">Ukuran</string>
+  <string name="tools_opt_small">Kecil</string>
+  <string name="tools_opt_medium">Sedang</string>
+  <string name="tools_opt_large">Besar</string>
+  <string name="tools_opt_opacity">Opasitas</string>
+  <string name="tools_opt_position">Posisi</string>
+  <string name="tools_opt_left">Kiri</string>
+  <string name="tools_opt_center">Tengah</string>
+  <string name="tools_opt_right">Kanan</string>
+  <string name="tools_opt_format">Format</string>
+  <string name="tools_opt_page_of_n">Halaman 1 dari N</string>
+  <string name="tools_opt_rotate_by">Putar searah jarum jam sebesar</string>
+  <string name="tools_opt_mirror">Cermin</string>
+  <string name="tools_opt_horizontal">Horizontal</string>
+  <string name="tools_opt_vertical">Vertikal</string>
+  <string name="tools_opt_both">Keduanya</string>
+  <string name="tools_opt_pages_per_sheet">Halaman per lembar</string>
+  <string name="tools_opt_mode">Mode</string>
+  <string name="tools_opt_crop_pages">Potong halaman</string>
+  <string name="tools_opt_page_size">Ukuran halaman</string>
+  <string name="tools_opt_reverse_later">Balik file berikutnya (sisi belakang pindaian dupleks)</string>
+  <string name="tools_opt_split_into">Pisah menjadi</string>
+  <string name="tools_opt_every_page">Setiap halaman</string>
+  <string name="tools_opt_custom_ranges">Rentang kustom</string>
+  <string name="tools_opt_page_ranges">Rentang halaman — satu file per rentang</string>
+  <string name="tools_opt_phrase">Mulai file baru di halaman yang berisi</string>
+  <string name="tools_opt_phrase_hint">mis. No. Faktur</string>
+  <string name="tools_opt_how_to_split">Cara memisahkan</string>
+  <string name="tools_opt_two_files">Dua file</string>
+  <string name="tools_opt_left_right">Kiri | Kanan</string>
+  <string name="tools_opt_top_bottom">Atas / Bawah</string>
+  <string name="tools_opt_max_part_mb">Ukuran maks per bagian (MB)</string>
+  <string name="tools_opt_pages_blank_all">Halaman (kosongkan untuk semua)</string>
+  <string name="tools_opt_pages_hint">mis. 1, 3-5</string>
+  <string name="tools_opt_thin_lines">Garis tipis di antara halaman</string>
+  <string name="tools_opt_password">Kata sandi</string>
+  <string name="tools_opt_password_hint">Ketik kata sandi</string>
+
+  <string name="tools_section_n">Bagian %1$d</string>
+  <string name="tools_front_matter">Bagian depan</string>
+
+  <string name="tools_mark_highlight">Sorot</string>
+  <string name="tools_mark_underline">Garis bawahi</string>
+  <string name="tools_mark_strike">Coret</string>
+  <string name="tools_mark_stop_drawing">Berhenti menggambar</string>
+  <string name="tools_mark_draw">Gambar</string>
+  <string name="tools_mark_pen_colour">Warna pena</string>
+
+  <string name="tools_err_add_step">Tambahkan minimal satu langkah.</string>
+  <string name="tools_err_step_gone">Salah satu langkah di alur kerja ini sudah tidak tersedia. Hapus lalu coba lagi.</string>
+  <string name="tools_err_open_scanner">Buka pemindai dari tombol Pindai.</string>
+  <string name="tools_err_add_text_or_picture">Tambahkan teks atau gambar ke halaman dulu.</string>
+  <string name="tools_err_picture_gone">Gambar yang Anda tambahkan di halaman %1$d tidak lagi tersedia. Hapus lalu tambahkan lagi.</string>
+  <string name="tools_err_redact_area">Tarik di atas minimal satu area untuk dihitamkan.</string>
+  <string name="tools_err_enter_password">Masukkan kata sandi.</string>
+  <string name="tools_err_already_password">PDF ini sudah punya kata sandi.</string>
+  <string name="tools_err_pdf_locked">PDF ini dilindungi kata sandi. Buka kuncinya dulu.</string>
+  <string name="tools_err_pdf_unreadable">Tidak dapat membaca PDF ini. File mungkin rusak.</string>
+  <string name="tools_err_enter_ranges">Masukkan rentang halaman, mis. 1-3, 5</string>
+  <string name="tools_err_range_outside">\"%1$s\" di luar halaman 1–%2$d</string>
+  <string name="tools_err_enter_fit_size">Masukkan ukuran maksimum dalam MB.</string>
+  <string name="tools_err_enter_phrase">Masukkan frasa tempat memisahkan.</string>
+  <string name="tools_err_phrase_not_found">\"%1$s\" tidak ditemukan di halaman mana pun. Jika ini hasil pindai, jalankan OCR PDF Hasil Pindai dulu.</string>
+  <string name="tools_err_no_bookmarks">PDF ini tidak punya bookmark untuk dijadikan dasar pemisahan.</string>
+  <string name="tools_err_need_two_pages">Perlu minimal 2 halaman untuk dipisah menjadi dua.</string>
+  <string name="tools_err_enter_size_limit">Masukkan batas ukuran dalam MB.</string>
+  <string name="tools_err_per_sheet">Pilih 2, 4, 6, 9, atau 16 halaman per lembar.</string>
+  <string name="tools_err_crop_choose">Tarik sudut halaman ke dalam, atau ketuk Potong otomatis, untuk memilih bagian yang disimpan.</string>
+  <string name="tools_err_crop_small">Potongan di halaman %1$d terlalu kecil.</string>
+  <string name="tools_err_enter_watermark">Masukkan teks watermark.</string>
+  <string name="tools_err_watermark_latin">Watermark hanya bisa memakai huruf Latin, angka, dan simbol umum.</string>
+  <string name="tools_err_keep_one_page">Simpan minimal satu halaman.</string>
+  <string name="tools_err_picture_unreadable">Gambar di halaman %1$d tidak dapat dibaca.</string>
+  <string name="tools_err_picture_type">Gambar di halaman %1$d bukan JPEG atau PNG. Pilih yang lain.</string>
+  <string name="tools_err_read_file">Tidak dapat membaca %1$s</string>
+  <string name="tools_err_ocr_has_text">PDF ini sudah punya teks di setiap halaman. Buka di penampil dan tahan sebuah kata untuk memilih dan menyalinnya.</string>
+  <string name="tools_err_ocr_none">Tidak ada teks yang bisa dibaca di halaman. Mungkin kosong, tulisan tangan, atau terlalu buram atau kecil.</string>
+</resources>

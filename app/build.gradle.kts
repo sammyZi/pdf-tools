@@ -66,6 +66,8 @@ android {
     targetCompatibility = JavaVersion.VERSION_17
   }
   buildFeatures { compose = true }
+  // The app follows the phone's language; on Android 13+ it can also be picked per app in system settings.
+  androidResources { generateLocaleConfig = true }
   packaging { jniLibs { useLegacyPackaging = true } }
 }
 

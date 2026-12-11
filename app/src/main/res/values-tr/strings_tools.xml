@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">Yakala</string>
+  <string name="tools_section_combine">Birleştir &amp; böl</string>
+  <string name="tools_section_arrange">Sayfaları düzenle</string>
+  <string name="tools_section_fill">Doldur &amp; işaretle</string>
+  <string name="tools_section_protect">Koru &amp; küçült</string>
+  <string name="tools_section_automate">Otomatikleştir</string>
+
+  <string name="tools_scan_title">Belge Tara</string>
+  <string name="tools_scan_desc">Herhangi bir belgeyi kameranızla tarayıp PDF olarak dışa aktarın; işlem telefonunuzda yapılır.</string>
+  <string name="tools_scan_cta">PDF oluştur</string>
+  <string name="tools_scan_doing">PDF oluşturuluyor</string>
+
+  <string name="tools_workflow_title">PDF İş Akışı Oluşturucu</string>
+  <string name="tools_workflow_desc">Bir veya daha fazla PDF seçin, sonra araçları sırayla zincirleyin — birleştirme, filigran, sıkıştırma, bölme ve daha fazlası tek seferde.</string>
+  <string name="tools_workflow_cta">İş akışını çalıştır</string>
+  <string name="tools_workflow_doing">Adımlarınız çalıştırılıyor</string>
+
+  <string name="tools_merge_title">PDF\'leri Birleştir</string>
+  <string name="tools_merge_desc">Birden çok PDF\'i tek bir belgede birleştirin. Birleştirmeden önce dosyaların sırasını değiştirin.</string>
+  <string name="tools_merge_cta">PDF\'leri birleştir</string>
+  <string name="tools_merge_doing">Birleştiriliyor</string>
+
+  <string name="tools_alternate_title">Alternatif &amp; Karışık PDF</string>
+  <string name="tools_alternate_desc">İki veya daha fazla PDF\'in sayfalarını sırayla, her birinden birer sayfa olacak şekilde iç içe geçirin.</string>
+  <string name="tools_alternate_cta">Sayfaları karıştır</string>
+  <string name="tools_alternate_doing">Sayfalar iç içe geçiriliyor</string>
+
+  <string name="tools_compress_title">PDF\'i Sıkıştır</string>
+  <string name="tools_compress_desc">PDF içindeki fotoğrafları ve taramaları küçülterek dosyayı çok daha küçük yapın. Metin keskin kalır.</string>
+  <string name="tools_compress_cta">PDF\'i sıkıştır</string>
+  <string name="tools_compress_doing">Görüntüler yeniden sıkıştırılıyor</string>
+
+  <string name="tools_split_title">PDF\'i Böl</string>
+  <string name="tools_split_desc">PDF\'i tek tek sayfalara ayırın veya belirli aralıkları çıkarın.</string>
+  <string name="tools_split_cta">PDF\'i böl</string>
+  <string name="tools_split_doing">Bölünüyor</string>
+
+  <string name="tools_split_text_title">PDF\'i Metne Göre Böl</string>
+  <string name="tools_split_text_desc">Seçtiğiniz bir ifade içeren her sayfada yeni bir dosya başlatın.</string>
+  <string name="tools_split_text_cta">Metne göre böl</string>
+  <string name="tools_split_text_doing">Her sayfa okunuyor</string>
+
+  <string name="tools_split_bookmarks_title">PDF\'i Yer İmlerine Göre Böl</string>
+  <string name="tools_split_bookmarks_desc">Her bölümü veya yer imi eklenmiş kısmı kendi PDF dosyasına dönüştürün.</string>
+  <string name="tools_split_bookmarks_cta">Yer imlerine göre böl</string>
+  <string name="tools_split_bookmarks_doing">Yer imleri okunuyor</string>
+
+  <string name="tools_split_half_title">PDF\'i Ortadan Böl</string>
+  <string name="tools_split_half_desc">Bir PDF\'i iki dosyaya ayırın veya kitap taramaları için her sayfayı ortadan ikiye bölün.</string>
+  <string name="tools_split_half_cta">Ortadan böl</string>
+  <string name="tools_split_half_doing">Sayfalar kesiliyor</string>
+
+  <string name="tools_split_size_title">PDF\'i Boyuta Göre Böl</string>
+  <string name="tools_split_size_desc">Büyük bir PDF\'i, her biri belirli bir dosya boyutu sınırının altında kalan parçalara ayırın.</string>
+  <string name="tools_split_size_cta">Boyuta göre böl</string>
+  <string name="tools_split_size_doing">Parçalar ölçülüyor</string>
+
+  <string name="tools_organize_title">Sayfaları Düzenle</string>
+  <string name="tools_organize_desc">PDF sayfalarını döndürün, silin, sıralayın veya yeniden düzenleyin.</string>
+  <string name="tools_organize_cta">Sayfaları kaydet</string>
+  <string name="tools_organize_doing">Sayfa sıranız kaydediliyor</string>
+
+  <string name="tools_rotate_title">PDF\'i Döndür</string>
+  <string name="tools_rotate_desc">Tek tek sayfaları veya tüm PDF\'i döndürün — 90°, 180°, 270°.</string>
+  <string name="tools_rotate_cta">PDF\'i döndür</string>
+  <string name="tools_rotate_doing">Döndürülüyor</string>
+
+  <string name="tools_flip_title">PDF\'i Çevir</string>
+  <string name="tools_flip_desc">Bir PDF\'in her sayfasını yatay, dikey veya her ikisinde de aynalayın.</string>
+  <string name="tools_flip_cta">PDF\'i çevir</string>
+  <string name="tools_flip_doing">Sayfalar aynalanıyor</string>
+
+  <string name="tools_nup_title">Sayfa Başına Birden Çok Sayfa</string>
+  <string name="tools_nup_desc">Kâğıt tasarrufu için tek bir sayfaya 2, 4, 6, 9 veya 16 PDF sayfası yerleştirin.</string>
+  <string name="tools_nup_cta">Sayfalara yerleştir</string>
+  <string name="tools_nup_doing">Sayfalar düzenleniyor</string>
+
+  <string name="tools_crop_title">Kırp &amp; Boyutlandır</string>
+  <string name="tools_crop_desc">Kenar boşluklarını otomatik kırpın veya istediğiniz kısmı tutmak için köşeleri içeri çekin ya da her sayfayı standart bir boyuta (A4, Letter) getirin.</string>
+  <string name="tools_crop_cta">Uygula</string>
+  <string name="tools_crop_doing">Sayfalar boyutlandırılıyor</string>
+
+  <string name="tools_zip_title">PDF\'ten ZIP\'e</string>
+  <string name="tools_zip_desc">Birden çok PDF\'i tek bir sıkıştırılmış ZIP arşivinde toplayın.</string>
+  <string name="tools_zip_cta">ZIP oluştur</string>
+  <string name="tools_zip_doing">ZIP\'leniyor</string>
+
+  <string name="tools_fill_sign_title">Doldur &amp; İmzala</string>
+  <string name="tools_fill_sign_desc">Bir forma doğrudan yazın ve imzanızın resmini herhangi bir sayfaya, gerçek bir form veya taraması olsun, istediğiniz yere ekleyin.</string>
+  <string name="tools_fill_sign_cta">Uygula</string>
+  <string name="tools_fill_sign_doing">Sayfalara yazılıyor</string>
+
+  <string name="tools_watermark_title">Filigran Ekle</string>
+  <string name="tools_watermark_desc">Her sayfaya CONFIDENTIAL veya DRAFT gibi çapraz metin damgalayın.</string>
+  <string name="tools_watermark_cta">Filigran ekle</string>
+  <string name="tools_watermark_doing">Her sayfa damgalanıyor</string>
+
+  <string name="tools_page_numbers_title">Sayfa Numarası Ekle</string>
+  <string name="tools_page_numbers_desc">Her sayfayı altta, solda, ortada veya sağda numaralandırın.</string>
+  <string name="tools_page_numbers_cta">Sayfa numarası ekle</string>
+  <string name="tools_page_numbers_doing">Sayfalar numaralandırılıyor</string>
+
+  <string name="tools_redact_title">PDF\'i Karart</string>
+  <string name="tools_redact_desc">İsimleri, numaraları veya özel bilgileri kalıcı olarak karartın; böylece kopyalanamaz, aranamaz veya açığa çıkarılamaz.</string>
+  <string name="tools_redact_cta">PDF\'i karart</string>
+  <string name="tools_redact_doing">Karartılıyor</string>
+
+  <string name="tools_ocr_title">Taranmış PDF\'e OCR</string>
+  <string name="tools_ocr_desc">Taranmış bir PDF\'teki metni okuyun ve sayfaların üzerine görünmez olarak yerleştirin; böylece aranabilir, seçilebilir ve kopyalanabilir olur. Telefonunuzda çalışır.</string>
+  <string name="tools_ocr_cta">Aranabilir yap</string>
+  <string name="tools_ocr_doing">Her sayfa okunuyor</string>
+
+  <string name="tools_unlock_title">Parolayı Kaldır</string>
+  <string name="tools_unlock_desc">Parolası olmadan açılan ve kısıtlaması olmayan, kilitli bir PDF\'in kopyasını kaydedin.</string>
+  <string name="tools_unlock_cta">Parolayı kaldır</string>
+  <string name="tools_unlock_doing">Kilit açılıyor</string>
+
+  <string name="tools_metadata_title">PDF Ayrıntılarını Düzenle</string>
+  <string name="tools_metadata_desc">Diğer uygulamaların ve Drive\'ın bir PDF için gösterdiği başlığı, yazarı, konuyu ve anahtar kelimeleri değiştirin.</string>
+  <string name="tools_metadata_cta">Ayrıntıları kaydet</string>
+  <string name="tools_metadata_doing">Ayrıntılar kaydediliyor</string>
+
+  <string name="tools_password_title">Parola Ayarla</string>
+  <string name="tools_password_desc">PDF\'i açmadan önce parola isteyecek şekilde kilitleyin.</string>
+  <string name="tools_password_cta">Parola ayarla</string>
+  <string name="tools_password_doing">Şifreleniyor</string>
+
+  <string name="tools_step_resize_pages">Sayfaları boyutlandır</string>
+  <string name="tools_opt_compress_by">Şuna göre sıkıştır</string>
+  <string name="tools_opt_level">Düzey</string>
+  <string name="tools_opt_fit_size">Belirli bir boyutun altına sığdır</string>
+  <string name="tools_opt_compression_level">Sıkıştırma düzeyi</string>
+  <string name="tools_opt_light">Hafif</string>
+  <string name="tools_opt_balanced">Dengeli</string>
+  <string name="tools_opt_strong">Güçlü</string>
+  <string name="tools_opt_fit_under_mb">Şu boyutun altına sığdır (MB)</string>
+  <string name="tools_opt_watermark_text">Filigran metni</string>
+  <string name="tools_opt_size">Boyut</string>
+  <string name="tools_opt_small">Küçük</string>
+  <string name="tools_opt_medium">Orta</string>
+  <string name="tools_opt_large">Büyük</string>
+  <string name="tools_opt_opacity">Opaklık</string>
+  <string name="tools_opt_position">Konum</string>
+  <string name="tools_opt_left">Sol</string>
+  <string name="tools_opt_center">Orta</string>
+  <string name="tools_opt_right">Sağ</string>
+  <string name="tools_opt_format">Biçim</string>
+  <string name="tools_opt_page_of_n">Sayfa 1 / N</string>
+  <string name="tools_opt_rotate_by">Saat yönünde döndür</string>
+  <string name="tools_opt_mirror">Ayna</string>
+  <string name="tools_opt_horizontal">Yatay</string>
+  <string name="tools_opt_vertical">Dikey</string>
+  <string name="tools_opt_both">Her ikisi</string>
+  <string name="tools_opt_pages_per_sheet">Sayfa başına sayfa</string>
+  <string name="tools_opt_mode">Mod</string>
+  <string name="tools_opt_crop_pages">Sayfaları kırp</string>
+  <string name="tools_opt_page_size">Sayfa boyutu</string>
+  <string name="tools_opt_reverse_later">Sonraki dosyaları ters çevir (çift taraflı taramanın arka yüzleri)</string>
+  <string name="tools_opt_split_into">Şuna böl</string>
+  <string name="tools_opt_every_page">Her sayfa</string>
+  <string name="tools_opt_custom_ranges">Özel aralıklar</string>
+  <string name="tools_opt_page_ranges">Sayfa aralıkları — aralık başına bir dosya</string>
+  <string name="tools_opt_phrase">Şu ifadeyi içeren sayfalarda yeni dosya başlat</string>
+  <string name="tools_opt_phrase_hint">ör. Fatura No.</string>
+  <string name="tools_opt_how_to_split">Nasıl bölünsün</string>
+  <string name="tools_opt_two_files">İki dosya</string>
+  <string name="tools_opt_left_right">Sol | Sağ</string>
+  <string name="tools_opt_top_bottom">Üst / Alt</string>
+  <string name="tools_opt_max_part_mb">Parça başına en fazla boyut (MB)</string>
+  <string name="tools_opt_pages_blank_all">Sayfalar (tümü için boş bırakın)</string>
+  <string name="tools_opt_pages_hint">ör. 1, 3-5</string>
+  <string name="tools_opt_thin_lines">Sayfalar arasında ince çizgiler</string>
+  <string name="tools_opt_password">Parola</string>
+  <string name="tools_opt_password_hint">Bir parola yazın</string>
+
+  <string name="tools_section_n">Bölüm %1$d</string>
+  <string name="tools_front_matter">Ön kısım</string>
+
+  <string name="tools_mark_highlight">Vurgula</string>
+  <string name="tools_mark_underline">Altını çiz</string>
+  <string name="tools_mark_strike">Üstünü çiz</string>
+  <string name="tools_mark_stop_drawing">Çizmeyi durdur</string>
+  <string name="tools_mark_draw">Çiz</string>
+  <string name="tools_mark_pen_colour">Kalem rengi</string>
+
+  <string name="tools_err_add_step">En az bir adım ekleyin.</string>
+  <string name="tools_err_step_gone">Bu iş akışındaki bir adım artık kullanılamıyor. Kaldırıp yeniden deneyin.</string>
+  <string name="tools_err_open_scanner">Tarayıcıyı Tara düğmesinden açın.</string>
+  <string name="tools_err_add_text_or_picture">Önce bir sayfaya metin veya resim ekleyin.</string>
+  <string name="tools_err_picture_gone">%1$d. sayfaya eklediğiniz bir resim artık kullanılamıyor. Kaldırıp yeniden ekleyin.</string>
+  <string name="tools_err_redact_area">Karartmak için en az bir alanın üzerinden sürükleyin.</string>
+  <string name="tools_err_enter_password">Bir parola girin.</string>
+  <string name="tools_err_already_password">Bu PDF\'in zaten bir parolası var.</string>
+  <string name="tools_err_pdf_locked">Bu PDF parola korumalı. Önce kilidini açın.</string>
+  <string name="tools_err_pdf_unreadable">Bu PDF okunamadı. Dosya bozuk olabilir.</string>
+  <string name="tools_err_enter_ranges">Sayfa aralıklarını girin, ör. 1-3, 5</string>
+  <string name="tools_err_range_outside">\"%1$s\" 1–%2$d sayfaların dışında</string>
+  <string name="tools_err_enter_fit_size">Sığdırılacak boyutu MB cinsinden girin.</string>
+  <string name="tools_err_enter_phrase">Bölünecek ifadeyi girin.</string>
+  <string name="tools_err_phrase_not_found">\"%1$s\" hiçbir sayfada bulunamadı. Bu bir taramaysa önce üzerinde Taranmış PDF\'e OCR uygulayın.</string>
+  <string name="tools_err_no_bookmarks">Bu PDF\'te bölmek için yer imi yok.</string>
+  <string name="tools_err_need_two_pages">Ortadan bölmek için en az 2 sayfa gerekli.</string>
+  <string name="tools_err_enter_size_limit">MB cinsinden bir boyut sınırı girin.</string>
+  <string name="tools_err_per_sheet">Sayfa başına 2, 4, 6, 9 veya 16 sayfa seçin.</string>
+  <string name="tools_err_crop_choose">Tutulacak kısmı seçmek için bir sayfanın köşelerini içeri çekin veya Otomatik kırp\'a dokunun.</string>
+  <string name="tools_err_crop_small">%1$d. sayfadaki kırpma çok küçük.</string>
+  <string name="tools_err_enter_watermark">Filigran metni girin.</string>
+  <string name="tools_err_watermark_latin">Filigranlarda yalnızca Latin harfleri, rakamlar ve yaygın simgeler kullanılabilir.</string>
+  <string name="tools_err_keep_one_page">En az bir sayfa tutun.</string>
+  <string name="tools_err_picture_unreadable">%1$d. sayfadaki resim okunamadı.</string>
+  <string name="tools_err_picture_type">%1$d. sayfadaki resim bir JPEG veya PNG değil. Farklı bir resim seçin.</string>
+  <string name="tools_err_read_file">%1$s okunamadı</string>
+  <string name="tools_err_ocr_has_text">Bu PDF\'in her sayfasında zaten metin var. Görüntüleyicide açın ve bir kelimeyi seçip kopyalamak için basılı tutun.</string>
+  <string name="tools_err_ocr_none">Sayfalarda metin okunamadı. Boş, el yazısı olabilir ya da okunamayacak kadar bulanık veya küçük olabilir.</string>
+</resources>

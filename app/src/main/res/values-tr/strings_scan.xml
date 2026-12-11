@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">Değişiklikleriniz kaydedilsin mi?</string>
+  <string name="scan_save_scan_title">Bu tarama kaydedilsin mi?</string>
+  <string name="scan_edited_after_save">PDF\'i kaydettikten sonra bu taramayı düzenlediniz.</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="one">%d sayfa, henüz PDF olarak kaydedilmedi.</item>
+    <item quantity="other">%d sayfa, henüz PDF olarak kaydedilmedi.</item>
+  </plurals>
+  <string name="scan_update_pdf">PDF\'i güncelle</string>
+  <string name="scan_save_pdf">PDF\'i kaydet</string>
+  <string name="scan_keep_draft">Taslak olarak tut</string>
+  <string name="scan_discard_changes">Değişiklikleri at</string>
+  <string name="scan_discard_scan">Taramayı at</string>
+  <string name="scan_drafts_note">Taslaklar, uygulamayı kapatsanız bile Tara → Son taramalar bölümünde kalır.</string>
+  <string name="scan_continue_title">Kaydedilmemiş taramanıza devam edilsin mi?</string>
+  <plurals name="scan_pages">
+    <item quantity="one">%d sayfa</item>
+    <item quantity="other">%d sayfa</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">Düzenlemeye devam et</string>
+  <string name="scan_start_new">Yeni tarama başlat</string>
+  <string name="scan_discard_its_changes">Değişikliklerini at</string>
+  <string name="scan_discard_it">At</string>
+  <string name="scan_save_failed_title">PDF kaydedilemedi</string>
+  <string name="scan_ok">Tamam</string>
+  <string name="scan_error_generic">Bir sorun oluştu.</string>
+  <string name="scan_error_no_pages">PDF oluşturmak için en az bir sayfa gerekli.</string>
+  <string name="scan_default_name">Tarama %1$s</string>
+
+  <string name="scan_kind_whiteboard">Beyaz tahta</string>
+  <string name="scan_kind_book">Kitap</string>
+  <string name="scan_kind_document">Belge</string>
+  <string name="scan_kind_id_card">Kimlik kartı</string>
+  <string name="scan_kind_business_card">Kartvizit</string>
+
+  <string name="scan_status_whiteboard">Beyaz tahtanın tamamını çerçeveye sığdırın</string>
+  <string name="scan_status_capturing">Çekiliyor…</string>
+  <string name="scan_status_id_back">Kartı çevirin ve arkasını çekin</string>
+  <string name="scan_status_id_front">Kartın ön yüzünü çekin</string>
+  <string name="scan_status_manual">Sayfayı hizalayın ve deklanşöre dokunun</string>
+  <string name="scan_status_steady_capturing">Çekiliyor… sabit tutun</string>
+  <string name="scan_status_not_found">Belge bulunamadı. Elle çekin.</string>
+  <string name="scan_status_hold_steady">Sabit tutun</string>
+  <string name="scan_status_looking">Belge aranıyor</string>
+
+  <string name="scan_close">Kapat</string>
+  <string name="scan_retake_page">Sayfayı yeniden çek</string>
+  <string name="scan_recent_scans">Son taramalar</string>
+  <string name="scan_flash_off">Flaş kapalı</string>
+  <string name="scan_flash_auto">Flaş otomatik</string>
+  <string name="scan_flash_on">Flaş açık</string>
+  <string name="scan_no_front_flash">Ön kamerada flaş yok</string>
+  <string name="scan_switch_back">Arka kameraya geç</string>
+  <string name="scan_switch_front">Ön kameraya geç</string>
+  <string name="scan_auto_off_action">Otomatik çekimi kapat</string>
+  <string name="scan_auto_on_action">Otomatik çekimi aç</string>
+  <string name="scan_auto">Otomatik</string>
+  <string name="scan_manual">Elle</string>
+  <string name="scan_camera_access">Belge taramak için kameraya erişim izni verin.</string>
+  <string name="scan_open_settings">Ayarları aç</string>
+  <string name="scan_allow_camera">Kameraya izin ver</string>
+  <string name="scan_front_captured">Ön yüz çekildi</string>
+  <string name="scan_capture_back">Şimdi arka yüzü çekin</string>
+  <string name="scan_retake">Yeniden çek</string>
+  <string name="scan_open">Aç</string>
+  <string name="scan_share">Paylaş</string>
+  <string name="scan_import_gallery">Galeriden içe aktar</string>
+  <string name="scan_capture">Çek</string>
+  <plurals name="scan_review_pages">
+    <item quantity="one">%d sayfayı gözden geçir</item>
+    <item quantity="other">%d sayfayı gözden geçir</item>
+  </plurals>
+
+  <string name="scan_recent_empty">Yaptığınız taramalar burada görünür; böylece daha sonra yeniden düzenleyebilirsiniz.</string>
+  <string name="scan_state_draft">Taslak</string>
+  <string name="scan_state_unsaved">Kaydedilmemiş değişiklikler</string>
+  <string name="scan_state_saved">Kaydedildi</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">PDF\'i aç</string>
+  <string name="scan_delete_scan">Taramayı sil</string>
+  <string name="scan_delete_scan_title">Bu tarama silinsin mi?</string>
+  <string name="scan_delete_scan_msg">Fotoğraflar ve düzenlemeler kaldırılır. Daha önce kaydettiğiniz bir PDF Dosyalar\'da kalır.</string>
+  <string name="scan_delete">Sil</string>
+
+  <string name="scan_cancel_selection">Seçimi iptal et</string>
+  <string name="scan_selected">%d seçildi</string>
+  <string name="scan_select_all">Tümünü seç</string>
+  <string name="scan_back">Geri</string>
+  <string name="scan_rename">Yeniden adlandır</string>
+  <string name="scan_rename_title">Taramayı yeniden adlandır</string>
+  <string name="scan_add_pages">Sayfa ekle</string>
+  <string name="scan_page_size">Sayfa boyutu</string>
+  <string name="scan_apply_all">Tüm sayfalara uygula</string>
+  <string name="scan_applied_all">Tüm sayfalara uygulandı</string>
+  <string name="scan_done">Bitti</string>
+  <string name="scan_cancel">İptal</string>
+  <string name="scan_reset">Sıfırla</string>
+
+  <string name="scan_tool_add">Ekle</string>
+  <string name="scan_tool_crop">Kırp</string>
+  <string name="scan_tool_rotate">Döndür</string>
+  <string name="scan_tool_filters">Filtreler</string>
+  <string name="scan_tool_adjust">Ayarla</string>
+  <string name="scan_tool_cleanup">Temizle</string>
+  <string name="scan_tool_markup">İşaretle</string>
+  <string name="scan_tool_resize">Boyutlandır</string>
+  <string name="scan_tool_reorder">Sırala</string>
+  <string name="scan_tool_delete">Sil</string>
+
+  <string name="scan_reorder_title">Sayfaları sırala</string>
+  <string name="scan_reorder_hint">Bir sayfayı basılı tutun ve yeni bir yere sürükleyin.</string>
+  <string name="scan_delete_page_title">Bu sayfa silinsin mi?</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="one">%d sayfa silinsin mi?</item>
+    <item quantity="other">%d sayfa silinsin mi?</item>
+  </plurals>
+  <string name="scan_delete_page_msg">Bu, sayfayı taramadan kaldırır. Geri alınamaz.</string>
+  <string name="scan_reset_page_title">Bu sayfa sıfırlansın mı?</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="one">%d sayfa sıfırlansın mı?</item>
+    <item quantity="other">%d sayfa sıfırlansın mı?</item>
+  </plurals>
+  <string name="scan_reset_msg">Kırpma algılanan kenarlara geri döner; döndürme, filtre, parlaklık, kontrast, temizleme ve işaretlemeler temizlenir.</string>
+
+  <string name="scan_filter_original">Orijinal renk</string>
+  <string name="scan_filter_auto">Otomatik renk</string>
+  <string name="scan_filter_light">Açık metin</string>
+  <string name="scan_filter_gray">Gri tonlama</string>
+  <string name="scan_filter_whiteboard">Beyaz tahta</string>
+  <string name="scan_brightness">Parlaklık</string>
+  <string name="scan_contrast">Kontrast</string>
+
+  <string name="scan_size_fit">Orijinal boyut</string>
+  <string name="scan_size_a4_portrait">A4 Dikey</string>
+  <string name="scan_size_a4_landscape">A4 Yatay</string>
+  <string name="scan_size_a5_portrait">A5 Dikey</string>
+  <string name="scan_size_a5_landscape">A5 Yatay</string>
+  <string name="scan_size_letter_portrait">Letter Dikey</string>
+  <string name="scan_size_letter_landscape">Letter Yatay</string>
+  <string name="scan_size_legal_portrait">Legal Dikey</string>
+  <string name="scan_size_legal_landscape">Legal Yatay</string>
+
+  <string name="scan_side_front">Ön</string>
+  <string name="scan_side_back">Arka</string>
+  <string name="scan_auto_detect">Otomatik algıla</string>
+  <string name="scan_no_crop">Kırpma yok</string>
+
+  <string name="scan_brush">Fırça</string>
+  <string name="scan_area">Alan</string>
+  <string name="scan_pen">Kalem</string>
+  <string name="scan_rectangle">Dikdörtgen</string>
+  <string name="scan_ellipse">Elips</string>
+  <string name="scan_undo">Geri al</string>
+  <string name="scan_clear">Temizle</string>
+  <string name="scan_pen_size">Boyut %d</string>
+  <string name="scan_paper_color">Kâğıt rengi</string>
+  <string name="scan_swatch_auto">Otomatik</string>
+  <string name="scan_choose_color">Bir renk seçin</string>
+  <string name="scan_pick_color">Sayfadan bir renk seçin</string>
+  <string name="scan_hint_sampling">Sayfanın rengini kullanmak için sayfaya dokunun.</string>
+  <string name="scan_hint_cleanup">Lekelerin, parmak izlerinin veya işaretlerin üzerini boyayın. Otomatik, kâğıt rengini kullanır.</string>
+</resources>

@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">Opções</string>
+  <string name="screen_back">Voltar</string>
+  <string name="screen_save">Salvar</string>
+  <string name="screen_discard">Descartar</string>
+  <string name="screen_cancel">Cancelar</string>
+  <string name="screen_open">Abrir</string>
+  <string name="screen_share">Compartilhar</string>
+  <string name="screen_undo">Desfazer</string>
+  <string name="screen_remove">Remover</string>
+  <string name="screen_password">Senha</string>
+  <string name="screen_err_read">Não foi possível ler este PDF.</string>
+  <string name="screen_pw_title">PDF protegido por senha</string>
+  <string name="screen_pw_wrong">Essa senha não abriu o arquivo. Tente novamente.</string>
+  <string name="screen_show_password">Mostrar senha</string>
+  <string name="screen_hide_password">Ocultar senha</string>
+  <string name="screen_go_to_page">Ir para a página</string>
+  <string name="screen_page_number">Número da página</string>
+  <string name="screen_go">Ir</string>
+  <string name="screen_page_range">1 a %1$d</string>
+  <string name="screen_page_n">Página %1$d</string>
+  <string name="screen_page_of">Página %1$d de %2$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="one">%d página</item>
+    <item quantity="many">%d páginas</item>
+    <item quantity="other">%d páginas</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="one">%d área</item>
+    <item quantity="many">%d áreas</item>
+    <item quantity="other">%d áreas</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="one">%d marca</item>
+    <item quantity="many">%d marcas</item>
+    <item quantity="other">%d marcas</item>
+  </plurals>
+
+  <string name="screen_editor_organize">Organizar páginas</string>
+  <string name="screen_editor_workflow">Adicionar etapas</string>
+  <string name="screen_editor_redact">Marque o que será tarjado</string>
+  <string name="screen_editor_crop">Recortar ou redimensionar</string>
+  <string name="screen_editor_fillsign">Preencher e assinar</string>
+  <string name="screen_editor_details">Detalhes</string>
+
+  <string name="screen_detail_title">Título</string>
+  <string name="screen_detail_title_hint">Sem título</string>
+  <string name="screen_detail_author">Autor</string>
+  <string name="screen_detail_author_hint">Seu nome</string>
+  <string name="screen_detail_subject">Assunto</string>
+  <string name="screen_detail_subject_hint">Sobre o que é</string>
+  <string name="screen_detail_keywords">Palavras-chave</string>
+  <string name="screen_detail_keywords_hint">fatura, 2026, imposto</string>
+  <string name="screen_details_choose">Escolha um PDF para ver e alterar os detalhes dele.</string>
+  <string name="screen_details_hint">Deixe um campo vazio para removê-lo.</string>
+
+  <string name="screen_tools">Ferramentas</string>
+  <string name="screen_unpin">Desafixar da Início</string>
+  <string name="screen_pin">Fixar no topo da Início</string>
+  <string name="screen_choose_pdfs">Escolher PDFs</string>
+  <string name="screen_choose_pdf">Escolha um PDF</string>
+  <string name="screen_device_storage">Armazenamento do dispositivo</string>
+  <string name="screen_device_storage_sub">Drive, Downloads, Celular</string>
+  <string name="screen_app_files">Arquivos do app</string>
+  <string name="screen_app_files_sub_drive">Salvos aqui ou no Drive</string>
+  <string name="screen_app_files_sub">Salvos no PDF Tools</string>
+  <string name="screen_device">Dispositivo</string>
+  <string name="screen_reorder_hint">Use as setas, ou mantenha um arquivo pressionado e arraste-o, para mudar a ordem.</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">Preparando a pré-visualização…</string>
+  <string name="screen_preview_result">Pré-visualização do resultado</string>
+  <string name="screen_err_too_big">Este PDF é grande demais para ser processado de uma vez neste celular. Tente dividi-lo primeiro.</string>
+  <string name="screen_err_generic">Algo deu errado com este PDF.</string>
+  <plurals name="screen_files_saved">
+    <item quantity="one">%d arquivo salvo</item>
+    <item quantity="many">%d arquivos salvos</item>
+    <item quantity="other">%d arquivos salvos</item>
+  </plurals>
+  <string name="screen_saved">Salvo</string>
+  <string name="screen_open_files">Abrir Arquivos</string>
+  <string name="screen_share_zip">Compartilhar tudo em um ZIP</string>
+  <string name="screen_use_another">Usar outro arquivo</string>
+  <string name="screen_preview">Pré-visualizar</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="one">Isso cria %d arquivo. Toque em um para abri-lo.</item>
+    <item quantity="many">Isso cria %d arquivos. Toque em um para abri-lo.</item>
+    <item quantity="other">Isso cria %d arquivos. Toque em um para abri-lo.</item>
+  </plurals>
+  <string name="screen_save_as">Salvar como</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="one">Cada um dos %d arquivo começa com este nome.</item>
+    <item quantity="many">Cada um dos %d arquivos começa com este nome.</item>
+    <item quantity="other">Cada um dos %d arquivos começa com este nome.</item>
+  </plurals>
+  <string name="screen_saved_in_files">Salvo em Arquivos.</string>
+  <string name="screen_file_name">Nome do arquivo</string>
+  <string name="screen_move_earlier">Mover para antes</string>
+  <string name="screen_move_later">Mover para depois</string>
+  <string name="screen_pw_unlock_body">Digite a senha de “%1$s” para usá-lo aqui.</string>
+  <string name="screen_skip">Pular</string>
+  <string name="screen_unlock">Desbloquear</string>
+
+  <string name="screen_organize_empty">Suas páginas aparecem aqui quando você escolher um PDF.</string>
+  <string name="screen_err_read_damaged">Não foi possível ler este PDF. Ele pode estar danificado ou protegido por senha.</string>
+  <plurals name="screen_keeping">
+    <item quantity="one">Mantendo %1$d de %2$d página. Mantenha uma página pressionada para arrastá-la.</item>
+    <item quantity="many">Mantendo %1$d de %2$d páginas. Mantenha uma página pressionada para arrastá-la.</item>
+    <item quantity="other">Mantendo %1$d de %2$d páginas. Mantenha uma página pressionada para arrastá-la.</item>
+  </plurals>
+  <string name="screen_reset">Redefinir</string>
+  <string name="screen_keep_page">Manter página %1$d</string>
+  <string name="screen_rotate_page">Girar página %1$d</string>
+  <string name="screen_remove_page">Remover página %1$d, posição %2$d</string>
+
+  <string name="screen_wm_choose">Escolha um PDF para ver a marca d\'água na primeira página.</string>
+  <string name="screen_preview_page1">Pré-visualização · página 1</string>
+
+  <string name="screen_step_unavailable">Etapa indisponível</string>
+  <string name="screen_remove_step">Remover etapa</string>
+  <string name="screen_reorder">Reordenar</string>
+  <string name="screen_workflow_hint_steps">As etapas são executadas de cima para baixo. Unir e Misturar combinam todos os arquivos; as outras etapas são executadas em cada arquivo. Arraste as alças para reordenar. Adicionar outra:</string>
+  <string name="screen_workflow_hint_empty">Escolha as etapas a executar, em ordem. Escolha vários PDFs para uni-los primeiro.</string>
+
+  <string name="screen_prev_page">Página anterior</string>
+  <string name="screen_next_page">Próxima página</string>
+
+  <string name="screen_redact_choose">Escolha um PDF e arraste sobre o que deve ser tarjado.</string>
+  <string name="screen_clear_page">Limpar página</string>
+  <string name="screen_redact_summary">%1$s em %2$s serão tarjados. Toque em uma caixa para removê-la.</string>
+  <string name="screen_redact_drag">Arraste sobre o que deve ser tarjado.</string>
+  <string name="screen_redact_note">As páginas que você marcar viram imagens, então nada sob uma caixa pode ser copiado, pesquisado ou revelado.</string>
+
+  <string name="screen_crop_choose">Escolha um PDF e puxe os cantos para dentro para manter só parte da página.</string>
+  <string name="screen_resize_note">Cada página é ajustada ao tamanho acima, mantendo a proporção. Nada é cortado.</string>
+  <string name="screen_auto_progress">%1$d de %2$d…</string>
+  <string name="screen_cropping">Recortando…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="one">O recorte automático aparou %1$d página de %2$d. Arraste qualquer canto para ajustar.</item>
+    <item quantity="many">O recorte automático aparou %1$d páginas de %2$d. Arraste qualquer canto para ajustar.</item>
+    <item quantity="other">O recorte automático aparou %1$d páginas de %2$d. Arraste qualquer canto para ajustar.</item>
+  </plurals>
+  <string name="screen_trimmed">Aparado. Arraste qualquer canto para ajustar.</string>
+  <string name="screen_nothing_all">Nada para aparar: todas as páginas já vão até as bordas.</string>
+  <string name="screen_nothing_page">Nada para aparar: esta página já vai até as bordas.</string>
+  <string name="screen_err_auto_crop">O recorte automático não conseguiu ler este PDF.</string>
+  <string name="screen_apply_all">Aplicar a todas</string>
+  <string name="screen_reset_page">Redefinir página</string>
+  <string name="screen_auto_crop">Recorte automático</string>
+  <string name="screen_auto_crop_all">Recorte automático em todas</string>
+  <plurals name="screen_cropped">
+    <item quantity="one">%d página recortada. Cada página tem seu próprio quadro; deixe uma sem alterar para mantê-la inteira.</item>
+    <item quantity="many">%d páginas recortadas. Cada página tem seu próprio quadro; deixe uma sem alterar para mantê-la inteira.</item>
+    <item quantity="other">%d páginas recortadas. Cada página tem seu próprio quadro; deixe uma sem alterar para mantê-la inteira.</item>
+  </plurals>
+  <string name="screen_crop_hint">Puxe os cantos para dentro, ou toque em Recorte automático para aparar as margens. Cada página tem seu próprio quadro.</string>
+
+  <string name="screen_fill_choose">Escolha um PDF, escreva nele e coloque sua assinatura onde ela pertence.</string>
+  <string name="screen_pen_black">Preto</string>
+  <string name="screen_pen_blue">Azul</string>
+  <string name="screen_pen_red">Vermelho</string>
+  <string name="screen_pen_green">Verde</string>
+  <string name="screen_pen_grey">Cinza</string>
+  <string name="screen_edit_text">Editar texto</string>
+  <string name="screen_smaller">Menor</string>
+  <string name="screen_bigger">Maior</string>
+  <string name="screen_colour">Cor</string>
+  <string name="screen_opacity">Opacidade</string>
+  <string name="screen_rotate">Girar</string>
+  <string name="screen_turn_left">Girar para a esquerda</string>
+  <string name="screen_turn_right">Girar para a direita</string>
+  <string name="screen_straighten">Endireitar</string>
+  <string name="screen_text">Texto</string>
+  <string name="screen_signature">Assinatura</string>
+  <string name="screen_picture">Imagem</string>
+  <string name="screen_err_picture_format">Escolha uma imagem JPEG ou PNG. HEIC, WebP e outros formatos não podem ser colocados em um PDF aqui.</string>
+  <plurals name="screen_items_added">
+    <item quantity="one">%d item adicionado. Arraste qualquer um para movê-lo; toque nele para redimensionar, mudar a cor, a opacidade ou girar.</item>
+    <item quantity="many">%d itens adicionados. Arraste qualquer um para movê-lo; toque nele para redimensionar, mudar a cor, a opacidade ou girar.</item>
+    <item quantity="other">%d itens adicionados. Arraste qualquer um para movê-lo; toque nele para redimensionar, mudar a cor, a opacidade ou girar.</item>
+  </plurals>
+  <string name="screen_fill_empty">Adicione uma linha de texto ou uma imagem da sua assinatura, e arraste-a para onde ela pertence.</string>
+  <string name="screen_add_text">Adicionar texto</string>
+  <string name="screen_text_placeholder">Digite o que vai na página</string>
+  <string name="screen_add">Adicionar</string>
+  <string name="screen_err_text_latin">O texto na página só pode usar letras latinas, números e símbolos comuns.</string>
+  <string name="screen_err_text_dropped">Alguns caracteres não podem ser escritos em uma página PDF e foram omitidos.</string>
+
+  <string name="screen_sig_title">Sua assinatura</string>
+  <string name="screen_sig_drawing">Assine com o dedo. Ela fica salva neste celular para a próxima vez.</string>
+  <string name="screen_sig_saved">Salva neste celular.</string>
+  <string name="screen_sign_here">Assine aqui</string>
+  <string name="screen_sig_saved_desc">Sua assinatura salva</string>
+  <string name="screen_clear">Limpar</string>
+  <string name="screen_save_use">Salvar e usar</string>
+  <string name="screen_draw_new">Desenhar nova</string>
+  <string name="screen_use_it">Usar</string>
+
+  <string name="screen_err_open">Não foi possível abrir este PDF. Ele pode estar danificado.</string>
+  <string name="screen_err_save_markup">Não foi possível salvar as marcações: %1$s</string>
+  <string name="screen_unknown_error">erro desconhecido</string>
+  <string name="screen_close_markup">Fechar marcações</string>
+  <string name="screen_select_or_draw">Selecionar texto ou desenhar</string>
+  <string name="screen_close_search">Fechar pesquisa</string>
+  <string name="screen_search_hint">Pesquisar neste PDF</string>
+  <string name="screen_prev_match">Resultado anterior</string>
+  <string name="screen_next_match">Próximo resultado</string>
+  <string name="screen_search">Pesquisar</string>
+  <string name="screen_mark_up">Marcar</string>
+  <string name="screen_pdf_tools">Ferramentas para este PDF</string>
+  <string name="screen_more">Mais</string>
+  <string name="screen_page_thumbnails">Miniaturas das páginas</string>
+  <string name="screen_discard_markup">Descartar as marcações?</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="one">%d marca que você não salvou será perdida.</item>
+    <item quantity="many">%d marcas que você não salvou serão perdidas.</item>
+    <item quantity="other">%d marcas que você não salvou serão perdidas.</item>
+  </plurals>
+  <string name="screen_use_tool">Use uma ferramenta neste PDF</string>
+  <string name="screen_print">Imprimir</string>
+  <string name="screen_open_other_app">Abrir em outro app</string>
+  <string name="screen_pw_open_body">Digite a senha de “%1$s” para abri-lo.</string>
+</resources>

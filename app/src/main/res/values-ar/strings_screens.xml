@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">الخيارات</string>
+  <string name="screen_back">رجوع</string>
+  <string name="screen_save">حفظ</string>
+  <string name="screen_discard">تجاهل</string>
+  <string name="screen_cancel">إلغاء</string>
+  <string name="screen_open">فتح</string>
+  <string name="screen_share">مشاركة</string>
+  <string name="screen_undo">تراجع</string>
+  <string name="screen_remove">إزالة</string>
+  <string name="screen_password">كلمة المرور</string>
+  <string name="screen_err_read">تعذّر قراءة ملف PDF هذا.</string>
+  <string name="screen_pw_title">ملف PDF محمي بكلمة مرور</string>
+  <string name="screen_pw_wrong">كلمة المرور هذه لم تفتح الملف. حاول مرة أخرى.</string>
+  <string name="screen_show_password">إظهار كلمة المرور</string>
+  <string name="screen_hide_password">إخفاء كلمة المرور</string>
+  <string name="screen_go_to_page">الانتقال إلى صفحة</string>
+  <string name="screen_page_number">رقم الصفحة</string>
+  <string name="screen_go">انتقال</string>
+  <string name="screen_page_range">من 1 إلى %1$d</string>
+  <string name="screen_page_n">الصفحة %1$d</string>
+  <string name="screen_page_of">الصفحة %1$d من %2$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="zero">%d صفحة</item>
+    <item quantity="one">%d صفحة</item>
+    <item quantity="two">%d صفحتان</item>
+    <item quantity="few">%d صفحات</item>
+    <item quantity="many">%d صفحة</item>
+    <item quantity="other">%d صفحة</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="zero">%d منطقة</item>
+    <item quantity="one">%d منطقة</item>
+    <item quantity="two">%d منطقتان</item>
+    <item quantity="few">%d مناطق</item>
+    <item quantity="many">%d منطقة</item>
+    <item quantity="other">%d منطقة</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="zero">%d علامة</item>
+    <item quantity="one">%d علامة</item>
+    <item quantity="two">%d علامتان</item>
+    <item quantity="few">%d علامات</item>
+    <item quantity="many">%d علامة</item>
+    <item quantity="other">%d علامة</item>
+  </plurals>
+
+  <string name="screen_editor_organize">ترتيب الصفحات</string>
+  <string name="screen_editor_workflow">إضافة خطوات</string>
+  <string name="screen_editor_redact">حدّد ما سيُعتَّم</string>
+  <string name="screen_editor_crop">قص أو تغيير الحجم</string>
+  <string name="screen_editor_fillsign">املأ ووقّع</string>
+  <string name="screen_editor_details">التفاصيل</string>
+
+  <string name="screen_detail_title">العنوان</string>
+  <string name="screen_detail_title_hint">بلا عنوان</string>
+  <string name="screen_detail_author">المؤلف</string>
+  <string name="screen_detail_author_hint">اسمك</string>
+  <string name="screen_detail_subject">الموضوع</string>
+  <string name="screen_detail_subject_hint">عمّ يتحدث الملف</string>
+  <string name="screen_detail_keywords">الكلمات المفتاحية</string>
+  <string name="screen_detail_keywords_hint">فاتورة، 2026، ضريبة</string>
+  <string name="screen_details_choose">اختر ملف PDF لعرض تفاصيله وتغييرها.</string>
+  <string name="screen_details_hint">اترك الحقل فارغًا لإزالته.</string>
+
+  <string name="screen_tools">الأدوات</string>
+  <string name="screen_unpin">إلغاء التثبيت من الشاشة الرئيسية</string>
+  <string name="screen_pin">تثبيت في أعلى الشاشة الرئيسية</string>
+  <string name="screen_choose_pdfs">اختر ملفات PDF</string>
+  <string name="screen_choose_pdf">اختر ملف PDF</string>
+  <string name="screen_device_storage">تخزين الجهاز</string>
+  <string name="screen_device_storage_sub">Drive والتنزيلات والهاتف</string>
+  <string name="screen_app_files">ملفات التطبيق</string>
+  <string name="screen_app_files_sub_drive">محفوظة هنا أو في Drive</string>
+  <string name="screen_app_files_sub">محفوظة في PDF Tools</string>
+  <string name="screen_device">الجهاز</string>
+  <string name="screen_reorder_hint">استخدم الأسهم، أو اضغط مطولًا على ملف واسحبه، لتغيير الترتيب.</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">جارٍ تجهيز المعاينة…</string>
+  <string name="screen_preview_result">معاينة النتيجة</string>
+  <string name="screen_err_too_big">ملف PDF هذا كبير جدًا للعمل عليه دفعة واحدة على هذا الهاتف. جرّب تقسيمه أولًا.</string>
+  <string name="screen_err_generic">حدث خطأ ما مع ملف PDF هذا.</string>
+  <plurals name="screen_files_saved">
+    <item quantity="zero">تم حفظ %d ملف</item>
+    <item quantity="one">تم حفظ %d ملف</item>
+    <item quantity="two">تم حفظ %d ملفين</item>
+    <item quantity="few">تم حفظ %d ملفات</item>
+    <item quantity="many">تم حفظ %d ملفًا</item>
+    <item quantity="other">تم حفظ %d ملف</item>
+  </plurals>
+  <string name="screen_saved">تم الحفظ</string>
+  <string name="screen_open_files">فتح الملفات</string>
+  <string name="screen_share_zip">مشاركة الكل كملف ZIP واحد</string>
+  <string name="screen_use_another">استخدام ملف آخر</string>
+  <string name="screen_preview">معاينة</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="zero">ستنشئ هذه العملية %d ملف. اضغط أحدها لفتحه.</item>
+    <item quantity="one">ستنشئ هذه العملية %d ملف. اضغط أحدها لفتحه.</item>
+    <item quantity="two">ستنشئ هذه العملية %d ملفين. اضغط أحدهما لفتحه.</item>
+    <item quantity="few">ستنشئ هذه العملية %d ملفات. اضغط أحدها لفتحه.</item>
+    <item quantity="many">ستنشئ هذه العملية %d ملفًا. اضغط أحدها لفتحه.</item>
+    <item quantity="other">ستنشئ هذه العملية %d ملف. اضغط أحدها لفتحه.</item>
+  </plurals>
+  <string name="screen_save_as">حفظ باسم</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="zero">كل ملف من %d ملف يبدأ بهذا الاسم.</item>
+    <item quantity="one">كل ملف من %d ملف يبدأ بهذا الاسم.</item>
+    <item quantity="two">كل ملف من %d ملفين يبدأ بهذا الاسم.</item>
+    <item quantity="few">كل ملف من %d ملفات يبدأ بهذا الاسم.</item>
+    <item quantity="many">كل ملف من %d ملفًا يبدأ بهذا الاسم.</item>
+    <item quantity="other">كل ملف من %d ملف يبدأ بهذا الاسم.</item>
+  </plurals>
+  <string name="screen_saved_in_files">تم الحفظ في الملفات.</string>
+  <string name="screen_file_name">اسم الملف</string>
+  <string name="screen_move_earlier">نقل للأمام</string>
+  <string name="screen_move_later">نقل للخلف</string>
+  <string name="screen_pw_unlock_body">أدخل كلمة مرور “%1$s” لاستخدامه هنا.</string>
+  <string name="screen_skip">تخطي</string>
+  <string name="screen_unlock">فتح القفل</string>
+
+  <string name="screen_organize_empty">تظهر صفحاتك هنا بعد اختيار ملف PDF.</string>
+  <string name="screen_err_read_damaged">تعذّر قراءة ملف PDF هذا. قد يكون تالفًا أو محميًا بكلمة مرور.</string>
+  <plurals name="screen_keeping">
+    <item quantity="zero">سيتم الاحتفاظ بـ %1$d من %2$d صفحة. اضغط مطولًا على صفحة لسحبها.</item>
+    <item quantity="one">سيتم الاحتفاظ بـ %1$d من %2$d صفحة. اضغط مطولًا على صفحة لسحبها.</item>
+    <item quantity="two">سيتم الاحتفاظ بـ %1$d من %2$d صفحتين. اضغط مطولًا على صفحة لسحبها.</item>
+    <item quantity="few">سيتم الاحتفاظ بـ %1$d من %2$d صفحات. اضغط مطولًا على صفحة لسحبها.</item>
+    <item quantity="many">سيتم الاحتفاظ بـ %1$d من %2$d صفحة. اضغط مطولًا على صفحة لسحبها.</item>
+    <item quantity="other">سيتم الاحتفاظ بـ %1$d من %2$d صفحة. اضغط مطولًا على صفحة لسحبها.</item>
+  </plurals>
+  <string name="screen_reset">إعادة ضبط</string>
+  <string name="screen_keep_page">الاحتفاظ بالصفحة %1$d</string>
+  <string name="screen_rotate_page">تدوير الصفحة %1$d</string>
+  <string name="screen_remove_page">إزالة الصفحة %1$d، الموضع %2$d</string>
+
+  <string name="screen_wm_choose">اختر ملف PDF لمعاينة العلامة المائية على صفحته الأولى.</string>
+  <string name="screen_preview_page1">معاينة · الصفحة 1</string>
+
+  <string name="screen_step_unavailable">خطوة غير متاحة</string>
+  <string name="screen_remove_step">إزالة الخطوة</string>
+  <string name="screen_reorder">ترتيب</string>
+  <string name="screen_workflow_hint_steps">تُنفَّذ الخطوات من الأعلى إلى الأسفل. الدمج والخلط يجمعان كل الملفات؛ وتُنفَّذ الخطوات الأخرى على كل ملف. اسحب المقابض لإعادة الترتيب. لإضافة خطوة أخرى:</string>
+  <string name="screen_workflow_hint_empty">اختر الخطوات التي تريد تنفيذها بالترتيب. اختر عدة ملفات PDF لدمجها أولًا.</string>
+
+  <string name="screen_prev_page">الصفحة السابقة</string>
+  <string name="screen_next_page">الصفحة التالية</string>
+
+  <string name="screen_redact_choose">اختر ملف PDF، ثم اسحب فوق كل ما تريد تعتيمه.</string>
+  <string name="screen_clear_page">مسح الصفحة</string>
+  <string name="screen_redact_summary">سيتم تعتيم %1$s في %2$s. اضغط مربعًا لإزالته.</string>
+  <string name="screen_redact_drag">اسحب فوق كل ما تريد تعتيمه.</string>
+  <string name="screen_redact_note">تتحول الصفحات التي تحددها إلى صور، فلا يمكن نسخ أي شيء تحت المربع أو البحث فيه أو كشفه.</string>
+
+  <string name="screen_crop_choose">اختر ملف PDF، ثم اسحب الزوايا إلى الداخل للاحتفاظ بجزء من الصفحة فقط.</string>
+  <string name="screen_resize_note">يُغيَّر حجم كل صفحة لتناسب الحجم أعلاه مع الحفاظ على شكلها. لا يُقتطع أي جزء.</string>
+  <string name="screen_auto_progress">%1$d من %2$d…</string>
+  <string name="screen_cropping">جارٍ القص…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="zero">قام القص التلقائي بقص %1$d من %2$d صفحة. اسحب أي زاوية للتعديل.</item>
+    <item quantity="one">قام القص التلقائي بقص %1$d من %2$d صفحة. اسحب أي زاوية للتعديل.</item>
+    <item quantity="two">قام القص التلقائي بقص %1$d من %2$d صفحتين. اسحب أي زاوية للتعديل.</item>
+    <item quantity="few">قام القص التلقائي بقص %1$d من %2$d صفحات. اسحب أي زاوية للتعديل.</item>
+    <item quantity="many">قام القص التلقائي بقص %1$d من %2$d صفحة. اسحب أي زاوية للتعديل.</item>
+    <item quantity="other">قام القص التلقائي بقص %1$d من %2$d صفحة. اسحب أي زاوية للتعديل.</item>
+  </plurals>
+  <string name="screen_trimmed">تم القص. اسحب أي زاوية للتعديل.</string>
+  <string name="screen_nothing_all">لا يوجد ما يُقص: كل صفحة تمتد بالفعل إلى حوافها.</string>
+  <string name="screen_nothing_page">لا يوجد ما يُقص: هذه الصفحة تمتد بالفعل إلى حوافها.</string>
+  <string name="screen_err_auto_crop">تعذّر على القص التلقائي قراءة ملف PDF هذا.</string>
+  <string name="screen_apply_all">تطبيق على الكل</string>
+  <string name="screen_reset_page">إعادة ضبط الصفحة</string>
+  <string name="screen_auto_crop">قص تلقائي</string>
+  <string name="screen_auto_crop_all">قص تلقائي للكل</string>
+  <plurals name="screen_cropped">
+    <item quantity="zero">تم قص %d صفحة. لكل صفحة إطارها الخاص؛ اترك صفحة دون تغيير للاحتفاظ بها كاملة.</item>
+    <item quantity="one">تم قص %d صفحة. لكل صفحة إطارها الخاص؛ اترك صفحة دون تغيير للاحتفاظ بها كاملة.</item>
+    <item quantity="two">تم قص %d صفحتين. لكل صفحة إطارها الخاص؛ اترك صفحة دون تغيير للاحتفاظ بها كاملة.</item>
+    <item quantity="few">تم قص %d صفحات. لكل صفحة إطارها الخاص؛ اترك صفحة دون تغيير للاحتفاظ بها كاملة.</item>
+    <item quantity="many">تم قص %d صفحة. لكل صفحة إطارها الخاص؛ اترك صفحة دون تغيير للاحتفاظ بها كاملة.</item>
+    <item quantity="other">تم قص %d صفحة. لكل صفحة إطارها الخاص؛ اترك صفحة دون تغيير للاحتفاظ بها كاملة.</item>
+  </plurals>
+  <string name="screen_crop_hint">اسحب الزوايا إلى الداخل، أو اضغط قص تلقائي لقص الهوامش. لكل صفحة إطارها الخاص.</string>
+
+  <string name="screen_fill_choose">اختر ملف PDF، ثم اكتب عليه وأفلت توقيعك في مكانه الصحيح.</string>
+  <string name="screen_pen_black">أسود</string>
+  <string name="screen_pen_blue">أزرق</string>
+  <string name="screen_pen_red">أحمر</string>
+  <string name="screen_pen_green">أخضر</string>
+  <string name="screen_pen_grey">رمادي</string>
+  <string name="screen_edit_text">تعديل النص</string>
+  <string name="screen_smaller">أصغر</string>
+  <string name="screen_bigger">أكبر</string>
+  <string name="screen_colour">اللون</string>
+  <string name="screen_opacity">الشفافية</string>
+  <string name="screen_rotate">تدوير</string>
+  <string name="screen_turn_left">تدوير لليسار</string>
+  <string name="screen_turn_right">تدوير لليمين</string>
+  <string name="screen_straighten">تقويم</string>
+  <string name="screen_text">نص</string>
+  <string name="screen_signature">توقيع</string>
+  <string name="screen_picture">صورة</string>
+  <string name="screen_err_picture_format">اختر صورة JPEG أو PNG. لا يمكن إضافة صيغ HEIC وWebP وغيرها إلى ملف PDF هنا.</string>
+  <plurals name="screen_items_added">
+    <item quantity="zero">تمت إضافة %d عنصر. اسحب أي عنصر لتحريكه؛ اضغط عليه لتغيير حجمه أو لونه أو شفافيته أو اتجاهه.</item>
+    <item quantity="one">تمت إضافة %d عنصر. اسحب أي عنصر لتحريكه؛ اضغط عليه لتغيير حجمه أو لونه أو شفافيته أو اتجاهه.</item>
+    <item quantity="two">تمت إضافة %d عنصرين. اسحب أي عنصر لتحريكه؛ اضغط عليه لتغيير حجمه أو لونه أو شفافيته أو اتجاهه.</item>
+    <item quantity="few">تمت إضافة %d عناصر. اسحب أي عنصر لتحريكه؛ اضغط عليه لتغيير حجمه أو لونه أو شفافيته أو اتجاهه.</item>
+    <item quantity="many">تمت إضافة %d عنصرًا. اسحب أي عنصر لتحريكه؛ اضغط عليه لتغيير حجمه أو لونه أو شفافيته أو اتجاهه.</item>
+    <item quantity="other">تمت إضافة %d عنصر. اسحب أي عنصر لتحريكه؛ اضغط عليه لتغيير حجمه أو لونه أو شفافيته أو اتجاهه.</item>
+  </plurals>
+  <string name="screen_fill_empty">أضف سطرًا من النص أو صورة لتوقيعك، ثم اسحبه إلى مكانه الصحيح.</string>
+  <string name="screen_add_text">إضافة نص</string>
+  <string name="screen_text_placeholder">اكتب ما سيظهر على الصفحة</string>
+  <string name="screen_add">إضافة</string>
+  <string name="screen_err_text_latin">يمكن للنص على الصفحة استخدام الحروف اللاتينية والأرقام والرموز الشائعة فقط.</string>
+  <string name="screen_err_text_dropped">بعض الحروف لا يمكن كتابتها على صفحة PDF، فتم حذفها.</string>
+
+  <string name="screen_sig_title">توقيعك</string>
+  <string name="screen_sig_drawing">وقّع بإصبعك. يُحفظ على هذا الهاتف للمرة القادمة.</string>
+  <string name="screen_sig_saved">تم الحفظ على هذا الهاتف.</string>
+  <string name="screen_sign_here">وقّع هنا</string>
+  <string name="screen_sig_saved_desc">توقيعك المحفوظ</string>
+  <string name="screen_clear">مسح</string>
+  <string name="screen_save_use">حفظ واستخدام</string>
+  <string name="screen_draw_new">رسم توقيع جديد</string>
+  <string name="screen_use_it">استخدامه</string>
+
+  <string name="screen_err_open">تعذّر فتح ملف PDF هذا. قد يكون تالفًا.</string>
+  <string name="screen_err_save_markup">تعذّر حفظ التعليقات: %1$s</string>
+  <string name="screen_unknown_error">خطأ غير معروف</string>
+  <string name="screen_close_markup">إغلاق التعليقات</string>
+  <string name="screen_select_or_draw">حدّد النص أو ارسم</string>
+  <string name="screen_close_search">إغلاق البحث</string>
+  <string name="screen_search_hint">البحث في ملف PDF هذا</string>
+  <string name="screen_prev_match">النتيجة السابقة</string>
+  <string name="screen_next_match">النتيجة التالية</string>
+  <string name="screen_search">بحث</string>
+  <string name="screen_mark_up">تعليق</string>
+  <string name="screen_pdf_tools">أدوات هذا الملف</string>
+  <string name="screen_more">المزيد</string>
+  <string name="screen_page_thumbnails">مصغرات الصفحات</string>
+  <string name="screen_discard_markup">هل تريد تجاهل التعليقات؟</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="zero">ستضيع %d علامة لم تحفظها.</item>
+    <item quantity="one">ستضيع %d علامة لم تحفظها.</item>
+    <item quantity="two">ستضيع %d علامتان لم تحفظهما.</item>
+    <item quantity="few">ستضيع %d علامات لم تحفظها.</item>
+    <item quantity="many">ستضيع %d علامة لم تحفظها.</item>
+    <item quantity="other">ستضيع %d علامة لم تحفظها.</item>
+  </plurals>
+  <string name="screen_use_tool">استخدم أداة على ملف PDF هذا</string>
+  <string name="screen_print">طباعة</string>
+  <string name="screen_open_other_app">فتح في تطبيق آخر</string>
+  <string name="screen_pw_open_body">أدخل كلمة مرور “%1$s” لفتحه.</string>
+</resources>

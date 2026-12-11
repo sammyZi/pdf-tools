@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">扫描</string>
+  <string name="tools_section_combine">合并与拆分</string>
+  <string name="tools_section_arrange">页面整理</string>
+  <string name="tools_section_fill">填写与标注</string>
+  <string name="tools_section_protect">保护与压缩</string>
+  <string name="tools_section_automate">自动化</string>
+
+  <string name="tools_scan_title">扫描文档</string>
+  <string name="tools_scan_desc">使用相机扫描任意文档并导出为 PDF，在你的手机上处理。</string>
+  <string name="tools_scan_cta">创建 PDF</string>
+  <string name="tools_scan_doing">正在生成 PDF</string>
+
+  <string name="tools_workflow_title">PDF 工作流构建器</string>
+  <string name="tools_workflow_desc">选择一个或多个 PDF，然后按顺序串联任意工具，一次完成合并、添加水印、压缩、拆分等操作。</string>
+  <string name="tools_workflow_cta">运行工作流</string>
+  <string name="tools_workflow_doing">正在运行你的步骤</string>
+
+  <string name="tools_merge_title">合并 PDF</string>
+  <string name="tools_merge_desc">将多个 PDF 合并为一个文档。合并前可重新排列文件顺序。</string>
+  <string name="tools_merge_cta">合并 PDF</string>
+  <string name="tools_merge_doing">正在合并</string>
+
+  <string name="tools_alternate_title">交替混合 PDF</string>
+  <string name="tools_alternate_desc">交错排列两个或多个 PDF 的页面，依次从每个文件中取一页。</string>
+  <string name="tools_alternate_cta">混合页面</string>
+  <string name="tools_alternate_doing">正在交错排列页面</string>
+
+  <string name="tools_compress_title">压缩 PDF</string>
+  <string name="tools_compress_desc">缩小 PDF 中的照片和扫描图像，让文件明显变小。文字依然清晰。</string>
+  <string name="tools_compress_cta">压缩 PDF</string>
+  <string name="tools_compress_doing">正在重新压缩图像</string>
+
+  <string name="tools_split_title">拆分 PDF</string>
+  <string name="tools_split_desc">将 PDF 拆分为单独的页面，或提取指定的页面范围。</string>
+  <string name="tools_split_cta">拆分 PDF</string>
+  <string name="tools_split_doing">正在拆分</string>
+
+  <string name="tools_split_text_title">按文字拆分 PDF</string>
+  <string name="tools_split_text_desc">在包含你所选短语的每一页处开始一个新文件。</string>
+  <string name="tools_split_text_cta">按文字拆分</string>
+  <string name="tools_split_text_doing">正在读取每一页</string>
+
+  <string name="tools_split_bookmarks_title">按书签拆分 PDF</string>
+  <string name="tools_split_bookmarks_desc">将每个章节或书签部分转换为单独的 PDF 文件。</string>
+  <string name="tools_split_bookmarks_cta">按书签拆分</string>
+  <string name="tools_split_bookmarks_doing">正在读取书签</string>
+
+  <string name="tools_split_half_title">对半拆分 PDF</string>
+  <string name="tools_split_half_desc">将 PDF 分成两个文件，或沿中线切开每一页（适用于书籍扫描件）。</string>
+  <string name="tools_split_half_cta">对半拆分</string>
+  <string name="tools_split_half_doing">正在切割页面</string>
+
+  <string name="tools_split_size_title">按大小拆分 PDF</string>
+  <string name="tools_split_size_desc">将大型 PDF 拆分为多个部分，每个部分都不超过指定的文件大小。</string>
+  <string name="tools_split_size_cta">按大小拆分</string>
+  <string name="tools_split_size_doing">正在计算各部分大小</string>
+
+  <string name="tools_organize_title">整理页面</string>
+  <string name="tools_organize_desc">轻松旋转、删除、重新排序或调整 PDF 页面。</string>
+  <string name="tools_organize_cta">保存页面</string>
+  <string name="tools_organize_doing">正在保存页面顺序</string>
+
+  <string name="tools_rotate_title">旋转 PDF</string>
+  <string name="tools_rotate_desc">旋转单独的页面或整个 PDF：90°、180°、270°。</string>
+  <string name="tools_rotate_cta">旋转 PDF</string>
+  <string name="tools_rotate_doing">正在旋转</string>
+
+  <string name="tools_flip_title">翻转 PDF</string>
+  <string name="tools_flip_desc">将 PDF 的每一页水平、垂直或同时镜像翻转。</string>
+  <string name="tools_flip_cta">翻转 PDF</string>
+  <string name="tools_flip_doing">正在镜像页面</string>
+
+  <string name="tools_nup_title">每张纸多页排版</string>
+  <string name="tools_nup_desc">将 PDF 的 2、4、6、9 或 16 页排列在一张纸上，节省用纸。</string>
+  <string name="tools_nup_cta">排列到纸张上</string>
+  <string name="tools_nup_doing">正在排版</string>
+
+  <string name="tools_crop_title">裁剪与调整大小</string>
+  <string name="tools_crop_desc">自动修剪边距，或拖动角点只保留你需要的部分，也可以将每页调整为标准尺寸（A4、Letter）。</string>
+  <string name="tools_crop_cta">应用</string>
+  <string name="tools_crop_doing">正在调整页面大小</string>
+
+  <string name="tools_zip_title">PDF 转 ZIP</string>
+  <string name="tools_zip_desc">将多个 PDF 打包为一个压缩的 ZIP 文件。</string>
+  <string name="tools_zip_cta">创建 ZIP</string>
+  <string name="tools_zip_doing">正在压缩</string>
+
+  <string name="tools_fill_sign_title">填写与签名</string>
+  <string name="tools_fill_sign_desc">直接在表单上输入文字，并在任意页面的任意位置放入你的签名图片，无论是真正的表单还是其扫描件。</string>
+  <string name="tools_fill_sign_cta">应用</string>
+  <string name="tools_fill_sign_doing">正在页面上书写</string>
+
+  <string name="tools_watermark_title">添加水印</string>
+  <string name="tools_watermark_desc">在每一页上盖印斜向文字，如“机密”或“草稿”。</string>
+  <string name="tools_watermark_cta">添加水印</string>
+  <string name="tools_watermark_doing">正在为每一页盖水印</string>
+
+  <string name="tools_page_numbers_title">添加页码</string>
+  <string name="tools_page_numbers_desc">在每页的底部、左侧、中间或右侧添加页码。</string>
+  <string name="tools_page_numbers_cta">添加页码</string>
+  <string name="tools_page_numbers_doing">正在编号</string>
+
+  <string name="tools_redact_title">涂黑 PDF</string>
+  <string name="tools_redact_desc">永久涂黑姓名、号码或任何隐私内容，使其无法被复制、搜索或还原。</string>
+  <string name="tools_redact_cta">涂黑 PDF</string>
+  <string name="tools_redact_doing">正在涂黑</string>
+
+  <string name="tools_ocr_title">OCR 扫描 PDF</string>
+  <string name="tools_ocr_desc">识别扫描 PDF 中的文字，并将其以不可见的形式叠加在页面上，从而可以搜索、选择和复制。在你的手机上运行。</string>
+  <string name="tools_ocr_cta">设为可搜索</string>
+  <string name="tools_ocr_doing">正在读取每一页</string>
+
+  <string name="tools_unlock_title">移除密码</string>
+  <string name="tools_unlock_desc">保存一份受保护 PDF 的副本，该副本无需密码即可打开，且没有任何限制。</string>
+  <string name="tools_unlock_cta">移除密码</string>
+  <string name="tools_unlock_doing">正在解锁</string>
+
+  <string name="tools_metadata_title">编辑 PDF 详细信息</string>
+  <string name="tools_metadata_desc">更改其他应用和 Drive 为 PDF 显示的标题、作者、主题和关键词。</string>
+  <string name="tools_metadata_cta">保存详细信息</string>
+  <string name="tools_metadata_doing">正在保存详细信息</string>
+
+  <string name="tools_password_title">设置密码</string>
+  <string name="tools_password_desc">为 PDF 加锁，使其在打开前需要输入密码。</string>
+  <string name="tools_password_cta">设置密码</string>
+  <string name="tools_password_doing">正在加密</string>
+
+  <string name="tools_step_resize_pages">调整页面大小</string>
+  <string name="tools_opt_compress_by">压缩方式</string>
+  <string name="tools_opt_level">级别</string>
+  <string name="tools_opt_fit_size">压缩至指定大小</string>
+  <string name="tools_opt_compression_level">压缩级别</string>
+  <string name="tools_opt_light">轻度</string>
+  <string name="tools_opt_balanced">平衡</string>
+  <string name="tools_opt_strong">强力</string>
+  <string name="tools_opt_fit_under_mb">压缩至 (MB) 以下</string>
+  <string name="tools_opt_watermark_text">水印文字</string>
+  <string name="tools_opt_size">尺寸</string>
+  <string name="tools_opt_small">小</string>
+  <string name="tools_opt_medium">中</string>
+  <string name="tools_opt_large">大</string>
+  <string name="tools_opt_opacity">不透明度</string>
+  <string name="tools_opt_position">位置</string>
+  <string name="tools_opt_left">左</string>
+  <string name="tools_opt_center">居中</string>
+  <string name="tools_opt_right">右</string>
+  <string name="tools_opt_format">格式</string>
+  <string name="tools_opt_page_of_n">第 1 页，共 N 页</string>
+  <string name="tools_opt_rotate_by">顺时针旋转</string>
+  <string name="tools_opt_mirror">镜像</string>
+  <string name="tools_opt_horizontal">水平</string>
+  <string name="tools_opt_vertical">垂直</string>
+  <string name="tools_opt_both">两者</string>
+  <string name="tools_opt_pages_per_sheet">每张纸的页数</string>
+  <string name="tools_opt_mode">模式</string>
+  <string name="tools_opt_crop_pages">裁剪页面</string>
+  <string name="tools_opt_page_size">页面尺寸</string>
+  <string name="tools_opt_reverse_later">反转后续文件（双面扫描的背面）</string>
+  <string name="tools_opt_split_into">拆分为</string>
+  <string name="tools_opt_every_page">每一页</string>
+  <string name="tools_opt_custom_ranges">自定义范围</string>
+  <string name="tools_opt_page_ranges">页面范围——每个范围一个文件</string>
+  <string name="tools_opt_phrase">在包含以下内容的页面处开始新文件</string>
+  <string name="tools_opt_phrase_hint">例如 发票编号</string>
+  <string name="tools_opt_how_to_split">拆分方式</string>
+  <string name="tools_opt_two_files">两个文件</string>
+  <string name="tools_opt_left_right">左 | 右</string>
+  <string name="tools_opt_top_bottom">上 / 下</string>
+  <string name="tools_opt_max_part_mb">每部分的最大大小 (MB)</string>
+  <string name="tools_opt_pages_blank_all">页面（留空表示全部）</string>
+  <string name="tools_opt_pages_hint">例如 1, 3-5</string>
+  <string name="tools_opt_thin_lines">页面之间的细线</string>
+  <string name="tools_opt_password">密码</string>
+  <string name="tools_opt_password_hint">输入密码</string>
+
+  <string name="tools_section_n">第 %1$d 节</string>
+  <string name="tools_front_matter">前置内容</string>
+
+  <string name="tools_mark_highlight">高亮</string>
+  <string name="tools_mark_underline">下划线</string>
+  <string name="tools_mark_strike">删除线</string>
+  <string name="tools_mark_stop_drawing">停止绘制</string>
+  <string name="tools_mark_draw">绘制</string>
+  <string name="tools_mark_pen_colour">笔的颜色</string>
+
+  <string name="tools_err_add_step">请至少添加一个步骤。</string>
+  <string name="tools_err_step_gone">此工作流中的某个步骤已不可用。请将其移除后重试。</string>
+  <string name="tools_err_open_scanner">请从“扫描”按钮打开扫描器。</string>
+  <string name="tools_err_add_text_or_picture">请先在页面上添加一些文字或图片。</string>
+  <string name="tools_err_picture_gone">你在第 %1$d 页添加的图片已不可用。请将其移除后重新添加。</string>
+  <string name="tools_err_redact_area">请至少拖动框选一个区域进行涂黑。</string>
+  <string name="tools_err_enter_password">请输入密码。</string>
+  <string name="tools_err_already_password">此 PDF 已设置密码。</string>
+  <string name="tools_err_pdf_locked">此 PDF 受密码保护。请先解锁。</string>
+  <string name="tools_err_pdf_unreadable">无法读取此 PDF。文件可能已损坏。</string>
+  <string name="tools_err_enter_ranges">请输入页面范围，例如 1-3, 5</string>
+  <string name="tools_err_range_outside">“%1$s”超出了第 1–%2$d 页的范围</string>
+  <string name="tools_err_enter_fit_size">请以 MB 为单位输入要压缩至的大小。</string>
+  <string name="tools_err_enter_phrase">请输入用于拆分的短语。</string>
+  <string name="tools_err_phrase_not_found">在任何页面上都未找到“%1$s”。如果这是扫描件，请先对其运行 OCR 扫描 PDF。</string>
+  <string name="tools_err_no_bookmarks">此 PDF 没有可用于拆分的书签。</string>
+  <string name="tools_err_need_two_pages">至少需要 2 页才能对半拆分。</string>
+  <string name="tools_err_enter_size_limit">请以 MB 为单位输入大小限制。</string>
+  <string name="tools_err_per_sheet">请选择每张纸 2、4、6、9 或 16 页。</string>
+  <string name="tools_err_crop_choose">请拖动页面的角点，或点按“自动裁剪”，以选择要保留的部分。</string>
+  <string name="tools_err_crop_small">第 %1$d 页的裁剪范围太小。</string>
+  <string name="tools_err_enter_watermark">请输入水印文字。</string>
+  <string name="tools_err_watermark_latin">水印只能使用拉丁字母、数字和常用符号。</string>
+  <string name="tools_err_keep_one_page">请至少保留一页。</string>
+  <string name="tools_err_picture_unreadable">无法读取第 %1$d 页上的图片。</string>
+  <string name="tools_err_picture_type">第 %1$d 页上的图片不是 JPEG 或 PNG。请选择其他图片。</string>
+  <string name="tools_err_read_file">无法读取 %1$s</string>
+  <string name="tools_err_ocr_has_text">此 PDF 每一页都已有文字。请在查看器中打开，然后长按单词以选择并复制。</string>
+  <string name="tools_err_ocr_none">无法识别页面上的任何文字。页面可能是空白的、手写的，或过于模糊或过小而无法识别。</string>
+</resources>

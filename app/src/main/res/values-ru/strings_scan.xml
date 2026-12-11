@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">Сохранить изменения?</string>
+  <string name="scan_save_scan_title">Сохранить этот скан?</string>
+  <string name="scan_edited_after_save">Этот скан изменён после сохранения PDF.</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="one">%d страница ещё не сохранена как PDF.</item>
+    <item quantity="few">%d страницы ещё не сохранены как PDF.</item>
+    <item quantity="many">%d страниц ещё не сохранены как PDF.</item>
+    <item quantity="other">%d страницы ещё не сохранены как PDF.</item>
+  </plurals>
+  <string name="scan_update_pdf">Обновить PDF</string>
+  <string name="scan_save_pdf">Сохранить PDF</string>
+  <string name="scan_keep_draft">Оставить черновиком</string>
+  <string name="scan_discard_changes">Отменить изменения</string>
+  <string name="scan_discard_scan">Отменить скан</string>
+  <string name="scan_drafts_note">Черновики остаются в разделе «Сканирование» → «Недавние сканы», даже после закрытия приложения.</string>
+  <string name="scan_continue_title">Продолжить несохранённый скан?</string>
+  <plurals name="scan_pages">
+    <item quantity="one">%d страница</item>
+    <item quantity="few">%d страницы</item>
+    <item quantity="many">%d страниц</item>
+    <item quantity="other">%d страницы</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">Продолжить редактирование</string>
+  <string name="scan_start_new">Начать новый скан</string>
+  <string name="scan_discard_its_changes">Отменить его изменения</string>
+  <string name="scan_discard_it">Отменить</string>
+  <string name="scan_save_failed_title">Не удалось сохранить PDF</string>
+  <string name="scan_ok">OK</string>
+  <string name="scan_error_generic">Что-то пошло не так.</string>
+  <string name="scan_error_no_pages">Для создания PDF нужна хотя бы одна страница.</string>
+  <string name="scan_default_name">Скан %1$s</string>
+
+  <string name="scan_kind_whiteboard">Доска</string>
+  <string name="scan_kind_book">Книга</string>
+  <string name="scan_kind_document">Документ</string>
+  <string name="scan_kind_id_card">Удостоверение</string>
+  <string name="scan_kind_business_card">Визитка</string>
+
+  <string name="scan_status_whiteboard">Поместите всю доску в кадр</string>
+  <string name="scan_status_capturing">Съёмка…</string>
+  <string name="scan_status_id_back">Переверните карточку и снимите оборотную сторону</string>
+  <string name="scan_status_id_front">Снимите лицевую сторону карточки</string>
+  <string name="scan_status_manual">Выровняйте страницу и нажмите кнопку съёмки</string>
+  <string name="scan_status_steady_capturing">Съёмка… держите устройство неподвижно</string>
+  <string name="scan_status_not_found">Документ не найден. Снимите вручную.</string>
+  <string name="scan_status_hold_steady">Держите неподвижно</string>
+  <string name="scan_status_looking">Поиск документа</string>
+
+  <string name="scan_close">Закрыть</string>
+  <string name="scan_retake_page">Переснять страницу</string>
+  <string name="scan_recent_scans">Недавние сканы</string>
+  <string name="scan_flash_off">Вспышка выкл.</string>
+  <string name="scan_flash_auto">Вспышка авто</string>
+  <string name="scan_flash_on">Вспышка вкл.</string>
+  <string name="scan_no_front_flash">На фронтальной камере нет вспышки</string>
+  <string name="scan_switch_back">Переключить на основную камеру</string>
+  <string name="scan_switch_front">Переключить на фронтальную камеру</string>
+  <string name="scan_auto_off_action">Выключить автосъёмку</string>
+  <string name="scan_auto_on_action">Включить автосъёмку</string>
+  <string name="scan_auto">Авто</string>
+  <string name="scan_manual">Вручную</string>
+  <string name="scan_camera_access">Разрешите доступ к камере, чтобы сканировать документы.</string>
+  <string name="scan_open_settings">Открыть настройки</string>
+  <string name="scan_allow_camera">Разрешить камеру</string>
+  <string name="scan_front_captured">Лицевая сторона снята</string>
+  <string name="scan_capture_back">Теперь снимите оборотную сторону</string>
+  <string name="scan_retake">Переснять</string>
+  <string name="scan_open">Открыть</string>
+  <string name="scan_share">Поделиться</string>
+  <string name="scan_import_gallery">Импорт из галереи</string>
+  <string name="scan_capture">Снять</string>
+  <plurals name="scan_review_pages">
+    <item quantity="one">Просмотр: %d страница</item>
+    <item quantity="few">Просмотр: %d страницы</item>
+    <item quantity="many">Просмотр: %d страниц</item>
+    <item quantity="other">Просмотр: %d страницы</item>
+  </plurals>
+
+  <string name="scan_recent_empty">Созданные сканы появятся здесь, чтобы их можно было снова отредактировать.</string>
+  <string name="scan_state_draft">Черновик</string>
+  <string name="scan_state_unsaved">Есть несохранённые изменения</string>
+  <string name="scan_state_saved">Сохранён</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">Открыть PDF</string>
+  <string name="scan_delete_scan">Удалить скан</string>
+  <string name="scan_delete_scan_title">Удалить этот скан?</string>
+  <string name="scan_delete_scan_msg">Фото и правки будут удалены. Уже сохранённый PDF останется в разделе «Файлы».</string>
+  <string name="scan_delete">Удалить</string>
+
+  <string name="scan_cancel_selection">Отменить выбор</string>
+  <string name="scan_selected">Выбрано: %d</string>
+  <string name="scan_select_all">Выбрать все</string>
+  <string name="scan_back">Назад</string>
+  <string name="scan_rename">Переименовать</string>
+  <string name="scan_rename_title">Переименовать скан</string>
+  <string name="scan_add_pages">Добавить страницы</string>
+  <string name="scan_page_size">Размер страницы</string>
+  <string name="scan_apply_all">Применить ко всем страницам</string>
+  <string name="scan_applied_all">Применено ко всем страницам</string>
+  <string name="scan_done">Готово</string>
+  <string name="scan_cancel">Отмена</string>
+  <string name="scan_reset">Сбросить</string>
+
+  <string name="scan_tool_add">Добавить</string>
+  <string name="scan_tool_crop">Обрезка</string>
+  <string name="scan_tool_rotate">Поворот</string>
+  <string name="scan_tool_filters">Фильтры</string>
+  <string name="scan_tool_adjust">Коррекция</string>
+  <string name="scan_tool_cleanup">Очистка</string>
+  <string name="scan_tool_markup">Разметка</string>
+  <string name="scan_tool_resize">Размер</string>
+  <string name="scan_tool_reorder">Порядок</string>
+  <string name="scan_tool_delete">Удалить</string>
+
+  <string name="scan_reorder_title">Порядок страниц</string>
+  <string name="scan_reorder_hint">Удерживайте страницу и перетащите её на новое место.</string>
+  <string name="scan_delete_page_title">Удалить эту страницу?</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="one">Удалить %d страницу?</item>
+    <item quantity="few">Удалить %d страницы?</item>
+    <item quantity="many">Удалить %d страниц?</item>
+    <item quantity="other">Удалить %d страницы?</item>
+  </plurals>
+  <string name="scan_delete_page_msg">Страница будет удалена из скана. Это нельзя отменить.</string>
+  <string name="scan_reset_page_title">Сбросить эту страницу?</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="one">Сбросить %d страницу?</item>
+    <item quantity="few">Сбросить %d страницы?</item>
+    <item quantity="many">Сбросить %d страниц?</item>
+    <item quantity="other">Сбросить %d страницы?</item>
+  </plurals>
+  <string name="scan_reset_msg">Обрезка вернётся к найденным краям, а поворот, фильтр, яркость, контраст, очистка и разметка будут сброшены.</string>
+
+  <string name="scan_filter_original">Исходный цвет</string>
+  <string name="scan_filter_auto">Автоцвет</string>
+  <string name="scan_filter_light">Светлый текст</string>
+  <string name="scan_filter_gray">Оттенки серого</string>
+  <string name="scan_filter_whiteboard">Доска</string>
+  <string name="scan_brightness">Яркость</string>
+  <string name="scan_contrast">Контраст</string>
+
+  <string name="scan_size_fit">Исходный размер</string>
+  <string name="scan_size_a4_portrait">A4 портрет</string>
+  <string name="scan_size_a4_landscape">A4 альбом</string>
+  <string name="scan_size_a5_portrait">A5 портрет</string>
+  <string name="scan_size_a5_landscape">A5 альбом</string>
+  <string name="scan_size_letter_portrait">Letter портрет</string>
+  <string name="scan_size_letter_landscape">Letter альбом</string>
+  <string name="scan_size_legal_portrait">Legal портрет</string>
+  <string name="scan_size_legal_landscape">Legal альбом</string>
+
+  <string name="scan_side_front">Лицевая</string>
+  <string name="scan_side_back">Оборотная</string>
+  <string name="scan_auto_detect">Автоопределение</string>
+  <string name="scan_no_crop">Без обрезки</string>
+
+  <string name="scan_brush">Кисть</string>
+  <string name="scan_area">Область</string>
+  <string name="scan_pen">Ручка</string>
+  <string name="scan_rectangle">Прямоугольник</string>
+  <string name="scan_ellipse">Эллипс</string>
+  <string name="scan_undo">Отменить</string>
+  <string name="scan_clear">Очистить</string>
+  <string name="scan_pen_size">Размер %d</string>
+  <string name="scan_paper_color">Цвет бумаги</string>
+  <string name="scan_swatch_auto">Авто</string>
+  <string name="scan_choose_color">Выберите цвет</string>
+  <string name="scan_pick_color">Взять цвет со страницы</string>
+  <string name="scan_hint_sampling">Нажмите на страницу, чтобы взять её цвет.</string>
+  <string name="scan_hint_cleanup">Закрашивайте пятна, пальцы или отметки. «Авто» использует цвет бумаги.</string>
+</resources>

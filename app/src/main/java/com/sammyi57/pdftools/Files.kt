@@ -37,15 +37,25 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-private enum class Filter(val label: String) { All("All"), Pdf("PDF"), Zip("ZIP"), Recent("Recent") }
+private enum class Filter {
+  All, Pdf, Zip, Recent;
 
-private enum class DriveFilter(val label: String) { All("All"), Recent("Recent"), OnPhone("On this phone"), DriveOnly("Only in Drive") }
+  val label get() = when (this) { All -> str(R.string.files_filter_all); Pdf -> "PDF"; Zip -> "ZIP"; Recent -> str(R.string.files_filter_recent) }
+}
+
+private enum class DriveFilter {
+  All, Recent, OnPhone, DriveOnly;
+
+  val label get() = str(when (this) { All -> R.string.files_filter_all; Recent -> R.string.files_filter_recent; OnPhone -> R.string.files_filter_on_phone; DriveOnly -> R.string.files_filter_drive_only })
+}
 
 /** Saved: what the app made. Phone: every PDF on the device. Drive: the synced Google Drive folder. */
 private enum class Place { Saved, Phone, Drive }
@@ -98,18 +108,18 @@ fun FilesTab() {
   }
   val filteredBytes = filtered.sumOf { it.size }
   val subtitle = when {
-    needle.isNotEmpty() || filter != Filter.All -> if (filtered.isNotEmpty()) "${plural(filtered.size, "file")} · ${fmtSize(filteredBytes)}" else "No matching files"
-    folder != null -> if (files.isNotEmpty()) "${plural(files.size, "file")} · ${fmtSize(filteredBytes)}" else "Empty folder"
-    all.isNotEmpty() && folders.isNotEmpty() -> "${plural(all.size, "file")} across ${plural(folders.size, "folder")} · ${fmtSize(all.sumOf { it.size })} on this phone"
-    all.isNotEmpty() -> "${plural(all.size, "file")} · ${fmtSize(all.sumOf { it.size })} on this phone"
-    folders.isNotEmpty() -> plural(folders.size, "folder")
+    needle.isNotEmpty() || filter != Filter.All -> if (filtered.isNotEmpty()) stringResource(R.string.files_sub_count_size, pluralStringResource(R.plurals.files_n_files, filtered.size, filtered.size), fmtSize(filteredBytes)) else stringResource(R.string.files_sub_none_match)
+    folder != null -> if (files.isNotEmpty()) stringResource(R.string.files_sub_count_size, pluralStringResource(R.plurals.files_n_files, files.size, files.size), fmtSize(filteredBytes)) else stringResource(R.string.files_sub_empty_folder)
+    all.isNotEmpty() && folders.isNotEmpty() -> stringResource(R.string.files_sub_across, pluralStringResource(R.plurals.files_n_files, all.size, all.size), pluralStringResource(R.plurals.files_n_folders, folders.size, folders.size), fmtSize(all.sumOf { it.size }))
+    all.isNotEmpty() -> stringResource(R.string.files_sub_on_phone, pluralStringResource(R.plurals.files_n_files, all.size, all.size), fmtSize(all.sumOf { it.size }))
+    folders.isNotEmpty() -> pluralStringResource(R.plurals.files_n_folders, folders.size, folders.size)
     else -> null
   }
 
-  val newFolder = { prompt = PromptSpec("New Folder", "Enter a name for this folder", "Folder name", "", "Create") { createFolder(it) } }
+  val newFolder = { prompt = PromptSpec(str(R.string.files_new_folder_title), str(R.string.files_new_folder_msg), str(R.string.files_folder_name), "", str(R.string.files_create)) { createFolder(it) } }
   val deleteFile = { f: Saved ->
-    if (Backup.hasDriveCopies(listOf(f.path))) deleteChoice = DeleteChoice("Delete this file?", "\"${f.name}\"", listOf(f.path)) { removeFile(f.path) }
-    else confirm = ConfirmSpec("Delete this file?", "\"${f.name}\" will be removed from this phone. Copies you already shared are not affected.") { removeFile(f.path) }
+    if (Backup.hasDriveCopies(listOf(f.path))) deleteChoice = DeleteChoice(str(R.string.files_delete_file_q), "\"${f.name}\"", listOf(f.path)) { removeFile(f.path) }
+    else confirm = ConfirmSpec(str(R.string.files_delete_file_q), str(R.string.files_delete_file_msg, f.name)) { removeFile(f.path) }
   }
   val deleteFolder = { f: Folder, count: Int ->
     val paths = listFiles(f.path).map { it.path }
@@ -118,8 +128,8 @@ fun FilesTab() {
       scope.launch { try { Backup.deleteFolder(f.name) } catch (e: Exception) { Backup.update { it.copy(error = Backup.describe(e)) } } }
       Unit
     }
-    if (Backup.hasDriveCopies(paths)) deleteChoice = DeleteChoice("Delete folder?", "\"${f.name}\" and ${plural(count, "file")} inside", paths, both) { removeFolder(f.path) }
-    else confirm = ConfirmSpec("Delete folder?", "\"${f.name}\" and ${if (count == 0) "any files inside" else "${plural(count, "file")} inside"} will be permanently deleted.") { removeFolder(f.path) }
+    if (Backup.hasDriveCopies(paths)) deleteChoice = DeleteChoice(str(R.string.files_delete_folder_q), str(R.string.files_folder_and_files, f.name, plurals(R.plurals.files_n_files, count)), paths, both) { removeFolder(f.path) }
+    else confirm = ConfirmSpec(str(R.string.files_delete_folder_q), if (count == 0) str(R.string.files_delete_folder_msg_empty, f.name) else str(R.string.files_delete_folder_msg, f.name, plurals(R.plurals.files_n_files, count))) { removeFolder(f.path) }
   }
 
   Screen {
@@ -127,19 +137,19 @@ fun FilesTab() {
       Row(Modifier.padding(top = 4.dp).tap(scaleTo = 0.95f, onClick = goBack).padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         Icon(I.arrowLeft, 20.dp)
         Spacer(Modifier.size(6.dp))
-        T("All Files", Type.med, c.sub)
+        T(stringResource(R.string.files_all_files), Type.med, c.sub)
       }
-      LargeTitle(folderName, if (onDrive) "In Google Drive" else subtitle)
+      LargeTitle(folderName, if (onDrive) stringResource(R.string.files_in_drive) else subtitle)
     } else {
-      LargeTitle("Files", when (place) { Place.Drive -> "Synced with Google Drive"; Place.Phone -> "Every PDF on this phone"; Place.Saved -> subtitle })
+      LargeTitle(stringResource(R.string.files_title), when (place) { Place.Drive -> stringResource(R.string.files_sub_drive); Place.Phone -> stringResource(R.string.files_sub_phone); Place.Saved -> subtitle })
     }
 
     // Saved / Phone / Google Drive, only at the top level: inside a folder the subtitle already says which side it is.
     if (folderName == null) {
-      Segmented(listOf(Place.Saved to "Saved", Place.Phone to "Phone", Place.Drive to "Drive"), place, icons = listOf(I.folderOutline, I.cellphone, I.googleDrive)) { place = it; query = "" }
+      Segmented(listOf(Place.Saved to stringResource(R.string.files_place_saved), Place.Phone to stringResource(R.string.files_place_phone), Place.Drive to stringResource(R.string.files_place_drive)), place, icons = listOf(I.folderOutline, I.cellphone, I.googleDrive)) { place = it; query = "" }
       Spacer(Modifier.height(12.dp))
     }
-    SearchField(query, { query = it }, if (place == Place.Phone) "Search PDFs on this phone…" else "Search files…")
+    SearchField(query, { query = it }, if (place == Place.Phone) stringResource(R.string.files_search_phone) else stringResource(R.string.files_search))
 
     AnimatedContent(place, label = "place", transitionSpec = { fadeIn(tween(220)) togetherWith fadeOut(tween(120)) }) { where ->
       Column {
@@ -154,7 +164,7 @@ fun FilesTab() {
         // Folders sit on top as a strip of cards; the filters below only narrow the files.
         val showFolders = folder == null && needle.isEmpty() && (folders.isNotEmpty() || files.isNotEmpty())
         if (showFolders) {
-          GroupLabel(if (folders.isEmpty()) "Folders" else "Folders · ${folders.size}", first = true)
+          GroupLabel(if (folders.isEmpty()) stringResource(R.string.files_folders) else stringResource(R.string.files_folders_n, folders.size), first = true)
           Row(Modifier.padding(top = 4.dp).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             NewFolderCard(newFolder)
             folders.forEach { (f, n) ->
@@ -164,18 +174,18 @@ fun FilesTab() {
         }
         when {
           files.isEmpty() && needle.isEmpty() && showFolders -> T(
-            "Files you save outside a folder appear here.", Type.small, c.sub, Modifier.fillMaxWidth().padding(top = 28.dp), align = TextAlign.Center,
+            stringResource(R.string.files_outside_folder), Type.small, c.sub, Modifier.fillMaxWidth().padding(top = 28.dp), align = TextAlign.Center,
           )
           files.isEmpty() && needle.isEmpty() -> Empty(
             { Illustration(R.drawable.illo_add_files, Modifier.fillMaxWidth(0.56f)) },
-            if (folder != null) "This folder is empty" else "No files yet",
-            if (folder != null) "Move files into this folder or generate new PDFs." else "PDFs you merge, split, compress or scan are saved here, so you can share them again later.",
+            if (folder != null) stringResource(R.string.files_folder_empty) else stringResource(R.string.files_no_files_yet),
+            if (folder != null) stringResource(R.string.files_folder_empty_hint) else stringResource(R.string.files_no_files_hint),
           ) {
-            if (folder != null) Btn("Back to All Files", Modifier.fillMaxWidth(), kind = BtnKind.Secondary, onClick = goBack)
+            if (folder != null) Btn(stringResource(R.string.files_back_to_all), Modifier.fillMaxWidth(), kind = BtnKind.Secondary, onClick = goBack)
             else {
-              Btn("Create a folder", Modifier.fillMaxWidth(), I.folderPlusOutline, onClick = newFolder)
-              Btn("Scan a document", Modifier.fillMaxWidth(), I.cameraOutline, BtnKind.Secondary) { nav.scan() }
-              Btn("Browse tools", Modifier.fillMaxWidth(), kind = BtnKind.Secondary) { nav.show(Tab.Tools) }
+              Btn(stringResource(R.string.files_create_folder), Modifier.fillMaxWidth(), I.folderPlusOutline, onClick = newFolder)
+              Btn(stringResource(R.string.files_scan_document), Modifier.fillMaxWidth(), I.cameraOutline, BtnKind.Secondary) { nav.scan() }
+              Btn(stringResource(R.string.files_browse_tools), Modifier.fillMaxWidth(), kind = BtnKind.Secondary) { nav.show(Tab.Tools) }
             }
           }
           else -> {
@@ -186,7 +196,7 @@ fun FilesTab() {
               Filter.entries.forEach { f -> Chip(f.label, filter == f) { filter = f } }
             }
             if (filtered.isEmpty()) {
-              T("No files match \"${needle.ifEmpty { filter.label }}\".", Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 28.dp), align = TextAlign.Center)
+              T(stringResource(R.string.files_no_match, needle.ifEmpty { filter.label }), Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 28.dp), align = TextAlign.Center)
             }
             byDay(filtered) { it.modified }.forEachIndexed { gi, (label, items) ->
               GroupLabel(label, first = gi == 0)
@@ -198,7 +208,7 @@ fun FilesTab() {
                   ) {
                     // Only files still waiting to upload get a cloud: "Synced" is the normal state.
                     if (Backup.waiting(f.path, f.name)) Icon(I.cloudUploadOutline, 17.dp, c.accent)
-                    IconBtn(I.dotsVertical, color = c.sub, label = "More") { menu = Menu.OfFile(f) }
+                    IconBtn(I.dotsVertical, color = c.sub, label = stringResource(R.string.files_more)) { menu = Menu.OfFile(f) }
                   }
                 }
               }
@@ -218,23 +228,23 @@ fun FilesTab() {
         when (m) {
           is Menu.OfFile -> {
             val f = m.f
-            scans[f.name]?.let { id -> MenuRow(I.fileDocumentEditOutline, "Edit scan", onClick = pick { nav.scan(id) }) }
-            MenuRow(I.shareVariantOutline, "Share", onClick = pick { share(f.path, f.name) })
+            scans[f.name]?.let { id -> MenuRow(I.fileDocumentEditOutline, stringResource(R.string.files_edit_scan), onClick = pick { nav.scan(id) }) }
+            MenuRow(I.shareVariantOutline, stringResource(R.string.files_share), onClick = pick { share(f.path, f.name) })
             if (kindOf(f.name) == DocKind.Pdf) {
-              MenuRow(I.fileWordOutline, "Save as Word doc", onClick = pick { exporting = f to true })
-              MenuRow(I.fileImageOutline, "Save as JPEG", onClick = pick { exporting = f to false })
+              MenuRow(I.fileWordOutline, stringResource(R.string.files_save_word), onClick = pick { exporting = f to true })
+              MenuRow(I.fileImageOutline, stringResource(R.string.files_save_jpeg), onClick = pick { exporting = f to false })
             }
-            MenuRow(I.pencilOutline, "Rename", onClick = pick {
-              prompt = PromptSpec("Rename File", "Rename \"${f.name}\"", "File name", stem(f.name), "Save") { relinkPdf(f.path, renameFile(f, it)) }
+            MenuRow(I.pencilOutline, stringResource(R.string.files_rename), onClick = pick {
+              prompt = PromptSpec(str(R.string.files_rename_file_title), str(R.string.files_rename_quoted, f.name), str(R.string.files_file_name), stem(f.name), str(R.string.files_save)) { relinkPdf(f.path, renameFile(f, it)) }
             })
-            MenuRow(I.folderMoveOutline, "Move to folder", onClick = pick { moving = f })
-            MenuRow(I.deleteOutline, "Delete", color = c.accent, onClick = pick { deleteFile(f) })
+            MenuRow(I.folderMoveOutline, stringResource(R.string.files_move_to_folder), onClick = pick { moving = f })
+            MenuRow(I.deleteOutline, stringResource(R.string.files_delete), color = c.accent, onClick = pick { deleteFile(f) })
           }
           is Menu.OfFolder -> {
-            MenuRow(I.pencilOutline, "Rename", onClick = pick {
-              prompt = PromptSpec("Rename Folder", "Rename \"${m.f.name}\"", "Folder name", m.f.name, "Save") { renameFolder(m.f.path, it) }
+            MenuRow(I.pencilOutline, stringResource(R.string.files_rename), onClick = pick {
+              prompt = PromptSpec(str(R.string.files_rename_folder_title), str(R.string.files_rename_quoted, m.f.name), str(R.string.files_folder_name), m.f.name, str(R.string.files_save)) { renameFolder(m.f.path, it) }
             })
-            MenuRow(I.deleteOutline, "Delete", color = c.accent, onClick = pick { deleteFolder(m.f, m.count) })
+            MenuRow(I.deleteOutline, stringResource(R.string.files_delete), color = c.accent, onClick = pick { deleteFolder(m.f, m.count) })
           }
         }
       }
@@ -242,15 +252,15 @@ fun FilesTab() {
   }
 
   prompt?.let { p -> PromptDialog(p.title, p.initial, p.subtitle, p.placeholder, p.submit, onClose = { prompt = null }, onSubmit = p.run) }
-  confirm?.let { cf -> ConfirmDialog(cf.title, cf.message, "Delete", danger = true, onDismiss = { confirm = null }, onConfirm = cf.run) }
+  confirm?.let { cf -> ConfirmDialog(cf.title, cf.message, stringResource(R.string.files_delete), danger = true, onDismiss = { confirm = null }, onConfirm = cf.run) }
 
   deleteChoice?.let { d ->
-    AppDialog({ deleteChoice = null }, d.title, "${d.what} ${if (d.paths.size > 1) "are" else "is"} also in your Google Drive.") {
+    AppDialog({ deleteChoice = null }, d.title, pluralStringResource(R.plurals.files_also_in_drive, d.paths.size, d.what)) {
       Column(Modifier.padding(top = 18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Btn("Delete from this phone only", Modifier.fillMaxWidth(), I.cellphoneRemove, BtnKind.Secondary) { Backup.keepInDriveOnly(d.paths); d.remove(); deleteChoice = null }
-        Btn("Delete from phone and Drive", Modifier.fillMaxWidth(), I.deleteOutline, BtnKind.Danger) { (d.removeBoth ?: d.remove)(); deleteChoice = null }
+        Btn(stringResource(R.string.files_delete_phone_only), Modifier.fillMaxWidth(), I.cellphoneRemove, BtnKind.Secondary) { Backup.keepInDriveOnly(d.paths); d.remove(); deleteChoice = null }
+        Btn(stringResource(R.string.files_delete_phone_and_drive), Modifier.fillMaxWidth(), I.deleteOutline, BtnKind.Danger) { (d.removeBoth ?: d.remove)(); deleteChoice = null }
         T(
-          "Phone only keeps the Drive copy; you can download it again from Files → Google Drive. Phone and Drive moves the Drive copy to Drive's Trash for 30 days.",
+          stringResource(R.string.files_delete_explain),
           Type.small, c.sub, align = TextAlign.Center,
         )
       }
@@ -258,10 +268,10 @@ fun FilesTab() {
   }
 
   moving?.let { f ->
-    AppDialog({ moving = null }, "Move File", f.name) {
+    AppDialog({ moving = null }, stringResource(R.string.files_move_file), f.name) {
       Column(Modifier.padding(top = 12.dp, bottom = 16.dp)) {
         if (folder != null) {
-          MenuRow(I.homeOutline, "All Files (Root)", "Move out of this folder", c.accent, trailing = { Icon(I.chevronRight, 20.dp, c.faint) }) { moveFileToRoot(f.path); moving = null }
+          MenuRow(I.homeOutline, stringResource(R.string.files_move_root), stringResource(R.string.files_move_out), c.accent, trailing = { Icon(I.chevronRight, 20.dp, c.faint) }) { moveFileToRoot(f.path); moving = null }
         }
         val targets = folders.filter { it.first.path != folder?.path }
         targets.forEach { (t, n) ->
@@ -272,16 +282,16 @@ fun FilesTab() {
             FolderGlyph(28.dp)
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
               T(t.name, Type.item)
-              T(plural(n, "file"), Type.small, c.sub)
+              T(pluralStringResource(R.plurals.files_n_files, n, n), Type.small, c.sub)
             }
             Icon(I.chevronRight, 20.dp, c.faint)
           }
         }
         if (targets.isEmpty() && folder == null) {
-          T("No folders exist yet. Create a folder first to organize files.", Type.small, c.sub, Modifier.fillMaxWidth().padding(vertical = 16.dp), align = TextAlign.Center)
+          T(stringResource(R.string.files_no_folders), Type.small, c.sub, Modifier.fillMaxWidth().padding(vertical = 16.dp), align = TextAlign.Center)
         }
       }
-      Btn("Cancel", Modifier.fillMaxWidth(), kind = BtnKind.Secondary) { moving = null }
+      Btn(stringResource(R.string.files_cancel), Modifier.fillMaxWidth(), kind = BtnKind.Secondary) { moving = null }
     }
   }
 
@@ -294,12 +304,12 @@ private val FOLDER_CARD = 128.dp
 private fun NewFolderCard(onClick: () -> Unit) {
   val shape = RoundedCornerShape(Radius.group)
   Column(
-    Modifier.width(FOLDER_CARD).height(112.dp).tap(shape = shape, scaleTo = 0.95f, label = "New folder", onClick = onClick)
+    Modifier.width(FOLDER_CARD).height(112.dp).tap(shape = shape, scaleTo = 0.95f, label = stringResource(R.string.files_new_folder_card), onClick = onClick)
       .background(c.accentSoft, shape).padding(14.dp),
     verticalArrangement = Arrangement.SpaceBetween,
   ) {
     Box(Modifier.size(38.dp).background(c.surface, CircleShape), contentAlignment = Alignment.Center) { Icon(I.plus, 20.dp, c.accent) }
-    T("New folder", Type.bold, c.accent, maxLines = 1)
+    T(stringResource(R.string.files_new_folder_card), Type.bold, c.accent, maxLines = 1)
   }
 }
 
@@ -307,17 +317,17 @@ private fun NewFolderCard(onClick: () -> Unit) {
 private fun FolderCard(name: String, count: Int, onOpen: () -> Unit, onMore: () -> Unit) {
   val shape = RoundedCornerShape(Radius.group)
   Box(
-    Modifier.width(FOLDER_CARD).height(112.dp).tap(shape = shape, scaleTo = 0.95f, label = "Open $name", onLongClick = onMore, onClick = onOpen)
+    Modifier.width(FOLDER_CARD).height(112.dp).tap(shape = shape, scaleTo = 0.95f, label = stringResource(R.string.files_open_folder, name), onLongClick = onMore, onClick = onOpen)
       .background(c.surface, shape).border(0.6.dp, c.lineStrong, shape),
   ) {
     Column(Modifier.fillMaxSize().padding(14.dp), verticalArrangement = Arrangement.SpaceBetween) {
       FolderGlyph(40.dp)
       Column {
         T(name, Type.bold, maxLines = 1)
-        T(plural(count, "file"), Type.small, c.sub, maxLines = 1)
+        T(pluralStringResource(R.plurals.files_n_files, count, count), Type.small, c.sub, maxLines = 1)
       }
     }
-    Box(Modifier.align(Alignment.TopEnd).padding(4.dp)) { IconBtn(I.dotsVertical, 18.dp, c.sub, "More", onClick = onMore) }
+    Box(Modifier.align(Alignment.TopEnd).padding(4.dp)) { IconBtn(I.dotsVertical, 18.dp, c.sub, stringResource(R.string.files_more), onClick = onMore) }
   }
 }
 
@@ -340,10 +350,10 @@ private fun ExportDialog(pdf: Saved, word: Boolean, onClose: () -> Unit) {
   }
   val f = file
   when {
-    failed -> AppDialog(onClose, "Couldn’t convert this PDF", "It may be password-protected or damaged.") {
-      Btn("OK", Modifier.fillMaxWidth().padding(top = 18.dp), kind = BtnKind.Secondary, onClick = onClose)
+    failed -> AppDialog(onClose, stringResource(R.string.files_export_failed), stringResource(R.string.files_export_failed_hint)) {
+      Btn(stringResource(R.string.files_ok), Modifier.fillMaxWidth().padding(top = 18.dp), kind = BtnKind.Secondary, onClick = onClose)
     }
-    f == null -> AppDialog(onClose, if (word) "Saving as Word doc…" else "Saving as JPEG…", "Every page is converted on this phone.") {
+    f == null -> AppDialog(onClose, if (word) stringResource(R.string.files_saving_word) else stringResource(R.string.files_saving_jpeg), stringResource(R.string.files_saving_hint)) {
       Spinner(modifier = Modifier.padding(vertical = 20.dp).align(Alignment.CenterHorizontally))
     }
     else -> {
@@ -352,23 +362,23 @@ private fun ExportDialog(pdf: Saved, word: Boolean, onClose: () -> Unit) {
       val run = { key: String, fn: suspend () -> String? ->
         if (busy.isEmpty()) scope.launch {
           busy = key
-          try { fn()?.let { notes = notes + (key to it) } } catch (e: Exception) { notes = notes + (key to (e.message ?: "Something went wrong.")) }
+          try { fn()?.let { notes = notes + (key to it) } } catch (e: Exception) { notes = notes + (key to (e.message ?: str(R.string.files_something_wrong))) }
           busy = ""
         }
         Unit
       }
-      AppDialog(onClose, if (word) "Word doc saved" else if (many) "JPEGs saved" else "JPEG saved", "${f.name} · ${fmtSize(f.size)} · in Files") {
+      AppDialog(onClose, if (word) stringResource(R.string.files_word_saved) else if (many) stringResource(R.string.files_jpegs_saved) else stringResource(R.string.files_jpeg_saved), stringResource(R.string.files_saved_sub, f.name, fmtSize(f.size))) {
         Column(Modifier.padding(top = 10.dp)) {
           val option = @Composable { key: String, glyph: Int, title: String, sub: String, fn: suspend () -> String? ->
             MenuRow(glyph, title, notes[key] ?: sub, trailing = { if (busy == key) Spinner() }) { run(key, fn) }
           }
-          option("open", I.openInNew, "Open", if (word) "In your Word or docs app" else if (many) "A ZIP with one JPEG per page" else "In your gallery or photo app") { openFile(f.path, f.name); null }
-          option("device", I.cellphoneArrowDown, "Save to device", "Pick a folder, like Downloads") { saveToDevice(f).takeIf { it.isNotEmpty() }?.let { "Saved to $it" } }
-          option("drive", I.googleDrive, "Save to Google Drive", if (drive.enabled) "PDF Tools folder · ${drive.email}" else "Turn on Drive sync in Settings first") {
+          option("open", I.openInNew, stringResource(R.string.files_open), if (word) stringResource(R.string.files_open_word_sub) else if (many) stringResource(R.string.files_open_zip_sub) else stringResource(R.string.files_open_jpeg_sub)) { openFile(f.path, f.name); null }
+          option("device", I.cellphoneArrowDown, stringResource(R.string.files_save_device), stringResource(R.string.files_save_device_sub)) { saveToDevice(f).takeIf { it.isNotEmpty() }?.let { str(R.string.files_saved_to, it) } }
+          option("drive", I.googleDrive, stringResource(R.string.files_save_drive), if (drive.enabled) stringResource(R.string.files_save_drive_sub, drive.email ?: "") else stringResource(R.string.files_save_drive_off)) {
             if (!drive.enabled) { onClose(); nav.show(Tab.Settings); null }
-            else try { Backup.saveCopy(f, mimeOf(f.name)); "Uploaded to PDF Tools in your Drive" } catch (e: Exception) { throw UserError(Backup.describe(e)) }
+            else try { Backup.saveCopy(f, mimeOf(f.name)); str(R.string.files_uploaded_drive) } catch (e: Exception) { throw UserError(Backup.describe(e)) }
           }
-          option("share", I.shareVariantOutline, "Share", "Send to an app or contact") { share(f.path, f.name); null }
+          option("share", I.shareVariantOutline, stringResource(R.string.files_share), stringResource(R.string.files_share_sub)) { share(f.path, f.name); null }
         }
       }
     }
@@ -401,8 +411,8 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
   BackHandler(picked != null) { picked = null } // back leaves selection before it leaves a folder
 
   if (!state.enabled) {
-    Empty({ Illustration(R.drawable.illo_cloud_sync, Modifier.fillMaxWidth(0.66f)) }, "Google Drive sync is off", "Turn it on to keep your PDFs and folders the same on this phone and in your own Google Drive.") {
-      Btn("Turn on in Settings", Modifier.fillMaxWidth(), I.cogOutline) { nav.show(Tab.Settings) }
+    Empty({ Illustration(R.drawable.illo_cloud_sync, Modifier.fillMaxWidth(0.66f)) }, stringResource(R.string.files_drive_off_title), stringResource(R.string.files_drive_off_hint)) {
+      Btn(stringResource(R.string.files_turn_on_settings), Modifier.fillMaxWidth(), I.cogOutline) { nav.show(Tab.Settings) }
     }
     return
   }
@@ -415,7 +425,7 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
     if (todo.isEmpty()) picked = null
     else scope.launch {
       error = ""
-      val label = { done: Int -> if (todo.size > 1) "Downloading ${minOf(done + 1, todo.size)} of ${todo.size}…" else "Downloading…" }
+      val label = { done: Int -> if (todo.size > 1) str(R.string.files_downloading_n, minOf(done + 1, todo.size), todo.size) else str(R.string.files_downloading) }
       downloading = label(0)
       try {
         Backup.downloadToPhone(todo) { downloading = label(it) }
@@ -448,18 +458,19 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
       Modifier.fillMaxWidth().shadow(14.dp, shape).background(c.surface, shape).border(0.6.dp, c.lineStrong, shape).padding(8.dp),
       verticalAlignment = Alignment.CenterVertically,
     ) {
-      IconBtn(I.close, label = "Cancel selection") { picked = null }
+      IconBtn(I.close, label = stringResource(R.string.files_cancel_selection)) { picked = null }
       Column(Modifier.weight(1f).padding(start = 2.dp)) {
-        T("${plural(chosen.size, "file")} selected", Type.bold)
+        T(pluralStringResource(R.plurals.files_n_selected, chosen.size, chosen.size), Type.bold)
         T(
           downloading.ifEmpty {
-            if (toFetch.isNotEmpty()) "${fmtSize(toFetch.sumOf { it.size })} to download${if (toFetch.size < chosen.size) " · ${chosen.size - toFetch.size} already here" else ""}"
-            else "Already on this phone"
+            if (toFetch.isEmpty()) stringResource(R.string.files_already_on_phone)
+            else if (toFetch.size < chosen.size) stringResource(R.string.files_to_download_some, fmtSize(toFetch.sumOf { it.size }), chosen.size - toFetch.size)
+            else stringResource(R.string.files_to_download, fmtSize(toFetch.sumOf { it.size }))
           },
           Type.small, c.sub, maxLines = 1,
         )
       }
-      Btn("Download", icon = I.downloadOutline, busy = downloading.isNotEmpty(), enabled = toFetch.isNotEmpty(), height = 46.dp) { download(chosen) }
+      Btn(stringResource(R.string.files_download), icon = I.downloadOutline, busy = downloading.isNotEmpty(), enabled = toFetch.isNotEmpty(), height = 46.dp) { download(chosen) }
     }
   }
 
@@ -479,7 +490,7 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
   val problem = error.ifEmpty { if (!Backup.syncing) state.error ?: "" else "" }
 
   Spacer(Modifier.height(12.dp))
-  GroupLabel(state.email ?: "Google Drive", if (Backup.syncing) "Syncing…" else "Sync now", if (Backup.syncing) null else ({ Backup.syncNow(); Unit }), first = true, caps = false)
+  GroupLabel(state.email ?: stringResource(R.string.files_google_drive), if (Backup.syncing) stringResource(R.string.files_syncing) else stringResource(R.string.files_sync_now), if (Backup.syncing) null else ({ Backup.syncNow(); Unit }), first = true, caps = false)
   Box(Modifier.padding(top = 6.dp).fillMaxWidth().height(0.6.dp).background(c.line)) // sets the account apart from the files under it
   if (problem.isNotEmpty()) T(problem, Type.small, c.accent, Modifier.padding(top = 4.dp, bottom = 4.dp))
   if (downloading.isNotEmpty() && picked == null) T(downloading, Type.small, c.sub, Modifier.padding(vertical = 4.dp))
@@ -488,19 +499,19 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
   when {
     data == null && problem.isEmpty() -> Spinner(c.accent, modifier = Modifier.padding(top = 40.dp).align(Alignment.CenterHorizontally))
     folders.isEmpty() && shown.isEmpty() && filter != DriveFilter.All && data != null -> T(
-      "No ${filter.label.lowercase()} files here.", Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 28.dp), align = TextAlign.Center,
+      stringResource(R.string.files_none_here, filter.label.lowercase()), Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 28.dp), align = TextAlign.Center,
     )
     folders.isNotEmpty() || shown.isNotEmpty() -> {
       if (folders.isNotEmpty()) {
-        GroupLabel("Folders")
+        GroupLabel(stringResource(R.string.files_folders))
         Group {
           folders.forEachIndexed { i, name ->
             ListRow(
-              name, first = i == 0, lead = { FolderGlyph() }, subtitle = plural(all.count { it.folder == name }, "file"),
+              name, first = i == 0, lead = { FolderGlyph() }, subtitle = all.count { it.folder == name }.let { pluralStringResource(R.plurals.files_n_files, it, it) },
               onClick = { onOpenFolder(name) }, onLongClick = { folderMenu = name },
             ) {
               if (busyId == name) Spinner(c.accent, modifier = Modifier.padding(horizontal = 10.dp))
-              else IconBtn(I.dotsVertical, color = c.sub, label = "More") { folderMenu = name }
+              else IconBtn(I.dotsVertical, color = c.sub, label = stringResource(R.string.files_more)) { folderMenu = name }
             }
           }
         }
@@ -508,7 +519,7 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
       byDay(shown) { it.modified }.forEachIndexed { gi, (label, items) ->
         val ids = items.map { it.id }
         val allOn = picked != null && ids.all { picked!!.contains(it) }
-        GroupLabel(label, if (picked != null) (if (allOn) "Deselect" else "Select all") else null, { toggle(ids, !allOn) })
+        GroupLabel(label, if (picked != null) (if (allOn) stringResource(R.string.files_deselect) else stringResource(R.string.files_select_all)) else null, { toggle(ids, !allOn) })
         Group {
           items.forEachIndexed { i, f ->
             val here = Backup.isOnPhone(f)
@@ -516,15 +527,15 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
             ListRow(
               stem(f.name), first = i == 0, marquee = true,
               lead = { if (picked != null) CheckMark(on) else DocGlyph() },
-              subtitle = "${if (needle.isNotEmpty() && f.folder.isNotEmpty()) "${f.folder} · " else ""}${fmtSize(f.size)} · ${fmtTime(f.modified)}${if (here) " · On this phone" else ""}",
+              subtitle = listOfNotNull(f.folder.takeIf { needle.isNotEmpty() && it.isNotEmpty() }, fmtSize(f.size), fmtTime(f.modified), stringResource(R.string.files_filter_on_phone).takeIf { here }).joinToString(" · "),
               onClick = if (picked != null) ({ toggle(listOf(f.id), !on) }) else if (busyId.isNotEmpty()) null else ({ act(f) { Backup.fetch(f).let { openFile(it.path, it.name) } } }),
               onLongClick = { if (downloading.isEmpty()) toggle(listOf(f.id), !on) },
             ) {
               if (picked == null) {
                 if (busyId == f.id) Spinner(c.accent, modifier = Modifier.padding(horizontal = 10.dp))
                 else {
-                  if (!here) IconBtn(I.downloadOutline, label = "Download") { if (downloading.isEmpty()) download(listOf(f)) }
-                  IconBtn(I.shareVariantOutline, label = "Share") { act(f) { Backup.fetch(f).let { share(it.path, it.name) } } }
+                  if (!here) IconBtn(I.downloadOutline, label = stringResource(R.string.files_download)) { if (downloading.isEmpty()) download(listOf(f)) }
+                  IconBtn(I.shareVariantOutline, label = stringResource(R.string.files_share)) { act(f) { Backup.fetch(f).let { share(it.path, it.name) } } }
                 }
               }
             }
@@ -533,7 +544,7 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
       }
     }
     data != null -> T(
-      if (needle.isNotEmpty()) "No Drive files match \"${query.trim()}\"." else if (folder != null) "This folder has no PDFs in Drive yet." else "No PDFs in your Drive folder yet.",
+      if (needle.isNotEmpty()) stringResource(R.string.files_drive_no_match, query.trim()) else if (folder != null) stringResource(R.string.files_drive_folder_empty) else stringResource(R.string.files_drive_empty),
       Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 40.dp), align = TextAlign.Center,
     )
   }
@@ -554,29 +565,30 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
         T(name, Type.bold, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp), maxLines = 1)
         val pick = { run: () -> Unit -> { folderMenu = null; run() } }
         MenuRow(
-          I.downloadOutline, "Download all",
-          if (toGet.isEmpty()) "Already on this phone" else "${plural(toGet.size, "file")} · ${fmtSize(toGet.sumOf { it.size })}",
+          I.downloadOutline, stringResource(R.string.files_download_all),
+          if (toGet.isEmpty()) stringResource(R.string.files_already_on_phone) else stringResource(R.string.files_sub_count_size, pluralStringResource(R.plurals.files_n_files, toGet.size, toGet.size), fmtSize(toGet.sumOf { it.size })),
           onClick = pick { if (downloading.isEmpty()) download(toGet) },
         )
-        MenuRow(I.pencilOutline, "Rename", onClick = pick { renaming = name })
-        MenuRow(I.deleteOutline, "Delete", color = c.accent, onClick = pick { deleting = name })
+        MenuRow(I.pencilOutline, stringResource(R.string.files_rename), onClick = pick { renaming = name })
+        MenuRow(I.deleteOutline, stringResource(R.string.files_delete), color = c.accent, onClick = pick { deleting = name })
       }
     }
   }
   renaming?.let { name ->
-    PromptDialog("Rename Folder", name, "Renamed in Drive and on this phone.", "Folder name", "Save", onClose = { renaming = null }) { typed ->
+    PromptDialog(stringResource(R.string.files_rename_folder_title), name, stringResource(R.string.files_renamed_in_drive), stringResource(R.string.files_folder_name), stringResource(R.string.files_save), onClose = { renaming = null }) { typed ->
       folderAct(name) { Backup.renameFolder(name, typed) }
     }
   }
   deleting?.let { name ->
     ConfirmDialog(
-      "Delete folder?", "\"$name\" and ${plural(all.count { it.folder == name }, "file")} inside go to Drive's Trash for 30 days, and are deleted from this phone.",
-      "Delete", danger = true, requireTyping = "confirm", onDismiss = { deleting = null },
+      stringResource(R.string.files_delete_folder_q),
+      stringResource(R.string.files_delete_drive_folder_msg, name, all.count { it.folder == name }.let { pluralStringResource(R.plurals.files_n_files, it, it) }),
+      stringResource(R.string.files_delete), danger = true, requireTyping = "confirm", onDismiss = { deleting = null },
     ) { folderAct(name) { Backup.deleteFolder(name) } }
   }
 
   T(
-    if (picked != null) "Tap files to add or remove them." else "Hold a file to pick several.",
+    if (picked != null) stringResource(R.string.files_hint_selecting) else stringResource(R.string.files_hint_hold),
     Type.small.copy(fontSize = Type.small.fontSize * 0.9f), c.faint, Modifier.fillMaxWidth().padding(top = 12.dp), align = TextAlign.Center,
   )
 }

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_share">공유</string>
+  <string name="app_back">뒤로</string>
+  <string name="app_close">닫기</string>
+  <string name="app_clear">지우기</string>
+  <string name="app_cancel">취소</string>
+  <string name="app_confirm">확인</string>
+  <string name="app_save">저장</string>
+  <string name="app_discard">버리기</string>
+  <string name="app_open">열기</string>
+  <string name="app_today">오늘</string>
+  <string name="app_yesterday">어제</string>
+  <string name="app_continue">계속</string>
+  <string name="app_skip">건너뛰기</string>
+  <string name="app_all_files">모든 파일</string>
+  <string name="app_files_title">파일</string>
+  <plurals name="app_files">
+    <item quantity="other">파일 %d개</item>
+  </plurals>
+
+  <string name="app_confirm_type_prompt">확인하려면 아래에 “%1$s”이라고 입력하세요:</string>
+  <string name="app_confirm_type_placeholder">\"%1$s\" 입력</string>
+  <string name="app_confirm_word">확인</string>
+
+  <string name="app_nav_tools">도구</string>
+  <string name="app_nav_scan">문서 스캔</string>
+  <string name="app_nav_files">파일</string>
+  <string name="app_nav_settings">설정</string>
+  <string name="app_star_title">PDF Tools가 마음에 드세요?</string>
+  <string name="app_star_message">이 앱으로 PDF를 5개 만드셨어요. 앱은 무료이며 오픈 소스예요. GitHub에 별표를 눌러 주시면 다른 사람들이 앱을 찾는 데 도움이 돼요.</string>
+  <string name="app_star_action">별표 누르기</string>
+  <string name="app_not_now">나중에</string>
+  <string name="app_resume_discard_title">%1$s 작업을 버릴까요?</string>
+  <plurals name="app_resume_discard_message">
+    <item quantity="other">선택한 파일 %d개와 설정한 옵션이 지워져요. 원본 파일은 건드리지 않아요.</item>
+  </plurals>
+  <string name="app_resume_continue">%1$s 계속하기</string>
+  <plurals name="app_resume_still_open">
+    <item quantity="other">아직 열려 있음 · 파일 %d개</item>
+  </plurals>
+
+  <string name="app_home_title">도구</string>
+  <string name="app_home_subtitle">도구 %1$d개. 모든 작업은 이 휴대폰에서 이뤄져요.</string>
+  <string name="app_home_search">병합, 분할, 압축…</string>
+  <string name="app_home_all_tools">모든 도구</string>
+  <string name="app_home_pinned">고정됨 · %1$d</string>
+  <string name="app_home_section_count">%1$s · %2$d</string>
+  <string name="app_home_empty_title">\"%1$s\"에 맞는 항목이 없어요</string>
+  <string name="app_home_empty_message">이름이 맞는 도구나 저장된 파일이 없어요. \"병합\", \"분할\", \"압축\" 중 하나를 검색해 보세요.</string>
+  <string name="app_greeting_morning">좋은 아침이에요!</string>
+  <string name="app_greeting_afternoon">좋은 오후예요!</string>
+  <string name="app_greeting_evening">좋은 저녁이에요!</string>
+  <string name="app_hero_ready">" 문서를 "</string>
+  <string name="app_hero_scan">" 스캔할까요?"</string>
+  <string name="app_hero_syncing">동기화 중</string>
+  <string name="app_hero_synced">동기화됨</string>
+  <string name="app_hero_stat_today">오늘</string>
+  <string name="app_hero_stat_on_phone">휴대폰에 있음</string>
+  <string name="app_hero_open_camera">카메라 열기</string>
+  <string name="app_home_recent">최근</string>
+  <string name="app_home_open_named">%1$s 열기</string>
+  <string name="app_home_unpin">%1$s 고정 해제</string>
+  <string name="app_home_pin_top">%1$s 맨 위에 고정</string>
+
+  <string name="app_settings_title">설정</string>
+  <string name="app_settings_download">GitHub에서 %1$s 다운로드</string>
+  <string name="app_settings_update_title">업데이트 있음 · %1$s</string>
+  <string name="app_settings_update_message">현재 버전은 %1$s이에요. 누르면 GitHub에서 새 버전을 받을 수 있어요.</string>
+  <string name="app_settings_appearance">테마</string>
+  <string name="app_settings_language">언어</string>
+  <string name="app_language_phone">휴대폰 언어</string>
+  <string name="app_settings_wallpaper">배경화면 색상</string>
+  <string name="app_settings_wallpaper_sub">탠저린과 블랙 체리 대신 배경화면의 색을 앱 색으로 사용해요.</string>
+  <string name="app_settings_storage">저장 공간</string>
+  <string name="app_settings_saved_files">저장된 파일</string>
+  <string name="app_settings_space_used">사용 중인 공간</string>
+  <string name="app_settings_delete_all">저장된 파일 모두 삭제</string>
+  <string name="app_settings_deleting">삭제 중…</string>
+  <string name="app_settings_opening_pdfs">PDF 열기</string>
+  <string name="app_settings_scanning">스캔</string>
+  <string name="app_settings_searchable">스캔본을 검색 가능하게</string>
+  <string name="app_settings_searchable_sub">스캔을 저장할 때 텍스트를 읽어서 검색하고 복사할 수 있게 해요. 이 휴대폰에서 처리되며, 저장에 시간이 조금 더 걸려요.</string>
+  <string name="app_settings_drive">Google Drive</string>
+  <string name="app_settings_privacy">개인정보</string>
+  <string name="app_settings_processed_here">이 휴대폰에서 처리해요</string>
+  <string name="app_settings_processed_here_sub">모든 도구는 기기에서 실행돼요. PDF는 본인의 Google Drive와만 동기화되며 다른 사람은 볼 수 없어요.</string>
+  <string name="app_settings_stay_here">파일은 이 휴대폰에만 있어요</string>
+  <string name="app_settings_stay_here_sub">모든 도구는 기기에서 실행돼요. Google Drive 동기화를 켜야만 PDF가 기기 밖으로 나가요.</string>
+  <string name="app_settings_no_account">계정 불필요, 추적 없음</string>
+  <string name="app_settings_no_account_sub">가입도, 분석도, 광고도 없어요.</string>
+  <string name="app_settings_offline">오프라인에서도 작동</string>
+  <string name="app_settings_offline_sub">모든 도구는 비행기 모드에서도 작동해요. 동기화는 온라인이 될 때까지 기다려요.</string>
+  <string name="app_settings_about">정보</string>
+  <string name="app_settings_version">버전</string>
+  <string name="app_settings_newer_version">GitHub에 새 버전이 있어요</string>
+  <string name="app_settings_latest_version">최신 버전</string>
+  <string name="app_settings_engine">PDF 엔진</string>
+  <string name="app_settings_terms">개인정보처리방침 &amp; 이용약관</string>
+  <string name="app_settings_feedback">의견 보내기</string>
+  <string name="app_settings_feedback_sub">고칠 점이나 추가할 기능을 알려 주세요. 짧은 양식이 열려요.</string>
+  <string name="app_settings_open_source">오픈 소스</string>
+  <string name="app_settings_star">GitHub에서 PDF Tools에 별표 주기</string>
+  <string name="app_settings_star_sub">무료이며 오픈 소스예요. 별표는 다른 사람들이 앱을 찾는 데 도움이 돼요.</string>
+  <string name="app_settings_delete_title">저장된 파일을 모두 삭제할까요?</string>
+  <plurals name="app_settings_delete_message">
+    <item quantity="other">PDF Tools에서 만든 파일 %d개가 삭제돼요. 입력으로 고른 PDF는 건드리지 않아요.</item>
+  </plurals>
+  <string name="app_settings_delete_action">모두 삭제</string>
+  <plurals name="app_settings_choice_message">
+    <item quantity="other">PDF Tools에서 만든 파일 %d개예요. Google Drive에도 있어요.</item>
+  </plurals>
+  <string name="app_settings_delete_phone_only">이 휴대폰에서만 삭제</string>
+  <string name="app_settings_delete_phone_drive">휴대폰과 Drive에서 삭제</string>
+  <string name="app_settings_delete_choice_note">휴대폰에서만 삭제하면 파일은 Drive에 남아요. 나중에 파일 → Google Drive에서 다시 다운로드할 수 있어요. 휴대폰과 Drive에서 삭제하면 Drive 사본이 30일 동안 Drive 휴지통에 보관돼요.</string>
+  <string name="app_settings_drive_confirm_title">휴대폰과 Drive에서 삭제할까요?</string>
+  <plurals name="app_settings_drive_confirm_message">
+    <item quantity="other">이 휴대폰에서 파일 %d개가 삭제돼요. Drive의 PDF Tools 폴더에 있는 항목(폴더와 Drive에만 있는 파일 포함)은 30일 동안 Drive 휴지통으로 이동해요.</item>
+  </plurals>
+
+  <string name="app_drive_sign_in_failed">Google 로그인에 실패했어요.</string>
+  <string name="app_drive_status_off">꺼짐</string>
+  <string name="app_drive_status_syncing">동기화 중…</string>
+  <string name="app_drive_status_attention">확인 필요</string>
+  <string name="app_drive_status_synced">동기화됨 · %1$s</string>
+  <string name="app_drive_status_never">아직 동기화되지 않음</string>
+  <string name="app_drive_sync">Google Drive와 PDF 동기화</string>
+  <string name="app_drive_signed_in">로그인됨</string>
+  <string name="app_drive_sync_sub">이 휴대폰과 Drive에서 PDF와 폴더를 같은 상태로 유지해요</string>
+  <string name="app_drive_status">상태</string>
+  <string name="app_drive_sync_now">지금 동기화</string>
+  <string name="app_drive_change_account">계정 변경</string>
+  <string name="app_drive_change_account_sub">다른 Google 계정과 동기화해요</string>
+  <string name="app_drive_note">파일을 저장, 이름 변경, 이동, 삭제할 때와 파일을 열 때 양방향으로 동기화돼요. 삭제한 파일은 Drive 휴지통에 30일 동안 보관돼요. 앱은 Drive에서 PDF Tools가 만든 파일만 보여 줘요.</string>
+  <string name="app_drive_off_title">Drive 동기화를 끌까요?</string>
+  <string name="app_drive_off_message">PDF Tools에서 Google Drive 연결을 해제해요. 파일은 이 휴대폰과 Drive에 남지만 더 이상 동기화되지 않아요.</string>
+  <string name="app_drive_off_action">끄기</string>
+
+  <string name="app_theme_system">시스템 설정</string>
+  <string name="app_theme_light">밝게</string>
+  <string name="app_theme_dark">어둡게</string>
+
+  <string name="app_default_pdf">기본 PDF 앱</string>
+  <string name="app_default_pdf_us">다른 앱에서 누른 PDF가 여기서 열려요.</string>
+  <string name="app_default_pdf_nobody">다른 앱에서 PDF를 누를 때 여기서 열리게 하려면 누른 다음 PDF Tools를 고르고 항상을 선택하세요.</string>
+  <string name="app_default_pdf_other">지금은 PDF가 %1$s에서 열려요. 누르면 PDF Tools로 바꿀 수 있어요.</string>
+  <string name="app_default_pdf_switch_title">%1$s에서 바꾸기</string>
+  <string name="app_default_pdf_switch_message">PDF를 여는 앱은 본인만 바꿀 수 있어요. %1$s 설정에서 기본으로 열기를 누른 다음 기본값 지우기를 누르세요. 돌아와서 기본 PDF 앱을 다시 누르세요.</string>
+  <string name="app_default_pdf_open_settings">%1$s 설정 열기</string>
+
+  <string name="app_consent_point_local">모든 도구는 이 휴대폰에서 실행돼요</string>
+  <string name="app_consent_point_private">계정, 추적, 광고 없음</string>
+  <string name="app_consent_point_drive">Google Drive 백업은 선택 사항이에요</string>
+  <string name="app_consent_point_offline">인터넷 연결 없이도 작동해요</string>
+  <string name="app_consent_tagline">문서는 이 휴대폰을 떠나지 않아요.</string>
+  <string name="app_consent_read">다음을 읽었어요</string>
+  <string name="app_consent_agree">다음에 동의해요</string>
+  <string name="app_consent_privacy_policy">개인정보처리방침</string>
+  <string name="app_consent_terms_conditions">이용 약관</string>
+  <string name="app_consent_updated">최종 업데이트 %1$s</string>
+  <string name="app_consent_privacy_text">1. 수집하는 정보\n없어요. PDF Tools에는 계정, 분석 도구, 광고, 충돌 보고가 없어요. 저희는 문서, 이름, 이메일 주소 또는 식별자를 수집, 수신, 저장하지 않아요.\n\n2. 파일 보관 위치\n모든 도구는 이 기기에서만 실행돼요. 저장된 PDF는 다른 앱이 읽을 수 없는 앱 전용 저장소에 보관돼요. 저희에게 전송되지 않아요. 보낼 곳이 없기 때문이에요.\n\n3. Google Drive 백업\n직접 켜기 전에는 꺼져 있어요. 켜면 앱은 선택한 Google 계정에 로그인하고 저장된 PDF를 본인의 Google Drive에 복사해요. 이 파일은 기기에서 Google로 직접 전송돼요. 설정에서 언제든 연결을 해제할 수 있으며, 그러면 앱의 계정 접근 권한이 취소돼요. Drive 파일을 Google이 어떻게 처리하는지는 Google의 개인정보처리방침을 따라요.\n\n4. 권한\n카메라는 문서를 스캔하는 동안에만 사용돼요. 사진은 PDF로 바꿀 이미지를 고르거나 서명을 넣을 때만 사용돼요. 두 권한 모두 백그라운드에서는 쓰지 않으며, 앱은 각 권한이 처음 필요할 때 물어봐요.\n\n5. 스캔에서 텍스트 읽기\n스캔한 PDF를 검색 가능하게 만들 때 앱에 내장된 텍스트 인식 모델을 사용해요. 페이지 이미지와 거기서 읽은 텍스트는 기기를 떠나지 않으며, 인터넷 연결도 필요하지 않아요.\n\n6. 업데이트 확인\n앱을 열면 GitHub의 공개 API에 새 버전이 나왔는지 한 번 확인해요. 이 요청에는 계정, 파일, 식별자가 포함되지 않아요. GitHub는 일반 웹사이트 방문처럼 이 요청을 보며, GitHub의 개인정보 정책이 적용돼요. 연결이 없으면 확인을 건너뛰어요.\n\n7. 어린이\n이 앱은 만 13세 미만 어린이를 대상으로 하지 않으며, 나이와 관계없이 누구에게서도 데이터를 수집하지 않아요.\n\n8. 변경\n이 정책이 중요한 방식으로 바뀌면 계속 사용하기 전에 앱에서 다시 보여 드려요.\n\n9. 문의\n이 정책에 관한 문의: %1$s</string>
+  <string name="app_consent_terms_text">1. 앱\nPDF Tools는 무료로 제공되며, 현 상태 그대로 본인 기기에서 사용하도록 제공돼요.\n\n2. 파일에 대한 책임은 본인에게 있어요\n이 앱은 사용자가 고른 문서를 변경하며, 일부 변경은 되돌릴 수 없어요. 가리기는 내용을 영구히 지우고, 암호는 파일을 잠그고, 자르기는 페이지의 일부를 버려요. 잃으면 안 되는 파일은 별도로 사본을 보관하세요. 저희는 사본을 갖고 있지 않으므로 대신 복구해 드릴 수 없어요.\n\n3. 허용되는 사용\n다른 사람을 속이거나, 서명을 위조하거나, 거주 지역에서 불법인 목적으로 문서를 바꾸는 데 이 앱을 사용하지 마세요. 문서에 서명 이미지를 넣는 것은 그 문서의 법적 효력에 관한 진술이 아니에요. 서명된 PDF가 누군가를 구속하는지는 현지 법률과 관련 당사자에 따라 달라요.\n\n4. 보증 없음\n이 앱은 어떤 종류의 보증도 없이 제공돼요. 페이지 감지, 텍스트 인식, 압축은 본질적으로 근사치이며 어떤 도구에도 오류가 있을 수 있어요. 결과에 의존하기 전에 확인하세요.\n\n5. 책임 제한\n법이 허용하는 범위에서, 앱 사용으로 생긴 데이터 손실, 이익 손실, 간접적 또는 결과적 손해에 대해 저희는 책임지지 않아요.\n\n6. 제3자 서비스\nGoogle Drive 백업은 선택 사항이며 Google의 서비스 약관을 따라요.\n\n7. 변경\n이 약관이 바뀌면 앱이 다시 동의를 요청해요. 계속 사용하면 표시된 버전에 동의한 것으로 봐요.</string>
+
+  <string name="app_onb_get_started">시작하기</string>
+  <string name="app_onb_my_look">이 스타일로 할게요</string>
+  <string name="app_onb_line_welcome">계정이 필요 없어요. 모든 데이터는 이 휴대폰에 남아요.</string>
+  <string name="app_onb_line_pin">원하는 만큼 고정하세요. 나중에 언제든 바꿀 수 있어요.</string>
+  <string name="app_onb_line_look">마음에 드는 스타일은 언제든 바뀔 수 있어요. 설정에서 바꿀 수 있어요.</string>
+  <string name="app_onb_skip_intro">소개 건너뛰기</string>
+  <string name="app_onb_note_scans">스캔은 더 많이.\n종이는 더 적게.</string>
+  <string name="app_onb_note_contract">그 계약서\n보냈어요.</string>
+  <string name="app_onb_note_merge">전부 한 번에\n합쳤어요.</string>
+  <string name="app_onb_note_compress">파일은 작게,\n마음은 가볍게.</string>
+  <string name="app_onb_tagline">모든 PDF 도구.\n전부 내 휴대폰에서.\n전부 무료.</string>
+  <string name="app_onb_pin_title">즐겨 쓰는\n도구를 고정하세요</string>
+  <string name="app_onb_pin_sub">고정한 도구는 홈 화면 맨 위에 보여요.</string>
+  <string name="app_onb_pin">%1$s 고정</string>
+  <string name="app_onb_unpin">%1$s 고정 해제</string>
+  <string name="app_onb_look_title">어떤 스타일이\n어울리나요?</string>
+  <string name="app_onb_look_light_chip">라이트</string>
+  <string name="app_onb_look_light_body">밝은 페이지.\n깨끗한 흰 종이.\n낮에 읽기 편해요.</string>
+  <string name="app_onb_look_light_name">낮</string>
+  <string name="app_onb_look_light_sub">항상 밝게</string>
+  <string name="app_onb_look_auto_chip">자동</string>
+  <string name="app_onb_look_auto_body">휴대폰 설정을 따라요.\n낮에는 밝게,\n밤에는 어둡게.\n따로 설정할 것이 없어요.</string>
+  <string name="app_onb_look_auto_name">자동</string>
+  <string name="app_onb_look_auto_sub">휴대폰 설정에 맞춰요</string>
+  <string name="app_onb_look_dark_chip">다크</string>
+  <string name="app_onb_look_dark_body">조명을 낮췄어요.\n늦은 밤 독서에도\n눈이 편해요.</string>
+  <string name="app_onb_look_dark_name">미드나이트</string>
+  <string name="app_onb_look_dark_sub">항상 어둡게</string>
+</resources>

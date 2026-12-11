@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">Lưu thay đổi?</string>
+  <string name="scan_save_scan_title">Lưu bản quét này?</string>
+  <string name="scan_edited_after_save">Bạn đã sửa bản quét này sau khi lưu PDF.</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="other">%d trang, chưa lưu thành PDF.</item>
+  </plurals>
+  <string name="scan_update_pdf">Cập nhật PDF</string>
+  <string name="scan_save_pdf">Lưu PDF</string>
+  <string name="scan_keep_draft">Giữ làm bản nháp</string>
+  <string name="scan_discard_changes">Bỏ thay đổi</string>
+  <string name="scan_discard_scan">Bỏ bản quét</string>
+  <string name="scan_drafts_note">Bản nháp vẫn nằm trong Quét → Bản quét gần đây, ngay cả khi bạn đóng ứng dụng.</string>
+  <string name="scan_continue_title">Tiếp tục bản quét chưa lưu?</string>
+  <plurals name="scan_pages">
+    <item quantity="other">%d trang</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">Tiếp tục chỉnh sửa</string>
+  <string name="scan_start_new">Bắt đầu bản quét mới</string>
+  <string name="scan_discard_its_changes">Bỏ thay đổi của bản này</string>
+  <string name="scan_discard_it">Bỏ bản này</string>
+  <string name="scan_save_failed_title">Không thể lưu PDF</string>
+  <string name="scan_ok">OK</string>
+  <string name="scan_error_generic">Đã xảy ra lỗi.</string>
+  <string name="scan_error_no_pages">Cần ít nhất một trang để tạo PDF.</string>
+  <string name="scan_default_name">Bản quét %1$s</string>
+
+  <string name="scan_kind_whiteboard">Bảng trắng</string>
+  <string name="scan_kind_book">Sách</string>
+  <string name="scan_kind_document">Tài liệu</string>
+  <string name="scan_kind_id_card">Thẻ căn cước</string>
+  <string name="scan_kind_business_card">Danh thiếp</string>
+
+  <string name="scan_status_whiteboard">Đưa toàn bộ bảng trắng vào khung hình</string>
+  <string name="scan_status_capturing">Đang chụp…</string>
+  <string name="scan_status_id_back">Lật thẻ và chụp mặt sau</string>
+  <string name="scan_status_id_front">Chụp mặt trước của thẻ</string>
+  <string name="scan_status_manual">Canh trang thẳng và chạm nút chụp</string>
+  <string name="scan_status_steady_capturing">Đang chụp… giữ yên</string>
+  <string name="scan_status_not_found">Không tìm thấy tài liệu. Hãy chụp thủ công.</string>
+  <string name="scan_status_hold_steady">Giữ yên</string>
+  <string name="scan_status_looking">Đang tìm tài liệu</string>
+
+  <string name="scan_close">Đóng</string>
+  <string name="scan_retake_page">Chụp lại trang</string>
+  <string name="scan_recent_scans">Bản quét gần đây</string>
+  <string name="scan_flash_off">Đèn flash tắt</string>
+  <string name="scan_flash_auto">Đèn flash tự động</string>
+  <string name="scan_flash_on">Đèn flash bật</string>
+  <string name="scan_no_front_flash">Camera trước không có đèn flash</string>
+  <string name="scan_switch_back">Chuyển sang camera sau</string>
+  <string name="scan_switch_front">Chuyển sang camera trước</string>
+  <string name="scan_auto_off_action">Tắt tự động chụp</string>
+  <string name="scan_auto_on_action">Bật tự động chụp</string>
+  <string name="scan_auto">Tự động</string>
+  <string name="scan_manual">Thủ công</string>
+  <string name="scan_camera_access">Cho phép truy cập camera để quét tài liệu.</string>
+  <string name="scan_open_settings">Mở Cài đặt</string>
+  <string name="scan_allow_camera">Cho phép camera</string>
+  <string name="scan_front_captured">Đã chụp mặt trước</string>
+  <string name="scan_capture_back">Bây giờ chụp mặt sau</string>
+  <string name="scan_retake">Chụp lại</string>
+  <string name="scan_open">Mở</string>
+  <string name="scan_share">Chia sẻ</string>
+  <string name="scan_import_gallery">Nhập từ thư viện</string>
+  <string name="scan_capture">Chụp</string>
+  <plurals name="scan_review_pages">
+    <item quantity="other">Xem lại %d trang</item>
+  </plurals>
+
+  <string name="scan_recent_empty">Các bản quét bạn tạo sẽ hiện ở đây để bạn có thể chỉnh sửa lại sau.</string>
+  <string name="scan_state_draft">Bản nháp</string>
+  <string name="scan_state_unsaved">Thay đổi chưa lưu</string>
+  <string name="scan_state_saved">Đã lưu</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">Mở PDF</string>
+  <string name="scan_delete_scan">Xóa bản quét</string>
+  <string name="scan_delete_scan_title">Xóa bản quét này?</string>
+  <string name="scan_delete_scan_msg">Các ảnh và chỉnh sửa sẽ bị xóa. PDF bạn đã lưu trước đó vẫn còn trong Tệp.</string>
+  <string name="scan_delete">Xóa</string>
+
+  <string name="scan_cancel_selection">Hủy chọn</string>
+  <string name="scan_selected">Đã chọn %d</string>
+  <string name="scan_select_all">Chọn tất cả</string>
+  <string name="scan_back">Quay lại</string>
+  <string name="scan_rename">Đổi tên</string>
+  <string name="scan_rename_title">Đổi tên bản quét</string>
+  <string name="scan_add_pages">Thêm trang</string>
+  <string name="scan_page_size">Kích thước trang</string>
+  <string name="scan_apply_all">Áp dụng cho tất cả trang</string>
+  <string name="scan_applied_all">Đã áp dụng cho tất cả trang</string>
+  <string name="scan_done">Xong</string>
+  <string name="scan_cancel">Hủy</string>
+  <string name="scan_reset">Đặt lại</string>
+
+  <string name="scan_tool_add">Thêm</string>
+  <string name="scan_tool_crop">Cắt</string>
+  <string name="scan_tool_rotate">Xoay</string>
+  <string name="scan_tool_filters">Bộ lọc</string>
+  <string name="scan_tool_adjust">Điều chỉnh</string>
+  <string name="scan_tool_cleanup">Làm sạch</string>
+  <string name="scan_tool_markup">Đánh dấu</string>
+  <string name="scan_tool_resize">Đổi kích thước</string>
+  <string name="scan_tool_reorder">Sắp xếp</string>
+  <string name="scan_tool_delete">Xóa</string>
+
+  <string name="scan_reorder_title">Sắp xếp lại trang</string>
+  <string name="scan_reorder_hint">Nhấn giữ một trang rồi kéo đến vị trí mới.</string>
+  <string name="scan_delete_page_title">Xóa trang này?</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="other">Xóa %d trang?</item>
+  </plurals>
+  <string name="scan_delete_page_msg">Thao tác này xóa trang khỏi bản quét. Không thể hoàn tác.</string>
+  <string name="scan_reset_page_title">Đặt lại trang này?</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="other">Đặt lại %d trang?</item>
+  </plurals>
+  <string name="scan_reset_msg">Phần cắt sẽ trở về các cạnh đã nhận diện, còn xoay, bộ lọc, độ sáng, độ tương phản, làm sạch và đánh dấu sẽ bị xóa.</string>
+
+  <string name="scan_filter_original">Màu gốc</string>
+  <string name="scan_filter_auto">Tự động màu</string>
+  <string name="scan_filter_light">Chữ sáng</string>
+  <string name="scan_filter_gray">Thang xám</string>
+  <string name="scan_filter_whiteboard">Bảng trắng</string>
+  <string name="scan_brightness">Độ sáng</string>
+  <string name="scan_contrast">Độ tương phản</string>
+
+  <string name="scan_size_fit">Kích thước gốc</string>
+  <string name="scan_size_a4_portrait">A4 Dọc</string>
+  <string name="scan_size_a4_landscape">A4 Ngang</string>
+  <string name="scan_size_a5_portrait">A5 Dọc</string>
+  <string name="scan_size_a5_landscape">A5 Ngang</string>
+  <string name="scan_size_letter_portrait">Letter Dọc</string>
+  <string name="scan_size_letter_landscape">Letter Ngang</string>
+  <string name="scan_size_legal_portrait">Legal Dọc</string>
+  <string name="scan_size_legal_landscape">Legal Ngang</string>
+
+  <string name="scan_side_front">Mặt trước</string>
+  <string name="scan_side_back">Mặt sau</string>
+  <string name="scan_auto_detect">Tự động nhận diện</string>
+  <string name="scan_no_crop">Không cắt</string>
+
+  <string name="scan_brush">Cọ</string>
+  <string name="scan_area">Vùng</string>
+  <string name="scan_pen">Bút</string>
+  <string name="scan_rectangle">Hình chữ nhật</string>
+  <string name="scan_ellipse">Hình elip</string>
+  <string name="scan_undo">Hoàn tác</string>
+  <string name="scan_clear">Xóa</string>
+  <string name="scan_pen_size">Cỡ %d</string>
+  <string name="scan_paper_color">Màu giấy</string>
+  <string name="scan_swatch_auto">Tự động</string>
+  <string name="scan_choose_color">Chọn màu</string>
+  <string name="scan_pick_color">Lấy màu từ trang</string>
+  <string name="scan_hint_sampling">Chạm vào trang để dùng màu của trang đó.</string>
+  <string name="scan_hint_cleanup">Tô lên vết bẩn, dấu tay hoặc vết mực. Tự động sẽ dùng màu giấy.</string>
+</resources>

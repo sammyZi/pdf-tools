@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">Enregistrer vos modifications ?</string>
+  <string name="scan_save_scan_title">Enregistrer cette numérisation ?</string>
+  <string name="scan_edited_after_save">Vous avez modifié cette numérisation après avoir enregistré le PDF.</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="one">%d page, pas encore enregistrée en PDF.</item>
+    <item quantity="many">%d pages, pas encore enregistrées en PDF.</item>
+    <item quantity="other">%d pages, pas encore enregistrées en PDF.</item>
+  </plurals>
+  <string name="scan_update_pdf">Mettre à jour le PDF</string>
+  <string name="scan_save_pdf">Enregistrer le PDF</string>
+  <string name="scan_keep_draft">Garder comme brouillon</string>
+  <string name="scan_discard_changes">Abandonner les modifications</string>
+  <string name="scan_discard_scan">Abandonner la numérisation</string>
+  <string name="scan_drafts_note">Les brouillons restent dans Numériser → Numérisations récentes, même après la fermeture de l\'application.</string>
+  <string name="scan_continue_title">Reprendre votre numérisation non enregistrée ?</string>
+  <plurals name="scan_pages">
+    <item quantity="one">%d page</item>
+    <item quantity="many">%d pages</item>
+    <item quantity="other">%d pages</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">Continuer la modification</string>
+  <string name="scan_start_new">Commencer une nouvelle numérisation</string>
+  <string name="scan_discard_its_changes">Abandonner ses modifications</string>
+  <string name="scan_discard_it">L\'abandonner</string>
+  <string name="scan_save_failed_title">Impossible d\'enregistrer le PDF</string>
+  <string name="scan_ok">OK</string>
+  <string name="scan_error_generic">Une erreur s\'est produite.</string>
+  <string name="scan_error_no_pages">Il faut au moins une page pour créer un PDF.</string>
+  <string name="scan_default_name">Numérisation %1$s</string>
+
+  <string name="scan_kind_whiteboard">Tableau blanc</string>
+  <string name="scan_kind_book">Livre</string>
+  <string name="scan_kind_document">Document</string>
+  <string name="scan_kind_id_card">Carte d\'identité</string>
+  <string name="scan_kind_business_card">Carte de visite</string>
+
+  <string name="scan_status_whiteboard">Cadrez tout le tableau blanc</string>
+  <string name="scan_status_capturing">Capture en cours…</string>
+  <string name="scan_status_id_back">Retournez la carte et capturez le verso</string>
+  <string name="scan_status_id_front">Capturez le recto de la carte</string>
+  <string name="scan_status_manual">Alignez la page et appuyez sur le déclencheur</string>
+  <string name="scan_status_steady_capturing">Capture en cours… restez immobile</string>
+  <string name="scan_status_not_found">Aucun document trouvé. Capturez manuellement.</string>
+  <string name="scan_status_hold_steady">Restez immobile</string>
+  <string name="scan_status_looking">Recherche du document</string>
+
+  <string name="scan_close">Fermer</string>
+  <string name="scan_retake_page">Reprendre la page</string>
+  <string name="scan_recent_scans">Numérisations récentes</string>
+  <string name="scan_flash_off">Flash désactivé</string>
+  <string name="scan_flash_auto">Flash automatique</string>
+  <string name="scan_flash_on">Flash activé</string>
+  <string name="scan_no_front_flash">Pas de flash sur la caméra frontale</string>
+  <string name="scan_switch_back">Passer à la caméra arrière</string>
+  <string name="scan_switch_front">Passer à la caméra frontale</string>
+  <string name="scan_auto_off_action">Désactiver la capture automatique</string>
+  <string name="scan_auto_on_action">Activer la capture automatique</string>
+  <string name="scan_auto">Auto</string>
+  <string name="scan_manual">Manuel</string>
+  <string name="scan_camera_access">Autorisez l\'accès à la caméra pour numériser des documents.</string>
+  <string name="scan_open_settings">Ouvrir les paramètres</string>
+  <string name="scan_allow_camera">Autoriser la caméra</string>
+  <string name="scan_front_captured">Recto capturé</string>
+  <string name="scan_capture_back">Capturez maintenant le verso</string>
+  <string name="scan_retake">Reprendre</string>
+  <string name="scan_open">Ouvrir</string>
+  <string name="scan_share">Partager</string>
+  <string name="scan_import_gallery">Importer depuis la galerie</string>
+  <string name="scan_capture">Capturer</string>
+  <plurals name="scan_review_pages">
+    <item quantity="one">Vérifier %d page</item>
+    <item quantity="many">Vérifier %d pages</item>
+    <item quantity="other">Vérifier %d pages</item>
+  </plurals>
+
+  <string name="scan_recent_empty">Les numérisations que vous créez apparaissent ici, pour pouvoir les modifier plus tard.</string>
+  <string name="scan_state_draft">Brouillon</string>
+  <string name="scan_state_unsaved">Modifications non enregistrées</string>
+  <string name="scan_state_saved">Enregistrée</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">Ouvrir le PDF</string>
+  <string name="scan_delete_scan">Supprimer la numérisation</string>
+  <string name="scan_delete_scan_title">Supprimer cette numérisation ?</string>
+  <string name="scan_delete_scan_msg">Les photos et les modifications sont supprimées. Un PDF déjà enregistré reste dans Fichiers.</string>
+  <string name="scan_delete">Supprimer</string>
+
+  <string name="scan_cancel_selection">Annuler la sélection</string>
+  <string name="scan_selected">%d sélectionné(s)</string>
+  <string name="scan_select_all">Tout sélectionner</string>
+  <string name="scan_back">Retour</string>
+  <string name="scan_rename">Renommer</string>
+  <string name="scan_rename_title">Renommer la numérisation</string>
+  <string name="scan_add_pages">Ajouter des pages</string>
+  <string name="scan_page_size">Format de page</string>
+  <string name="scan_apply_all">Appliquer à toutes les pages</string>
+  <string name="scan_applied_all">Appliqué à toutes les pages</string>
+  <string name="scan_done">Terminé</string>
+  <string name="scan_cancel">Annuler</string>
+  <string name="scan_reset">Réinitialiser</string>
+
+  <string name="scan_tool_add">Ajouter</string>
+  <string name="scan_tool_crop">Recadrer</string>
+  <string name="scan_tool_rotate">Pivoter</string>
+  <string name="scan_tool_filters">Filtres</string>
+  <string name="scan_tool_adjust">Réglages</string>
+  <string name="scan_tool_cleanup">Nettoyer</string>
+  <string name="scan_tool_markup">Annoter</string>
+  <string name="scan_tool_resize">Redimensionner</string>
+  <string name="scan_tool_reorder">Réordonner</string>
+  <string name="scan_tool_delete">Supprimer</string>
+
+  <string name="scan_reorder_title">Réordonner les pages</string>
+  <string name="scan_reorder_hint">Maintenez une page et faites-la glisser à un nouvel emplacement.</string>
+  <string name="scan_delete_page_title">Supprimer cette page ?</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="one">Supprimer %d page ?</item>
+    <item quantity="many">Supprimer %d pages ?</item>
+    <item quantity="other">Supprimer %d pages ?</item>
+  </plurals>
+  <string name="scan_delete_page_msg">La page sera retirée de la numérisation. Cette action est irréversible.</string>
+  <string name="scan_reset_page_title">Réinitialiser cette page ?</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="one">Réinitialiser %d page ?</item>
+    <item quantity="many">Réinitialiser %d pages ?</item>
+    <item quantity="other">Réinitialiser %d pages ?</item>
+  </plurals>
+  <string name="scan_reset_msg">Le recadrage revient aux bords détectés, et la rotation, le filtre, la luminosité, le contraste, le nettoyage et l\'annotation sont effacés.</string>
+
+  <string name="scan_filter_original">Couleur d\'origine</string>
+  <string name="scan_filter_auto">Couleur auto</string>
+  <string name="scan_filter_light">Texte clair</string>
+  <string name="scan_filter_gray">Niveaux de gris</string>
+  <string name="scan_filter_whiteboard">Tableau blanc</string>
+  <string name="scan_brightness">Luminosité</string>
+  <string name="scan_contrast">Contraste</string>
+
+  <string name="scan_size_fit">Taille d\'origine</string>
+  <string name="scan_size_a4_portrait">A4 Portrait</string>
+  <string name="scan_size_a4_landscape">A4 Paysage</string>
+  <string name="scan_size_a5_portrait">A5 Portrait</string>
+  <string name="scan_size_a5_landscape">A5 Paysage</string>
+  <string name="scan_size_letter_portrait">Letter Portrait</string>
+  <string name="scan_size_letter_landscape">Letter Paysage</string>
+  <string name="scan_size_legal_portrait">Legal Portrait</string>
+  <string name="scan_size_legal_landscape">Legal Paysage</string>
+
+  <string name="scan_side_front">Recto</string>
+  <string name="scan_side_back">Verso</string>
+  <string name="scan_auto_detect">Détection auto</string>
+  <string name="scan_no_crop">Sans recadrage</string>
+
+  <string name="scan_brush">Pinceau</string>
+  <string name="scan_area">Zone</string>
+  <string name="scan_pen">Stylo</string>
+  <string name="scan_rectangle">Rectangle</string>
+  <string name="scan_ellipse">Ellipse</string>
+  <string name="scan_undo">Annuler</string>
+  <string name="scan_clear">Effacer</string>
+  <string name="scan_pen_size">Taille %d</string>
+  <string name="scan_paper_color">Couleur du papier</string>
+  <string name="scan_swatch_auto">Auto</string>
+  <string name="scan_choose_color">Choisir une couleur</string>
+  <string name="scan_pick_color">Prélever une couleur sur la page</string>
+  <string name="scan_hint_sampling">Touchez la page pour utiliser sa couleur.</string>
+  <string name="scan_hint_cleanup">Peignez par-dessus les taches, les doigts ou les marques. Auto utilise la couleur du papier.</string>
+</resources>

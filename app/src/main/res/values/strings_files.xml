@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Files tab: top level -->
+  <string name="files_title">Files</string>
+  <string name="files_all_files">All Files</string>
+  <string name="files_in_drive">In Google Drive</string>
+  <string name="files_sub_drive">Synced with Google Drive</string>
+  <string name="files_sub_phone">Every PDF on this phone</string>
+  <string name="files_place_saved">Saved</string>
+  <string name="files_place_phone">Phone</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">Search files…</string>
+  <string name="files_search_phone">Search PDFs on this phone…</string>
+  <string name="files_folders">Folders</string>
+  <string name="files_folders_n">Folders · %1$d</string>
+  <string name="files_outside_folder">Files you save outside a folder appear here.</string>
+  <string name="files_folder_empty">This folder is empty</string>
+  <string name="files_no_files_yet">No files yet</string>
+  <string name="files_folder_empty_hint">Move files into this folder or generate new PDFs.</string>
+  <string name="files_no_files_hint">PDFs you merge, split, compress or scan are saved here, so you can share them again later.</string>
+  <string name="files_back_to_all">Back to All Files</string>
+  <string name="files_create_folder">Create a folder</string>
+  <string name="files_scan_document">Scan a document</string>
+  <string name="files_browse_tools">Browse tools</string>
+  <string name="files_no_match">No files match \"%1$s\".</string>
+
+  <!-- Filter chips -->
+  <string name="files_filter_all">All</string>
+  <string name="files_filter_recent">Recent</string>
+  <string name="files_filter_on_phone">On this phone</string>
+  <string name="files_filter_drive_only">Only in Drive</string>
+  <string name="files_filter_large">5 MB+</string>
+
+  <!-- Subtitles -->
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">No matching files</string>
+  <string name="files_sub_empty_folder">Empty folder</string>
+  <string name="files_sub_across">%1$s across %2$s · %3$s on this phone</string>
+  <string name="files_sub_on_phone">%1$s · %2$s on this phone</string>
+  <plurals name="files_n_files">
+    <item quantity="one">%d file</item>
+    <item quantity="other">%d files</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="one">%d folder</item>
+    <item quantity="other">%d folders</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="one">%d PDF</item>
+    <item quantity="other">%d PDFs</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="one">%d PDF found</item>
+    <item quantity="other">%d PDFs found</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="one">%d PDF selected</item>
+    <item quantity="other">%d PDFs selected</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="one">%d file selected</item>
+    <item quantity="other">%d files selected</item>
+  </plurals>
+
+  <!-- Menus, dialogs -->
+  <string name="files_more">More</string>
+  <string name="files_edit_scan">Edit scan</string>
+  <string name="files_share">Share</string>
+  <string name="files_save_word">Save as Word doc</string>
+  <string name="files_save_jpeg">Save as JPEG</string>
+  <string name="files_rename">Rename</string>
+  <string name="files_move_to_folder">Move to folder</string>
+  <string name="files_delete">Delete</string>
+  <string name="files_cancel">Cancel</string>
+  <string name="files_ok">OK</string>
+  <string name="files_save">Save</string>
+  <string name="files_create">Create</string>
+  <string name="files_new_folder_title">New Folder</string>
+  <string name="files_new_folder_msg">Enter a name for this folder</string>
+  <string name="files_folder_name">Folder name</string>
+  <string name="files_file_name">File name</string>
+  <string name="files_rename_file_title">Rename File</string>
+  <string name="files_rename_folder_title">Rename Folder</string>
+  <string name="files_rename_quoted">Rename \"%1$s\"</string>
+  <string name="files_delete_file_q">Delete this file?</string>
+  <string name="files_delete_file_msg">\"%1$s\" will be removed from this phone. Copies you already shared are not affected.</string>
+  <string name="files_delete_folder_q">Delete folder?</string>
+  <string name="files_folder_and_files">\"%1$s\" and %2$s inside</string>
+  <string name="files_delete_folder_msg">\"%1$s\" and %2$s inside will be permanently deleted.</string>
+  <string name="files_delete_folder_msg_empty">\"%1$s\" and any files inside will be permanently deleted.</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="one">%1$s is also in your Google Drive.</item>
+    <item quantity="other">%1$s are also in your Google Drive.</item>
+  </plurals>
+  <string name="files_delete_phone_only">Delete from this phone only</string>
+  <string name="files_delete_phone_and_drive">Delete from phone and Drive</string>
+  <string name="files_delete_explain">Phone only keeps the Drive copy; you can download it again from Files → Google Drive. Phone and Drive moves the Drive copy to Drive\'s Trash for 30 days.</string>
+  <string name="files_move_file">Move File</string>
+  <string name="files_move_root">All Files (Root)</string>
+  <string name="files_move_out">Move out of this folder</string>
+  <string name="files_no_folders">No folders exist yet. Create a folder first to organize files.</string>
+  <string name="files_new_folder_card">New folder</string>
+  <string name="files_open_folder">Open %1$s</string>
+
+  <!-- Export dialog -->
+  <string name="files_export_failed">Couldn’t convert this PDF</string>
+  <string name="files_export_failed_hint">It may be password-protected or damaged.</string>
+  <string name="files_saving_word">Saving as Word doc…</string>
+  <string name="files_saving_jpeg">Saving as JPEG…</string>
+  <string name="files_saving_hint">Every page is converted on this phone.</string>
+  <string name="files_word_saved">Word doc saved</string>
+  <string name="files_jpegs_saved">JPEGs saved</string>
+  <string name="files_jpeg_saved">JPEG saved</string>
+  <string name="files_saved_sub">%1$s · %2$s · in Files</string>
+  <string name="files_open">Open</string>
+  <string name="files_open_word_sub">In your Word or docs app</string>
+  <string name="files_open_zip_sub">A ZIP with one JPEG per page</string>
+  <string name="files_open_jpeg_sub">In your gallery or photo app</string>
+  <string name="files_save_device">Save to device</string>
+  <string name="files_save_device_sub">Pick a folder, like Downloads</string>
+  <string name="files_saved_to">Saved to %1$s</string>
+  <string name="files_save_drive">Save to Google Drive</string>
+  <string name="files_save_drive_sub">PDF Tools folder · %1$s</string>
+  <string name="files_save_drive_off">Turn on Drive sync in Settings first</string>
+  <string name="files_uploaded_drive">Uploaded to PDF Tools in your Drive</string>
+  <string name="files_share_sub">Send to an app or contact</string>
+  <string name="files_something_wrong">Something went wrong.</string>
+
+  <!-- Drive tab -->
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Google Drive sync is off</string>
+  <string name="files_drive_off_hint">Turn it on to keep your PDFs and folders the same on this phone and in your own Google Drive.</string>
+  <string name="files_turn_on_settings">Turn on in Settings</string>
+  <string name="files_cancel_selection">Cancel selection</string>
+  <string name="files_to_download">%1$s to download</string>
+  <string name="files_to_download_some">%1$s to download · %2$d already here</string>
+  <string name="files_already_on_phone">Already on this phone</string>
+  <string name="files_download">Download</string>
+  <string name="files_downloading">Downloading…</string>
+  <string name="files_downloading_n">Downloading %1$d of %2$d…</string>
+  <string name="files_syncing">Syncing…</string>
+  <string name="files_sync_now">Sync now</string>
+  <string name="files_deselect">Deselect</string>
+  <string name="files_select_all">Select all</string>
+  <string name="files_none_here">No %1$s files here.</string>
+  <string name="files_drive_no_match">No Drive files match \"%1$s\".</string>
+  <string name="files_drive_folder_empty">This folder has no PDFs in Drive yet.</string>
+  <string name="files_drive_empty">No PDFs in your Drive folder yet.</string>
+  <string name="files_download_all">Download all</string>
+  <string name="files_renamed_in_drive">Renamed in Drive and on this phone.</string>
+  <string name="files_delete_drive_folder_msg">\"%1$s\" and %2$s inside go to Drive\'s Trash for 30 days, and are deleted from this phone.</string>
+  <string name="files_hint_selecting">Tap files to add or remove them.</string>
+  <string name="files_hint_hold">Hold a file to pick several.</string>
+
+  <!-- App files picker -->
+  <string name="files_getting_from_drive">Getting “%1$s” from Drive…</string>
+  <string name="files_back">Back</string>
+  <string name="files_close">Close</string>
+  <string name="files_select_pdfs">Select PDFs</string>
+  <string name="files_select_pdf">Select a PDF</string>
+  <string name="files_search_in_app">Search in App Files</string>
+  <string name="files_pick_sub_drive">Google Drive · PDF Tools folder</string>
+  <string name="files_pick_sub_app">App Files · Saved documents</string>
+  <string name="files_this_phone">This phone</string>
+  <string name="files_search_drive_pdfs">Search Drive PDFs…</string>
+  <string name="files_search_saved_pdfs">Search saved PDFs…</string>
+  <string name="files_browse_storage">Browse phone storage</string>
+  <string name="files_browse_storage_sub">Downloads, documents and other folders</string>
+  <string name="files_in_root">Files in Root</string>
+  <string name="files_all_saved_pdfs">All Saved PDFs</string>
+  <string name="files_deselect_all">Deselect all</string>
+  <string name="files_no_matching_pdfs">No matching PDFs</string>
+  <string name="files_no_saved_pdfs">No saved PDFs found</string>
+  <string name="files_pdfs_none_match">No PDF files found matching \"%1$s\".</string>
+  <string name="files_pdfs_will_appear_folder">PDFs saved or moved into this folder will appear here.</string>
+  <string name="files_pdfs_will_appear_drive">PDFs in the PDF Tools folder of your Google Drive will appear here.</string>
+  <string name="files_pdfs_will_appear">PDFs saved from your tools will appear here.</string>
+  <string name="files_none_selected">None selected</string>
+  <string name="files_clear_all">Clear all</string>
+  <string name="files_add_n">Add (%1$d)</string>
+
+  <!-- Phone tab -->
+  <string name="files_phone_title">See every PDF on this phone</string>
+  <string name="files_phone_legacy">Pick a PDF from your phone\'s files and it opens right here.</string>
+  <string name="files_phone_allow_hint">Allow access to your files once, and every PDF on this phone (Downloads, WhatsApp, Documents) shows up here, searchable. Nothing leaves your phone.</string>
+  <string name="files_browse_pdf">Browse for a PDF</string>
+  <string name="files_allow_access">Allow access</string>
+  <string name="files_looking">Looking for PDFs…</string>
+  <string name="files_phone_none">No PDFs found on this phone.</string>
+  <string name="files_phone_no_match">No PDFs match \"%1$s\".</string>
+  <string name="files_scanning">Scanning…</string>
+  <string name="files_rescan">Rescan</string>
+  <string name="files_showing_newest">Showing the newest %1$d of %2$d. Search to narrow it down.</string>
+
+  <!-- Storage -->
+  <string name="files_cant_save_there">Couldn\'t save there. Pick another folder.</string>
+  <string name="files_your_folder">your folder</string>
+
+  <!-- Drive sync errors -->
+  <string name="files_err_signin_expired">Google sign-in expired. Turn sync off and on again in Settings.</string>
+  <string name="files_err_rate_limit">Google Drive is limiting requests right now. Sync will try again later.</string>
+  <string name="files_err_drive">Google Drive had a problem (error %1$d). Sync will try again later.</string>
+  <string name="files_err_offline">Couldn’t reach Google Drive. Check your connection; sync tries again when you open Files or save a file.</string>
+  <string name="files_err_sync_off">Google Drive sync is off.</string>
+  <string name="files_err_bad_folder_name">That name can\'t be used for a folder.</string>
+  <string name="files_err_folder_exists">A folder named \"%1$s\" already exists.</string>
+  <string name="files_err_folder_gone">This folder is no longer in Drive.</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="one">%d PDF is missing from Google Drive, so it was kept on this phone. Restore it from Drive\'s Trash, or delete it here to finish syncing.</item>
+    <item quantity="other">%d PDFs are missing from Google Drive, so they were kept on this phone. Restore them from Drive\'s Trash, or delete them here to finish syncing.</item>
+  </plurals>
+
+  <!-- Google sign-in -->
+  <string name="files_signin_failed">Google sign-in failed.</string>
+  <string name="files_signin_cancelled">Google sign-in was cancelled.</string>
+  <string name="files_no_account">No account was chosen.</string>
+  <string name="files_needs_consent">Google Drive access for %1$s needs to be allowed again.</string>
+  <string name="files_signin_not_setup">Google sign-in isn\'t set up for this app build. Add an Android OAuth client with this package name and signing SHA-1 in Google Cloud.</string>
+</resources>

@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">Съёмка</string>
+  <string name="tools_section_combine">Объединение и разделение</string>
+  <string name="tools_section_arrange">Порядок страниц</string>
+  <string name="tools_section_fill">Заполнение и разметка</string>
+  <string name="tools_section_protect">Защита и сжатие</string>
+  <string name="tools_section_automate">Автоматизация</string>
+
+  <string name="tools_scan_title">Сканировать документ</string>
+  <string name="tools_scan_desc">Сканируйте любой документ камерой и сохраняйте его как PDF. Обработка происходит на телефоне.</string>
+  <string name="tools_scan_cta">Создать PDF</string>
+  <string name="tools_scan_doing">Создаём PDF</string>
+
+  <string name="tools_workflow_title">Конструктор процессов PDF</string>
+  <string name="tools_workflow_desc">Выберите один или несколько PDF и соедините любые инструменты по порядку: объединение, водяной знак, сжатие, разделение и другие — за один раз.</string>
+  <string name="tools_workflow_cta">Запустить процесс</string>
+  <string name="tools_workflow_doing">Выполняем шаги</string>
+
+  <string name="tools_merge_title">Объединить PDF</string>
+  <string name="tools_merge_desc">Соедините несколько PDF в один документ. Измените порядок файлов перед объединением.</string>
+  <string name="tools_merge_cta">Объединить PDF</string>
+  <string name="tools_merge_doing">Объединение</string>
+
+  <string name="tools_alternate_title">Чередовать и смешать PDF</string>
+  <string name="tools_alternate_desc">Чередовать страницы двух или более PDF — по одной странице из каждого по очереди.</string>
+  <string name="tools_alternate_cta">Смешать страницы</string>
+  <string name="tools_alternate_doing">Чередуем страницы</string>
+
+  <string name="tools_compress_title">Сжать PDF</string>
+  <string name="tools_compress_desc">Уменьшает фото и сканы внутри PDF, чтобы файл стал заметно меньше. Текст остаётся чётким.</string>
+  <string name="tools_compress_cta">Сжать PDF</string>
+  <string name="tools_compress_doing">Пересжимаем изображения</string>
+
+  <string name="tools_split_title">Разделить PDF</string>
+  <string name="tools_split_desc">Разделить PDF на отдельные страницы или извлечь определённые диапазоны.</string>
+  <string name="tools_split_cta">Разделить PDF</string>
+  <string name="tools_split_doing">Разделение</string>
+
+  <string name="tools_split_text_title">Разделить PDF по тексту</string>
+  <string name="tools_split_text_desc">Начинать новый файл на каждой странице, содержащей выбранную фразу.</string>
+  <string name="tools_split_text_cta">Разделить по тексту</string>
+  <string name="tools_split_text_doing">Читаем каждую страницу</string>
+
+  <string name="tools_split_bookmarks_title">Разделить PDF по закладкам</string>
+  <string name="tools_split_bookmarks_desc">Превратить каждую главу или раздел с закладкой в отдельный PDF-файл.</string>
+  <string name="tools_split_bookmarks_cta">Разделить по закладкам</string>
+  <string name="tools_split_bookmarks_doing">Читаем закладки</string>
+
+  <string name="tools_split_half_title">Разделить PDF пополам</string>
+  <string name="tools_split_half_desc">Разрезать PDF на два файла или разрезать каждую страницу посередине для сканов книг.</string>
+  <string name="tools_split_half_cta">Разрезать пополам</string>
+  <string name="tools_split_half_doing">Разрезаем страницы</string>
+
+  <string name="tools_split_size_title">Разделить PDF по размеру</string>
+  <string name="tools_split_size_desc">Разбить большой PDF на части, каждая из которых не превышает заданного размера файла.</string>
+  <string name="tools_split_size_cta">Разделить по размеру</string>
+  <string name="tools_split_size_doing">Измеряем части</string>
+
+  <string name="tools_organize_title">Упорядочить страницы</string>
+  <string name="tools_organize_desc">Легко поворачивайте, удаляйте и переставляйте страницы PDF.</string>
+  <string name="tools_organize_cta">Сохранить страницы</string>
+  <string name="tools_organize_doing">Сохраняем порядок страниц</string>
+
+  <string name="tools_rotate_title">Повернуть PDF</string>
+  <string name="tools_rotate_desc">Поворот отдельных страниц или всего PDF — на 90°, 180°, 270°.</string>
+  <string name="tools_rotate_cta">Повернуть PDF</string>
+  <string name="tools_rotate_doing">Поворачиваем</string>
+
+  <string name="tools_flip_title">Отразить PDF</string>
+  <string name="tools_flip_desc">Отразить каждую страницу PDF по горизонтали, по вертикали или в обоих направлениях.</string>
+  <string name="tools_flip_cta">Отразить PDF</string>
+  <string name="tools_flip_doing">Отражаем страницы</string>
+
+  <string name="tools_nup_title">Несколько страниц на листе</string>
+  <string name="tools_nup_desc">Разместить 2, 4, 6, 9 или 16 страниц PDF на одном листе, чтобы сэкономить бумагу.</string>
+  <string name="tools_nup_cta">Разместить на листах</string>
+  <string name="tools_nup_doing">Верстаем листы</string>
+
+  <string name="tools_crop_title">Обрезка и размер</string>
+  <string name="tools_crop_desc">Автоматически убрать поля или сдвинуть углы, чтобы оставить нужную часть, либо привести каждую страницу к стандартному размеру (A4, Letter).</string>
+  <string name="tools_crop_cta">Применить</string>
+  <string name="tools_crop_doing">Меняем размер страниц</string>
+
+  <string name="tools_zip_title">PDF в ZIP</string>
+  <string name="tools_zip_desc">Упаковать несколько PDF в один сжатый ZIP-архив.</string>
+  <string name="tools_zip_cta">Создать ZIP</string>
+  <string name="tools_zip_doing">Архивируем</string>
+
+  <string name="tools_fill_sign_title">Заполнить и подписать</string>
+  <string name="tools_fill_sign_desc">Печатайте прямо в форме и добавьте картинку подписи в любое место любой страницы — настоящей формы или её скана.</string>
+  <string name="tools_fill_sign_cta">Применить</string>
+  <string name="tools_fill_sign_doing">Записываем на страницы</string>
+
+  <string name="tools_watermark_title">Добавить водяной знак</string>
+  <string name="tools_watermark_desc">Наносит диагональный текст, например «КОНФИДЕНЦИАЛЬНО» или «ЧЕРНОВИК», поверх каждой страницы.</string>
+  <string name="tools_watermark_cta">Добавить водяной знак</string>
+  <string name="tools_watermark_doing">Наносим знак на каждую страницу</string>
+
+  <string name="tools_page_numbers_title">Добавить номера страниц</string>
+  <string name="tools_page_numbers_desc">Нумерация каждой страницы внизу, слева, по центру или справа.</string>
+  <string name="tools_page_numbers_cta">Добавить номера</string>
+  <string name="tools_page_numbers_doing">Нумеруем страницы</string>
+
+  <string name="tools_redact_title">Закрасить PDF</string>
+  <string name="tools_redact_desc">Навсегда закрасить имена, номера или личные данные, чтобы их нельзя было скопировать, найти или раскрыть.</string>
+  <string name="tools_redact_cta">Закрасить PDF</string>
+  <string name="tools_redact_doing">Закрашиваем</string>
+
+  <string name="tools_ocr_title">OCR сканированного PDF</string>
+  <string name="tools_ocr_desc">Распознаёт текст в сканированном PDF и помещает его невидимым слоем поверх страниц, чтобы текст можно было искать, выделять и копировать. Работает на телефоне.</string>
+  <string name="tools_ocr_cta">Сделать доступным для поиска</string>
+  <string name="tools_ocr_doing">Читаем каждую страницу</string>
+
+  <string name="tools_unlock_title">Удалить пароль</string>
+  <string name="tools_unlock_desc">Сохранить копию защищённого PDF, которая открывается без пароля и не имеет ограничений.</string>
+  <string name="tools_unlock_cta">Удалить пароль</string>
+  <string name="tools_unlock_doing">Снимаем защиту</string>
+
+  <string name="tools_metadata_title">Изменить сведения PDF</string>
+  <string name="tools_metadata_desc">Изменить название, автора, тему и ключевые слова, которые видят другие приложения и Drive.</string>
+  <string name="tools_metadata_cta">Сохранить сведения</string>
+  <string name="tools_metadata_doing">Сохраняем сведения</string>
+
+  <string name="tools_password_title">Установить пароль</string>
+  <string name="tools_password_desc">Заблокировать PDF, чтобы он запрашивал пароль перед открытием.</string>
+  <string name="tools_password_cta">Установить пароль</string>
+  <string name="tools_password_doing">Шифруем</string>
+
+  <string name="tools_step_resize_pages">Изменить размер страниц</string>
+  <string name="tools_opt_compress_by">Сжать на</string>
+  <string name="tools_opt_level">Уровень</string>
+  <string name="tools_opt_fit_size">Уместить в размер</string>
+  <string name="tools_opt_compression_level">Уровень сжатия</string>
+  <string name="tools_opt_light">Лёгкое</string>
+  <string name="tools_opt_balanced">Сбалансированное</string>
+  <string name="tools_opt_strong">Сильное</string>
+  <string name="tools_opt_fit_under_mb">Не больше (МБ)</string>
+  <string name="tools_opt_watermark_text">Текст водяного знака</string>
+  <string name="tools_opt_size">Размер</string>
+  <string name="tools_opt_small">Малый</string>
+  <string name="tools_opt_medium">Средний</string>
+  <string name="tools_opt_large">Большой</string>
+  <string name="tools_opt_opacity">Непрозрачность</string>
+  <string name="tools_opt_position">Положение</string>
+  <string name="tools_opt_left">Слева</string>
+  <string name="tools_opt_center">По центру</string>
+  <string name="tools_opt_right">Справа</string>
+  <string name="tools_opt_format">Формат</string>
+  <string name="tools_opt_page_of_n">Страница 1 из N</string>
+  <string name="tools_opt_rotate_by">Повернуть по часовой стрелке на</string>
+  <string name="tools_opt_mirror">Отражение</string>
+  <string name="tools_opt_horizontal">По горизонтали</string>
+  <string name="tools_opt_vertical">По вертикали</string>
+  <string name="tools_opt_both">Оба</string>
+  <string name="tools_opt_pages_per_sheet">Страниц на листе</string>
+  <string name="tools_opt_mode">Режим</string>
+  <string name="tools_opt_crop_pages">Обрезать страницы</string>
+  <string name="tools_opt_page_size">Размер страницы</string>
+  <string name="tools_opt_reverse_later">Переворачивать последующие файлы (обратные стороны двусторонней сканировки)</string>
+  <string name="tools_opt_split_into">Разделить на</string>
+  <string name="tools_opt_every_page">Каждую страницу</string>
+  <string name="tools_opt_custom_ranges">Свои диапазоны</string>
+  <string name="tools_opt_page_ranges">Диапазоны страниц — по одному файлу на диапазон</string>
+  <string name="tools_opt_phrase">Начинать новый файл на страницах, содержащих</string>
+  <string name="tools_opt_phrase_hint">например, Счёт №</string>
+  <string name="tools_opt_how_to_split">Как разделить</string>
+  <string name="tools_opt_two_files">Два файла</string>
+  <string name="tools_opt_left_right">Слева | справа</string>
+  <string name="tools_opt_top_bottom">Сверху / снизу</string>
+  <string name="tools_opt_max_part_mb">Максимальный размер части (МБ)</string>
+  <string name="tools_opt_pages_blank_all">Страницы (оставьте пустым для всех)</string>
+  <string name="tools_opt_pages_hint">например, 1, 3-5</string>
+  <string name="tools_opt_thin_lines">Тонкие линии между страницами</string>
+  <string name="tools_opt_password">Пароль</string>
+  <string name="tools_opt_password_hint">Введите пароль</string>
+
+  <string name="tools_section_n">Раздел %1$d</string>
+  <string name="tools_front_matter">Начало документа</string>
+
+  <string name="tools_mark_highlight">Выделить</string>
+  <string name="tools_mark_underline">Подчеркнуть</string>
+  <string name="tools_mark_strike">Зачеркнуть</string>
+  <string name="tools_mark_stop_drawing">Закончить рисование</string>
+  <string name="tools_mark_draw">Рисовать</string>
+  <string name="tools_mark_pen_colour">Цвет пера</string>
+
+  <string name="tools_err_add_step">Добавьте хотя бы один шаг.</string>
+  <string name="tools_err_step_gone">Один из шагов этого процесса больше недоступен. Удалите его и попробуйте снова.</string>
+  <string name="tools_err_open_scanner">Откройте сканер кнопкой «Сканировать».</string>
+  <string name="tools_err_add_text_or_picture">Сначала добавьте текст или картинку на страницу.</string>
+  <string name="tools_err_picture_gone">Картинка, добавленная на странице %1$d, больше недоступна. Удалите её и добавьте снова.</string>
+  <string name="tools_err_redact_area">Проведите хотя бы по одной области, чтобы закрасить её.</string>
+  <string name="tools_err_enter_password">Введите пароль.</string>
+  <string name="tools_err_already_password">У этого PDF уже есть пароль.</string>
+  <string name="tools_err_pdf_locked">Этот PDF защищён паролем. Сначала разблокируйте его.</string>
+  <string name="tools_err_pdf_unreadable">Не удалось прочитать этот PDF. Файл может быть повреждён.</string>
+  <string name="tools_err_enter_ranges">Введите диапазоны страниц, например 1-3, 5</string>
+  <string name="tools_err_range_outside">«%1$s» выходит за пределы страниц 1–%2$d</string>
+  <string name="tools_err_enter_fit_size">Введите размер в МБ, до которого нужно уместить файл.</string>
+  <string name="tools_err_enter_phrase">Введите фразу, по которой нужно разделить.</string>
+  <string name="tools_err_phrase_not_found">«%1$s» не найдено ни на одной странице. Если это скан, сначала запустите на нём OCR.</string>
+  <string name="tools_err_no_bookmarks">В этом PDF нет закладок, по которым можно разделить.</string>
+  <string name="tools_err_need_two_pages">Для разделения пополам нужно минимум 2 страницы.</string>
+  <string name="tools_err_enter_size_limit">Введите ограничение размера в МБ.</string>
+  <string name="tools_err_per_sheet">Выберите 2, 4, 6, 9 или 16 страниц на листе.</string>
+  <string name="tools_err_crop_choose">Сдвиньте углы страницы или нажмите «Автообрезка», чтобы выбрать, что оставить.</string>
+  <string name="tools_err_crop_small">Обрезка на странице %1$d слишком мала.</string>
+  <string name="tools_err_enter_watermark">Введите текст водяного знака.</string>
+  <string name="tools_err_watermark_latin">Водяные знаки могут содержать только латинские буквы, цифры и распространённые символы.</string>
+  <string name="tools_err_keep_one_page">Оставьте хотя бы одну страницу.</string>
+  <string name="tools_err_picture_unreadable">Не удалось прочитать картинку на странице %1$d.</string>
+  <string name="tools_err_picture_type">Картинка на странице %1$d не в формате JPEG или PNG. Выберите другую.</string>
+  <string name="tools_err_read_file">Не удалось прочитать %1$s</string>
+  <string name="tools_err_ocr_has_text">Этот PDF уже содержит текст на каждой странице. Откройте его в просмотрщике и удерживайте слово, чтобы выделить и скопировать его.</string>
+  <string name="tools_err_ocr_none">На страницах не удалось распознать текст. Возможно, они пустые, написаны от руки или слишком размыты или мелки для чтения.</string>
+</resources>

@@ -102,6 +102,7 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.input.ImeAction
@@ -134,6 +135,13 @@ import kotlin.math.roundToInt
 
 // ── Formatting ──────────────────────────────────────────────────────────────
 
+/** A string resource outside composition (catalogues, engine errors, notifications): the phone's language. */
+// JVM unit tests run the engine with no Context: there a message is just its resource id.
+private fun res() = runCatching { appContext }.getOrNull()?.resources
+fun str(@androidx.annotation.StringRes id: Int, vararg args: Any): String = res()?.getString(id, *args) ?: "#$id"
+fun plurals(@androidx.annotation.PluralsRes id: Int, n: Int, vararg args: Any): String =
+  res()?.getQuantityString(id, n, *(if (args.isEmpty()) arrayOf<Any>(n) else args)) ?: "#$id"
+
 fun pad2(n: Int) = n.toString().padStart(2, '0')
 fun fmtTime(ms: Long): String = SimpleDateFormat("HH:mm", Locale.getDefault()).format(Date(ms))
 fun fmtSize(b: Long?): String = when {
@@ -158,12 +166,14 @@ private fun daysAgo(ms: Long): Int {
   return ((day(System.currentTimeMillis()) - day(ms)) / 86_400_000.0).roundToInt() // noon to noon: DST days still round
 }
 
+fun isToday(ms: Long) = daysAgo(ms) == 0
+
 // "Today · 17/09/2026", "Yesterday · …", a weekday within the past week, then just the date.
 fun dayLabel(ms: Long): String {
   val days = daysAgo(ms)
   val word = when {
-    days == 0 -> "Today"
-    days == 1 -> "Yesterday"
+    days == 0 -> str(R.string.app_today)
+    days == 1 -> str(R.string.app_yesterday)
     days in 2..6 -> SimpleDateFormat("EEEE", Locale.getDefault()).format(Date(ms))
     else -> ""
   }
@@ -586,7 +596,7 @@ fun SearchField(value: String, onChange: (String) -> Unit, placeholder: String, 
           if (value.isEmpty()) T(placeholder, Type.body, c.faint, maxLines = 1)
           inner()
         }
-        if (value.isNotEmpty()) IconBtn(I.closeCircle, 18.dp, c.faint, "Clear") { onChange("") }
+        if (value.isNotEmpty()) IconBtn(I.closeCircle, 18.dp, c.faint, stringResource(R.string.app_clear)) { onChange("") }
       }
     },
   )
@@ -652,7 +662,7 @@ fun AppDialog(onDismiss: () -> Unit, title: String, subtitle: String? = null, co
               T(title, Type.title.copy(fontSize = Type.title.fontSize * 0.8f, lineHeight = Type.title.lineHeight * 0.8f))
               if (!subtitle.isNullOrEmpty()) T(subtitle, Type.small, c.sub, Modifier.padding(top = 4.dp))
             }
-            IconBtn(I.close, 20.dp, c.faint, "Close", onClick = onDismiss)
+            IconBtn(I.close, 20.dp, c.faint, stringResource(R.string.app_close), onClick = onDismiss)
           }
           content()
         }
@@ -665,7 +675,7 @@ fun AppDialog(onDismiss: () -> Unit, title: String, subtitle: String? = null, co
 fun ConfirmDialog(
   title: String,
   message: String,
-  confirmLabel: String = "Confirm",
+  confirmLabel: String = stringResource(R.string.app_confirm),
   danger: Boolean = false,
   requireTyping: String? = null,
   onDismiss: () -> Unit,
@@ -677,11 +687,11 @@ fun ConfirmDialog(
   AppDialog(onDismiss, title) {
     T(message, Type.body, c.sub, Modifier.padding(top = 12.dp, bottom = 16.dp))
     if (requireTyping != null) {
-      T("To confirm, type “$requireTyping” below:", Type.small, modifier = Modifier.padding(bottom = 8.dp))
-      Field(typed, { typed = it }, Modifier.padding(bottom = 18.dp), placeholder = "Type \"$requireTyping\"", onDone = go)
+      T(stringResource(R.string.app_confirm_type_prompt, requireTyping), Type.small, modifier = Modifier.padding(bottom = 8.dp))
+      Field(typed, { typed = it }, Modifier.padding(bottom = 18.dp), placeholder = stringResource(R.string.app_confirm_type_placeholder, requireTyping), onDone = go)
     }
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-      Btn("Cancel", Modifier.weight(1f), kind = BtnKind.Secondary, onClick = onDismiss)
+      Btn(stringResource(R.string.app_cancel), Modifier.weight(1f), kind = BtnKind.Secondary, onClick = onDismiss)
       Btn(confirmLabel, Modifier.weight(1f), kind = if (danger) BtnKind.Danger else BtnKind.Primary, enabled = match, onClick = go)
     }
   }
@@ -697,8 +707,8 @@ fun PromptDialog(
   initial: String = "",
   subtitle: String? = null,
   placeholder: String = "",
-  submitLabel: String = "Save",
-  cancelLabel: String = "Cancel",
+  submitLabel: String = stringResource(R.string.app_save),
+  cancelLabel: String = stringResource(R.string.app_cancel),
   keyboard: KeyboardType = KeyboardType.Text,
   onClose: () -> Unit,
   onDismiss: () -> Unit = onClose,

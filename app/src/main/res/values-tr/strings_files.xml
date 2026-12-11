@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">Dosyalar</string>
+  <string name="files_all_files">Tüm Dosyalar</string>
+  <string name="files_in_drive">Google Drive\'da</string>
+  <string name="files_sub_drive">Google Drive ile eşitlendi</string>
+  <string name="files_sub_phone">Bu telefondaki her PDF</string>
+  <string name="files_place_saved">Kaydedilen</string>
+  <string name="files_place_phone">Telefon</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">Dosyalarda ara…</string>
+  <string name="files_search_phone">Bu telefondaki PDF\'lerde ara…</string>
+  <string name="files_folders">Klasörler</string>
+  <string name="files_folders_n">Klasörler · %1$d</string>
+  <string name="files_outside_folder">Bir klasörün dışına kaydettiğiniz dosyalar burada görünür.</string>
+  <string name="files_folder_empty">Bu klasör boş</string>
+  <string name="files_no_files_yet">Henüz dosya yok</string>
+  <string name="files_folder_empty_hint">Dosyaları bu klasöre taşıyın ya da yeni PDF\'ler oluşturun.</string>
+  <string name="files_no_files_hint">Birleştirdiğiniz, böldüğünüz, sıkıştırdığınız veya taradığınız PDF\'ler burada kaydedilir; böylece daha sonra yeniden paylaşabilirsiniz.</string>
+  <string name="files_back_to_all">Tüm Dosyalar\'a dön</string>
+  <string name="files_create_folder">Klasör oluştur</string>
+  <string name="files_scan_document">Belge tara</string>
+  <string name="files_browse_tools">Araçlara göz at</string>
+  <string name="files_no_match">\"%1$s\" ile eşleşen dosya yok.</string>
+
+  <string name="files_filter_all">Tümü</string>
+  <string name="files_filter_recent">Son</string>
+  <string name="files_filter_on_phone">Telefonda</string>
+  <string name="files_filter_drive_only">Yalnızca Drive\'da</string>
+  <string name="files_filter_large">5 MB+</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">Eşleşen dosya yok</string>
+  <string name="files_sub_empty_folder">Boş klasör</string>
+  <string name="files_sub_across">%1$s · %2$s genelinde · telefonda %3$s</string>
+  <string name="files_sub_on_phone">%1$s · telefonda %2$s</string>
+  <plurals name="files_n_files">
+    <item quantity="one">%d dosya</item>
+    <item quantity="other">%d dosya</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="one">%d klasör</item>
+    <item quantity="other">%d klasör</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="one">%d PDF</item>
+    <item quantity="other">%d PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="one">%d PDF bulundu</item>
+    <item quantity="other">%d PDF bulundu</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="one">%d PDF seçildi</item>
+    <item quantity="other">%d PDF seçildi</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="one">%d dosya seçildi</item>
+    <item quantity="other">%d dosya seçildi</item>
+  </plurals>
+
+  <string name="files_more">Diğer</string>
+  <string name="files_edit_scan">Taramayı düzenle</string>
+  <string name="files_share">Paylaş</string>
+  <string name="files_save_word">Word belgesi olarak kaydet</string>
+  <string name="files_save_jpeg">JPEG olarak kaydet</string>
+  <string name="files_rename">Yeniden adlandır</string>
+  <string name="files_move_to_folder">Klasöre taşı</string>
+  <string name="files_delete">Sil</string>
+  <string name="files_cancel">İptal</string>
+  <string name="files_ok">Tamam</string>
+  <string name="files_save">Kaydet</string>
+  <string name="files_create">Oluştur</string>
+  <string name="files_new_folder_title">Yeni Klasör</string>
+  <string name="files_new_folder_msg">Bu klasör için bir ad girin</string>
+  <string name="files_folder_name">Klasör adı</string>
+  <string name="files_file_name">Dosya adı</string>
+  <string name="files_rename_file_title">Dosyayı Yeniden Adlandır</string>
+  <string name="files_rename_folder_title">Klasörü Yeniden Adlandır</string>
+  <string name="files_rename_quoted">\"%1$s\" adını değiştir</string>
+  <string name="files_delete_file_q">Bu dosya silinsin mi?</string>
+  <string name="files_delete_file_msg">\"%1$s\" bu telefondan kaldırılacak. Daha önce paylaştığınız kopyalar etkilenmez.</string>
+  <string name="files_delete_folder_q">Klasör silinsin mi?</string>
+  <string name="files_folder_and_files">\"%1$s\" ve içindeki %2$s</string>
+  <string name="files_delete_folder_msg">\"%1$s\" ve içindeki %2$s kalıcı olarak silinecek.</string>
+  <string name="files_delete_folder_msg_empty">\"%1$s\" ve içindeki tüm dosyalar kalıcı olarak silinecek.</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="one">%1$s Google Drive\'ınızda da var.</item>
+    <item quantity="other">%1$s Google Drive\'ınızda da var.</item>
+  </plurals>
+  <string name="files_delete_phone_only">Yalnızca bu telefondan sil</string>
+  <string name="files_delete_phone_and_drive">Telefon ve Drive\'dan sil</string>
+  <string name="files_delete_explain">Yalnızca telefondan silerseniz Drive kopyası kalır; bunu Dosyalar → Google Drive bölümünden yeniden indirebilirsiniz. Telefon ve Drive seçilirse Drive kopyası 30 gün boyunca Drive\'ın Çöp Kutusu\'na taşınır.</string>
+  <string name="files_move_file">Dosyayı taşı</string>
+  <string name="files_move_root">Tüm Dosyalar (Kök)</string>
+  <string name="files_move_out">Bu klasörden çıkar</string>
+  <string name="files_no_folders">Henüz klasör yok. Dosyaları düzenlemek için önce bir klasör oluşturun.</string>
+  <string name="files_new_folder_card">Yeni klasör</string>
+  <string name="files_open_folder">%1$s klasörünü aç</string>
+
+  <string name="files_export_failed">Bu PDF dönüştürülemedi</string>
+  <string name="files_export_failed_hint">Parola korumalı veya bozuk olabilir.</string>
+  <string name="files_saving_word">Word belgesi olarak kaydediliyor…</string>
+  <string name="files_saving_jpeg">JPEG olarak kaydediliyor…</string>
+  <string name="files_saving_hint">Her sayfa bu telefonda dönüştürülür.</string>
+  <string name="files_word_saved">Word belgesi kaydedildi</string>
+  <string name="files_jpegs_saved">JPEG\'ler kaydedildi</string>
+  <string name="files_jpeg_saved">JPEG kaydedildi</string>
+  <string name="files_saved_sub">%1$s · %2$s · Dosyalar\'da</string>
+  <string name="files_open">Aç</string>
+  <string name="files_open_word_sub">Word veya belge uygulamanızda</string>
+  <string name="files_open_zip_sub">Sayfa başına bir JPEG içeren ZIP</string>
+  <string name="files_open_jpeg_sub">Galeri veya fotoğraf uygulamanızda</string>
+  <string name="files_save_device">Cihaza kaydet</string>
+  <string name="files_save_device_sub">İndirilenler gibi bir klasör seçin</string>
+  <string name="files_saved_to">%1$s konumuna kaydedildi</string>
+  <string name="files_save_drive">Google Drive\'a kaydet</string>
+  <string name="files_save_drive_sub">PDF Tools klasörü · %1$s</string>
+  <string name="files_save_drive_off">Önce Ayarlar\'da Drive eşitlemesini açın</string>
+  <string name="files_uploaded_drive">Drive\'ınızda PDF Tools\'a yüklendi</string>
+  <string name="files_share_sub">Bir uygulamaya veya kişiye gönderin</string>
+  <string name="files_something_wrong">Bir sorun oluştu.</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Google Drive eşitlemesi kapalı</string>
+  <string name="files_drive_off_hint">PDF\'lerinizi ve klasörlerinizi bu telefonda ve kendi Google Drive\'ınızda aynı tutmak için açın.</string>
+  <string name="files_turn_on_settings">Ayarlar\'da aç</string>
+  <string name="files_cancel_selection">Seçimi iptal et</string>
+  <string name="files_to_download">İndirilecek: %1$s</string>
+  <string name="files_to_download_some">%1$s indirilecek · %2$d zaten burada</string>
+  <string name="files_already_on_phone">Zaten bu telefonda</string>
+  <string name="files_download">İndir</string>
+  <string name="files_downloading">İndiriliyor…</string>
+  <string name="files_downloading_n">%1$d / %2$d indiriliyor…</string>
+  <string name="files_syncing">Eşitleniyor…</string>
+  <string name="files_sync_now">Şimdi eşitle</string>
+  <string name="files_deselect">Seçimi kaldır</string>
+  <string name="files_select_all">Tümünü seç</string>
+  <string name="files_none_here">Burada %1$s dosya yok.</string>
+  <string name="files_drive_no_match">\"%1$s\" ile eşleşen Drive dosyası yok.</string>
+  <string name="files_drive_folder_empty">Bu klasörde henüz Drive\'da PDF yok.</string>
+  <string name="files_drive_empty">Drive klasörünüzde henüz PDF yok.</string>
+  <string name="files_download_all">Tümünü indir</string>
+  <string name="files_renamed_in_drive">Drive\'da ve bu telefonda yeniden adlandırıldı.</string>
+  <string name="files_delete_drive_folder_msg">\"%1$s\" ve içindeki %2$s, 30 gün boyunca Drive\'ın Çöp Kutusu\'na taşınır ve bu telefondan silinir.</string>
+  <string name="files_hint_selecting">Eklemek veya kaldırmak için dosyalara dokunun.</string>
+  <string name="files_hint_hold">Birden fazla seçmek için bir dosyayı basılı tutun.</string>
+
+  <string name="files_getting_from_drive">\"%1$s\" Drive\'dan alınıyor…</string>
+  <string name="files_back">Geri</string>
+  <string name="files_close">Kapat</string>
+  <string name="files_select_pdfs">PDF\'leri seçin</string>
+  <string name="files_select_pdf">Bir PDF seçin</string>
+  <string name="files_search_in_app">Uygulama dosyalarında ara</string>
+  <string name="files_pick_sub_drive">Google Drive · PDF Tools klasörü</string>
+  <string name="files_pick_sub_app">Uygulama dosyaları · Kaydedilen belgeler</string>
+  <string name="files_this_phone">Bu telefon</string>
+  <string name="files_search_drive_pdfs">Drive PDF\'lerinde ara…</string>
+  <string name="files_search_saved_pdfs">Kaydedilen PDF\'lerde ara…</string>
+  <string name="files_browse_storage">Telefon depolamasına göz at</string>
+  <string name="files_browse_storage_sub">İndirilenler, belgeler ve diğer klasörler</string>
+  <string name="files_in_root">Kök dizindeki dosyalar</string>
+  <string name="files_all_saved_pdfs">Kaydedilen tüm PDF\'ler</string>
+  <string name="files_deselect_all">Tümünün seçimini kaldır</string>
+  <string name="files_no_matching_pdfs">Eşleşen PDF yok</string>
+  <string name="files_no_saved_pdfs">Kaydedilmiş PDF bulunamadı</string>
+  <string name="files_pdfs_none_match">\"%1$s\" ile eşleşen PDF dosyası bulunamadı.</string>
+  <string name="files_pdfs_will_appear_folder">Bu klasöre kaydedilen veya taşınan PDF\'ler burada görünür.</string>
+  <string name="files_pdfs_will_appear_drive">Google Drive\'ınızdaki PDF Tools klasöründeki PDF\'ler burada görünür.</string>
+  <string name="files_pdfs_will_appear">Araçlarınızdan kaydedilen PDF\'ler burada görünür.</string>
+  <string name="files_none_selected">Seçili değil</string>
+  <string name="files_clear_all">Tümünü temizle</string>
+  <string name="files_add_n">Ekle (%1$d)</string>
+
+  <string name="files_phone_title">Bu telefondaki her PDF\'i görün</string>
+  <string name="files_phone_legacy">Telefonunuzun dosyalarından bir PDF seçin; hemen burada açılır.</string>
+  <string name="files_phone_allow_hint">Dosyalarınıza bir kez erişim izni verin; bu telefondaki her PDF (İndirilenler, WhatsApp, Belgeler) burada görünür ve aranabilir olur. Hiçbir şey telefonunuzdan çıkmaz.</string>
+  <string name="files_browse_pdf">PDF için göz at</string>
+  <string name="files_allow_access">Erişime izin ver</string>
+  <string name="files_looking">PDF\'ler aranıyor…</string>
+  <string name="files_phone_none">Bu telefonda PDF bulunamadı.</string>
+  <string name="files_phone_no_match">\"%1$s\" ile eşleşen PDF yok.</string>
+  <string name="files_scanning">Taranıyor…</string>
+  <string name="files_rescan">Yeniden tara</string>
+  <string name="files_showing_newest">En yeni %1$d / %2$d gösteriliyor. Daraltmak için arayın.</string>
+
+  <string name="files_cant_save_there">Orada kaydedilemedi. Başka bir klasör seçin.</string>
+  <string name="files_your_folder">klasörünüz</string>
+
+  <string name="files_err_signin_expired">Google oturumunun süresi doldu. Ayarlar\'da eşitlemeyi kapatıp yeniden açın.</string>
+  <string name="files_err_rate_limit">Google Drive şu anda istekleri sınırlıyor. Eşitleme daha sonra yeniden denenecek.</string>
+  <string name="files_err_drive">Google Drive bir sorunla karşılaştı (hata %1$d). Eşitleme daha sonra yeniden denenecek.</string>
+  <string name="files_err_offline">Google Drive\'a ulaşılamadı. Bağlantınızı kontrol edin; eşitleme, Dosyalar\'ı açtığınızda veya bir dosya kaydettiğinizde yeniden dener.</string>
+  <string name="files_err_sync_off">Google Drive eşitlemesi kapalı.</string>
+  <string name="files_err_bad_folder_name">Bu ad bir klasör için kullanılamaz.</string>
+  <string name="files_err_folder_exists">\"%1$s\" adlı bir klasör zaten var.</string>
+  <string name="files_err_folder_gone">Bu klasör artık Drive\'da yok.</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="one">%d PDF Google Drive\'da yok, bu yüzden bu telefonda tutuldu. Drive\'ın Çöp Kutusu\'ndan geri yükleyin veya eşitlemeyi tamamlamak için buradan silin.</item>
+    <item quantity="other">%d PDF Google Drive\'da yok, bu yüzden bu telefonda tutuldu. Drive\'ın Çöp Kutusu\'ndan geri yükleyin veya eşitlemeyi tamamlamak için buradan silin.</item>
+  </plurals>
+
+  <string name="files_signin_failed">Google oturum açma başarısız oldu.</string>
+  <string name="files_signin_cancelled">Google oturum açma iptal edildi.</string>
+  <string name="files_no_account">Hesap seçilmedi.</string>
+  <string name="files_needs_consent">%1$s için Google Drive erişiminin yeniden izin vermesi gerekiyor.</string>
+  <string name="files_signin_not_setup">Google oturum açma bu uygulama sürümü için ayarlanmamış. Google Cloud\'da bu paket adı ve imza SHA-1 değeriyle bir Android OAuth istemcisi ekleyin.</string>
+</resources>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">选项</string>
+  <string name="screen_back">返回</string>
+  <string name="screen_save">保存</string>
+  <string name="screen_discard">放弃</string>
+  <string name="screen_cancel">取消</string>
+  <string name="screen_open">打开</string>
+  <string name="screen_share">分享</string>
+  <string name="screen_undo">撤销</string>
+  <string name="screen_remove">移除</string>
+  <string name="screen_password">密码</string>
+  <string name="screen_err_read">无法读取此 PDF。</string>
+  <string name="screen_pw_title">受密码保护的 PDF</string>
+  <string name="screen_pw_wrong">密码不正确，无法打开。请重试。</string>
+  <string name="screen_show_password">显示密码</string>
+  <string name="screen_hide_password">隐藏密码</string>
+  <string name="screen_go_to_page">跳转到页面</string>
+  <string name="screen_page_number">页码</string>
+  <string name="screen_go">前往</string>
+  <string name="screen_page_range">1 至 %1$d</string>
+  <string name="screen_page_n">第 %1$d 页</string>
+  <string name="screen_page_of">第 %1$d 页，共 %2$d 页</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="other">%d 页</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="other">%d 个区域</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="other">%d 处标记</item>
+  </plurals>
+
+  <string name="screen_editor_organize">整理页面</string>
+  <string name="screen_editor_workflow">添加步骤</string>
+  <string name="screen_editor_redact">标记要涂黑的内容</string>
+  <string name="screen_editor_crop">裁剪或调整大小</string>
+  <string name="screen_editor_fillsign">填写并签名</string>
+  <string name="screen_editor_details">详细信息</string>
+
+  <string name="screen_detail_title">标题</string>
+  <string name="screen_detail_title_hint">无标题</string>
+  <string name="screen_detail_author">作者</string>
+  <string name="screen_detail_author_hint">你的姓名</string>
+  <string name="screen_detail_subject">主题</string>
+  <string name="screen_detail_subject_hint">内容概要</string>
+  <string name="screen_detail_keywords">关键词</string>
+  <string name="screen_detail_keywords_hint">发票, 2026, 税务</string>
+  <string name="screen_details_choose">选择一个 PDF 以查看和修改其详细信息。</string>
+  <string name="screen_details_hint">将字段留空即可将其删除。</string>
+
+  <string name="screen_tools">工具</string>
+  <string name="screen_unpin">从首页取消置顶</string>
+  <string name="screen_pin">置顶到首页顶部</string>
+  <string name="screen_choose_pdfs">选择 PDF</string>
+  <string name="screen_choose_pdf">选择一个 PDF</string>
+  <string name="screen_device_storage">设备存储</string>
+  <string name="screen_device_storage_sub">Drive、下载、手机</string>
+  <string name="screen_app_files">应用文件</string>
+  <string name="screen_app_files_sub_drive">保存在此处或 Drive 中</string>
+  <string name="screen_app_files_sub">保存在 PDF Tools 中</string>
+  <string name="screen_device">设备</string>
+  <string name="screen_reorder_hint">使用箭头，或按住文件拖动，即可更改顺序。</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">正在准备预览…</string>
+  <string name="screen_preview_result">预览结果</string>
+  <string name="screen_err_too_big">此 PDF 太大，无法在手机上一次性处理。请先尝试拆分。</string>
+  <string name="screen_err_generic">处理此 PDF 时出错。</string>
+  <plurals name="screen_files_saved">
+    <item quantity="other">已保存 %d 个文件</item>
+  </plurals>
+  <string name="screen_saved">已保存</string>
+  <string name="screen_open_files">打开文件</string>
+  <string name="screen_share_zip">全部分享为一个 ZIP</string>
+  <string name="screen_use_another">使用其他文件</string>
+  <string name="screen_preview">预览</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="other">将生成 %d 个文件。点按其中一个即可打开。</item>
+  </plurals>
+  <string name="screen_save_as">另存为</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="other">共 %d 个文件，每个文件都以此名称开头。</item>
+  </plurals>
+  <string name="screen_saved_in_files">已保存到“文件”。</string>
+  <string name="screen_file_name">文件名</string>
+  <string name="screen_move_earlier">上移</string>
+  <string name="screen_move_later">下移</string>
+  <string name="screen_pw_unlock_body">请输入“%1$s”的密码以在此处使用。</string>
+  <string name="screen_skip">跳过</string>
+  <string name="screen_unlock">解锁</string>
+
+  <string name="screen_organize_empty">选择 PDF 后，页面会显示在这里。</string>
+  <string name="screen_err_read_damaged">无法读取此 PDF。它可能已损坏或受密码保护。</string>
+  <plurals name="screen_keeping">
+    <item quantity="other">保留 %1$d / %2$d 页。按住页面即可拖动。</item>
+  </plurals>
+  <string name="screen_reset">重置</string>
+  <string name="screen_keep_page">保留第 %1$d 页</string>
+  <string name="screen_rotate_page">旋转第 %1$d 页</string>
+  <string name="screen_remove_page">移除第 %1$d 页，位置 %2$d</string>
+
+  <string name="screen_wm_choose">选择一个 PDF，以在其第一页上预览水印。</string>
+  <string name="screen_preview_page1">预览 · 第 1 页</string>
+
+  <string name="screen_step_unavailable">不可用的步骤</string>
+  <string name="screen_remove_step">移除步骤</string>
+  <string name="screen_reorder">排序</string>
+  <string name="screen_workflow_hint_steps">步骤从上到下依次执行。“合并”和“混合”会合并所有文件；其他步骤会分别应用于每个文件。拖动手柄即可调整顺序。添加其他步骤：</string>
+  <string name="screen_workflow_hint_empty">按顺序选择要执行的步骤。如需先合并，请选择多个 PDF。</string>
+
+  <string name="screen_prev_page">上一页</string>
+  <string name="screen_next_page">下一页</string>
+
+  <string name="screen_redact_choose">选择一个 PDF，然后拖动以框选要涂黑的内容。</string>
+  <string name="screen_clear_page">清除此页</string>
+  <string name="screen_redact_summary">%2$s 中的 %1$s 将被涂黑。点按方框即可将其移除。</string>
+  <string name="screen_redact_drag">拖动以框选要涂黑的内容。</string>
+  <string name="screen_redact_note">你标记的页面会转换为图像，因此方框下的内容无法被复制、搜索或还原。</string>
+
+  <string name="screen_crop_choose">选择一个 PDF，然后拖动角点以只保留页面的一部分。</string>
+  <string name="screen_resize_note">每页都会按比例缩放以适应上述尺寸，保持其形状。不会裁掉任何内容。</string>
+  <string name="screen_auto_progress">%1$d / %2$d…</string>
+  <string name="screen_cropping">裁剪中…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="other">自动裁剪已修剪 %2$d 页中的 %1$d 页。拖动任一角点即可调整。</item>
+  </plurals>
+  <string name="screen_trimmed">已修剪。拖动任一角点即可调整。</string>
+  <string name="screen_nothing_all">无需修剪：每一页都已延伸到边缘。</string>
+  <string name="screen_nothing_page">无需修剪：此页已延伸到边缘。</string>
+  <string name="screen_err_auto_crop">自动裁剪无法读取此 PDF。</string>
+  <string name="screen_apply_all">应用到全部</string>
+  <string name="screen_reset_page">重置此页</string>
+  <string name="screen_auto_crop">自动裁剪</string>
+  <string name="screen_auto_crop_all">全部自动裁剪</string>
+  <plurals name="screen_cropped">
+    <item quantity="other">已裁剪 %d 页。每页都有自己的框，保持不动即可保留完整页面。</item>
+  </plurals>
+  <string name="screen_crop_hint">拖动角点，或点按“自动裁剪”来修剪边距。每页都有各自的框。</string>
+
+  <string name="screen_fill_choose">选择一个 PDF，然后在上面输入文字，并将签名放到正确的位置。</string>
+  <string name="screen_pen_black">黑色</string>
+  <string name="screen_pen_blue">蓝色</string>
+  <string name="screen_pen_red">红色</string>
+  <string name="screen_pen_green">绿色</string>
+  <string name="screen_pen_grey">灰色</string>
+  <string name="screen_edit_text">编辑文字</string>
+  <string name="screen_smaller">缩小</string>
+  <string name="screen_bigger">放大</string>
+  <string name="screen_colour">颜色</string>
+  <string name="screen_opacity">不透明度</string>
+  <string name="screen_rotate">旋转</string>
+  <string name="screen_turn_left">向左旋转</string>
+  <string name="screen_turn_right">向右旋转</string>
+  <string name="screen_straighten">摆正</string>
+  <string name="screen_text">文字</string>
+  <string name="screen_signature">签名</string>
+  <string name="screen_picture">图片</string>
+  <string name="screen_err_picture_format">请选择 JPEG 或 PNG 图片。此处无法将 HEIC、WebP 等其他格式放入 PDF。</string>
+  <plurals name="screen_items_added">
+    <item quantity="other">已添加 %d 项。拖动即可移动；点按即可调整大小、更改颜色、设置透明度或旋转。</item>
+  </plurals>
+  <string name="screen_fill_empty">添加一行文字或签名图片，然后拖到正确的位置。</string>
+  <string name="screen_add_text">添加文字</string>
+  <string name="screen_text_placeholder">输入要放在页面上的内容</string>
+  <string name="screen_add">添加</string>
+  <string name="screen_err_text_latin">页面上的文字只能使用拉丁字母、数字和常用符号。</string>
+  <string name="screen_err_text_dropped">部分字符无法写入 PDF 页面，已被省略。</string>
+
+  <string name="screen_sig_title">你的签名</string>
+  <string name="screen_sig_drawing">用手指签名。签名会保存在本机，供下次使用。</string>
+  <string name="screen_sig_saved">已保存在本机。</string>
+  <string name="screen_sign_here">在此签名</string>
+  <string name="screen_sig_saved_desc">你保存的签名</string>
+  <string name="screen_clear">清除</string>
+  <string name="screen_save_use">保存并使用</string>
+  <string name="screen_draw_new">重新绘制</string>
+  <string name="screen_use_it">使用</string>
+
+  <string name="screen_err_open">无法打开此 PDF。它可能已损坏。</string>
+  <string name="screen_err_save_markup">无法保存标注：%1$s</string>
+  <string name="screen_unknown_error">未知错误</string>
+  <string name="screen_close_markup">关闭标注</string>
+  <string name="screen_select_or_draw">选择文字或绘制</string>
+  <string name="screen_close_search">关闭搜索</string>
+  <string name="screen_search_hint">在此 PDF 中搜索</string>
+  <string name="screen_prev_match">上一个匹配项</string>
+  <string name="screen_next_match">下一个匹配项</string>
+  <string name="screen_search">搜索</string>
+  <string name="screen_mark_up">标注</string>
+  <string name="screen_pdf_tools">此 PDF 的工具</string>
+  <string name="screen_more">更多</string>
+  <string name="screen_page_thumbnails">页面缩略图</string>
+  <string name="screen_discard_markup">放弃标注？</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="other">你未保存的 %d 处标记将会丢失。</item>
+  </plurals>
+  <string name="screen_use_tool">对此 PDF 使用工具</string>
+  <string name="screen_print">打印</string>
+  <string name="screen_open_other_app">在其他应用中打开</string>
+  <string name="screen_pw_open_body">请输入“%1$s”的密码以将其打开。</string>
+</resources>

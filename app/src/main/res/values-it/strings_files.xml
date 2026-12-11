@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">File</string>
+  <string name="files_all_files">Tutti i file</string>
+  <string name="files_in_drive">In Google Drive</string>
+  <string name="files_sub_drive">Sincronizzato con Google Drive</string>
+  <string name="files_sub_phone">Ogni PDF su questo telefono</string>
+  <string name="files_place_saved">Salvati</string>
+  <string name="files_place_phone">Telefono</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">Cerca file…</string>
+  <string name="files_search_phone">Cerca PDF su questo telefono…</string>
+  <string name="files_folders">Cartelle</string>
+  <string name="files_folders_n">Cartelle · %1$d</string>
+  <string name="files_outside_folder">I file salvati fuori da una cartella compaiono qui.</string>
+  <string name="files_folder_empty">Questa cartella è vuota</string>
+  <string name="files_no_files_yet">Nessun file per ora</string>
+  <string name="files_folder_empty_hint">Sposta dei file in questa cartella o crea nuovi PDF.</string>
+  <string name="files_no_files_hint">I PDF che unisci, dividi, comprimi o scansioni vengono salvati qui, così potrai condividerli di nuovo più tardi.</string>
+  <string name="files_back_to_all">Torna a Tutti i file</string>
+  <string name="files_create_folder">Crea una cartella</string>
+  <string name="files_scan_document">Scansiona un documento</string>
+  <string name="files_browse_tools">Sfoglia gli strumenti</string>
+  <string name="files_no_match">Nessun file corrisponde a «%1$s».</string>
+
+  <string name="files_filter_all">Tutti</string>
+  <string name="files_filter_recent">Recenti</string>
+  <string name="files_filter_on_phone">Su questo telefono</string>
+  <string name="files_filter_drive_only">Solo su Drive</string>
+  <string name="files_filter_large">5 MB+</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">Nessun file corrispondente</string>
+  <string name="files_sub_empty_folder">Cartella vuota</string>
+  <string name="files_sub_across">%1$s su %2$s · %3$s sul telefono</string>
+  <string name="files_sub_on_phone">%1$s · %2$s sul telefono</string>
+  <plurals name="files_n_files">
+    <item quantity="one">%d file</item>
+    <item quantity="many">%d file</item>
+    <item quantity="other">%d file</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="one">%d cartella</item>
+    <item quantity="many">%d cartelle</item>
+    <item quantity="other">%d cartelle</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="one">%d PDF</item>
+    <item quantity="many">%d PDF</item>
+    <item quantity="other">%d PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="one">%d PDF trovato</item>
+    <item quantity="many">%d PDF trovati</item>
+    <item quantity="other">%d PDF trovati</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="one">%d PDF selezionato</item>
+    <item quantity="many">%d PDF selezionati</item>
+    <item quantity="other">%d PDF selezionati</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="one">%d file selezionato</item>
+    <item quantity="many">%d file selezionati</item>
+    <item quantity="other">%d file selezionati</item>
+  </plurals>
+
+  <string name="files_more">Altro</string>
+  <string name="files_edit_scan">Modifica scansione</string>
+  <string name="files_share">Condividi</string>
+  <string name="files_save_word">Salva come documento Word</string>
+  <string name="files_save_jpeg">Salva come JPEG</string>
+  <string name="files_rename">Rinomina</string>
+  <string name="files_move_to_folder">Sposta in una cartella</string>
+  <string name="files_delete">Elimina</string>
+  <string name="files_cancel">Annulla</string>
+  <string name="files_ok">OK</string>
+  <string name="files_save">Salva</string>
+  <string name="files_create">Crea</string>
+  <string name="files_new_folder_title">Nuova cartella</string>
+  <string name="files_new_folder_msg">Inserisci un nome per questa cartella</string>
+  <string name="files_folder_name">Nome della cartella</string>
+  <string name="files_file_name">Nome del file</string>
+  <string name="files_rename_file_title">Rinomina file</string>
+  <string name="files_rename_folder_title">Rinomina cartella</string>
+  <string name="files_rename_quoted">Rinomina «%1$s»</string>
+  <string name="files_delete_file_q">Eliminare questo file?</string>
+  <string name="files_delete_file_msg">«%1$s» verrà rimosso da questo telefono. Le copie già condivise non sono interessate.</string>
+  <string name="files_delete_folder_q">Eliminare la cartella?</string>
+  <string name="files_folder_and_files">«%1$s» e %2$s al suo interno</string>
+  <string name="files_delete_folder_msg">«%1$s» e %2$s al suo interno verranno eliminati in modo definitivo.</string>
+  <string name="files_delete_folder_msg_empty">«%1$s» e tutti i file al suo interno verranno eliminati in modo definitivo.</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="one">%1$s è presente anche nel tuo Google Drive.</item>
+    <item quantity="many">%1$s sono presenti anche nel tuo Google Drive.</item>
+    <item quantity="other">%1$s sono presenti anche nel tuo Google Drive.</item>
+  </plurals>
+  <string name="files_delete_phone_only">Elimina solo dal telefono</string>
+  <string name="files_delete_phone_and_drive">Elimina da telefono e Drive</string>
+  <string name="files_delete_explain">«Solo telefono» conserva la copia su Drive; puoi scaricarla di nuovo da File → Google Drive. «Telefono e Drive» sposta la copia su Drive nel Cestino di Drive per 30 giorni.</string>
+  <string name="files_move_file">Sposta file</string>
+  <string name="files_move_root">Tutti i file (radice)</string>
+  <string name="files_move_out">Esci da questa cartella</string>
+  <string name="files_no_folders">Non ci sono ancora cartelle. Crea prima una cartella per organizzare i file.</string>
+  <string name="files_new_folder_card">Nuova cartella</string>
+  <string name="files_open_folder">Apri %1$s</string>
+
+  <string name="files_export_failed">Impossibile convertire questo PDF</string>
+  <string name="files_export_failed_hint">Potrebbe essere protetto da password o danneggiato.</string>
+  <string name="files_saving_word">Salvataggio come documento Word…</string>
+  <string name="files_saving_jpeg">Salvataggio come JPEG…</string>
+  <string name="files_saving_hint">Ogni pagina viene convertita su questo telefono.</string>
+  <string name="files_word_saved">Documento Word salvato</string>
+  <string name="files_jpegs_saved">JPEG salvati</string>
+  <string name="files_jpeg_saved">JPEG salvato</string>
+  <string name="files_saved_sub">%1$s · %2$s · in File</string>
+  <string name="files_open">Apri</string>
+  <string name="files_open_word_sub">Nell\'app Word o Documenti</string>
+  <string name="files_open_zip_sub">Uno ZIP con un JPEG per pagina</string>
+  <string name="files_open_jpeg_sub">Nella galleria o nell\'app foto</string>
+  <string name="files_save_device">Salva sul dispositivo</string>
+  <string name="files_save_device_sub">Scegli una cartella, ad esempio Download</string>
+  <string name="files_saved_to">Salvato in %1$s</string>
+  <string name="files_save_drive">Salva su Google Drive</string>
+  <string name="files_save_drive_sub">Cartella PDF Tools · %1$s</string>
+  <string name="files_save_drive_off">Attiva prima la sincronizzazione con Drive nelle impostazioni</string>
+  <string name="files_uploaded_drive">Caricato in PDF Tools nel tuo Drive</string>
+  <string name="files_share_sub">Invia a un\'app o a un contatto</string>
+  <string name="files_something_wrong">Qualcosa non ha funzionato.</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">La sincronizzazione con Google Drive è disattivata</string>
+  <string name="files_drive_off_hint">Attivala per mantenere i tuoi PDF e le cartelle uguali su questo telefono e nel tuo Google Drive.</string>
+  <string name="files_turn_on_settings">Attiva nelle impostazioni</string>
+  <string name="files_cancel_selection">Annulla selezione</string>
+  <string name="files_to_download">%1$s da scaricare</string>
+  <string name="files_to_download_some">%1$s da scaricare · %2$d già presenti</string>
+  <string name="files_already_on_phone">Già su questo telefono</string>
+  <string name="files_download">Scarica</string>
+  <string name="files_downloading">Download…</string>
+  <string name="files_downloading_n">Download di %1$d su %2$d…</string>
+  <string name="files_syncing">Sincronizzazione…</string>
+  <string name="files_sync_now">Sincronizza ora</string>
+  <string name="files_deselect">Deseleziona</string>
+  <string name="files_select_all">Seleziona tutto</string>
+  <string name="files_none_here">Nessun file %1$s qui.</string>
+  <string name="files_drive_no_match">Nessun file su Drive corrisponde a «%1$s».</string>
+  <string name="files_drive_folder_empty">Questa cartella non contiene ancora PDF su Drive.</string>
+  <string name="files_drive_empty">Non ci sono ancora PDF nella tua cartella di Drive.</string>
+  <string name="files_download_all">Scarica tutto</string>
+  <string name="files_renamed_in_drive">Rinominato su Drive e su questo telefono.</string>
+  <string name="files_delete_drive_folder_msg">«%1$s» e %2$s al suo interno vanno nel Cestino di Drive per 30 giorni e vengono eliminati da questo telefono.</string>
+  <string name="files_hint_selecting">Tocca i file per aggiungerli o rimuoverli.</string>
+  <string name="files_hint_hold">Tieni premuto un file per sceglierne più di uno.</string>
+
+  <string name="files_getting_from_drive">Recupero di «%1$s» da Drive…</string>
+  <string name="files_back">Indietro</string>
+  <string name="files_close">Chiudi</string>
+  <string name="files_select_pdfs">Seleziona PDF</string>
+  <string name="files_select_pdf">Seleziona un PDF</string>
+  <string name="files_search_in_app">Cerca nei file dell\'app</string>
+  <string name="files_pick_sub_drive">Google Drive · cartella PDF Tools</string>
+  <string name="files_pick_sub_app">File dell\'app · Documenti salvati</string>
+  <string name="files_this_phone">Questo telefono</string>
+  <string name="files_search_drive_pdfs">Cerca PDF su Drive…</string>
+  <string name="files_search_saved_pdfs">Cerca PDF salvati…</string>
+  <string name="files_browse_storage">Sfoglia la memoria del telefono</string>
+  <string name="files_browse_storage_sub">Download, documenti e altre cartelle</string>
+  <string name="files_in_root">File nella radice</string>
+  <string name="files_all_saved_pdfs">Tutti i PDF salvati</string>
+  <string name="files_deselect_all">Deseleziona tutto</string>
+  <string name="files_no_matching_pdfs">Nessun PDF corrispondente</string>
+  <string name="files_no_saved_pdfs">Nessun PDF salvato trovato</string>
+  <string name="files_pdfs_none_match">Nessun file PDF corrisponde a «%1$s».</string>
+  <string name="files_pdfs_will_appear_folder">I PDF salvati o spostati in questa cartella compariranno qui.</string>
+  <string name="files_pdfs_will_appear_drive">I PDF nella cartella PDF Tools del tuo Google Drive compariranno qui.</string>
+  <string name="files_pdfs_will_appear">I PDF salvati dai tuoi strumenti compariranno qui.</string>
+  <string name="files_none_selected">Nessuno selezionato</string>
+  <string name="files_clear_all">Cancella tutto</string>
+  <string name="files_add_n">Aggiungi (%1$d)</string>
+
+  <string name="files_phone_title">Vedi ogni PDF su questo telefono</string>
+  <string name="files_phone_legacy">Scegli un PDF dai file del telefono e si aprirà qui.</string>
+  <string name="files_phone_allow_hint">Consenti l\'accesso ai tuoi file una volta, e ogni PDF su questo telefono (Download, WhatsApp, Documenti) comparirà qui, con ricerca. Niente lascia il telefono.</string>
+  <string name="files_browse_pdf">Sfoglia un PDF</string>
+  <string name="files_allow_access">Consenti l\'accesso</string>
+  <string name="files_looking">Ricerca di PDF…</string>
+  <string name="files_phone_none">Nessun PDF trovato su questo telefono.</string>
+  <string name="files_phone_no_match">Nessun PDF corrisponde a «%1$s».</string>
+  <string name="files_scanning">Scansione…</string>
+  <string name="files_rescan">Scansiona di nuovo</string>
+  <string name="files_showing_newest">Mostro i %1$d più recenti su %2$d. Cerca per restringere.</string>
+
+  <string name="files_cant_save_there">Impossibile salvare lì. Scegli un\'altra cartella.</string>
+  <string name="files_your_folder">la tua cartella</string>
+
+  <string name="files_err_signin_expired">L\'accesso a Google è scaduto. Disattiva e riattiva la sincronizzazione nelle impostazioni.</string>
+  <string name="files_err_rate_limit">Google Drive sta limitando le richieste in questo momento. La sincronizzazione riproverà più tardi.</string>
+  <string name="files_err_drive">Google Drive ha riscontrato un problema (errore %1$d). La sincronizzazione riproverà più tardi.</string>
+  <string name="files_err_offline">Impossibile raggiungere Google Drive. Controlla la connessione; la sincronizzazione riprova quando apri File o salvi un file.</string>
+  <string name="files_err_sync_off">La sincronizzazione con Google Drive è disattivata.</string>
+  <string name="files_err_bad_folder_name">Questo nome non può essere usato per una cartella.</string>
+  <string name="files_err_folder_exists">Esiste già una cartella chiamata «%1$s».</string>
+  <string name="files_err_folder_gone">Questa cartella non è più su Drive.</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="one">Il PDF %d non è presente su Google Drive, quindi è stato mantenuto su questo telefono. Ripristinalo dal Cestino di Drive oppure eliminalo qui per completare la sincronizzazione.</item>
+    <item quantity="many">I PDF %d non sono presenti su Google Drive, quindi sono stati mantenuti su questo telefono. Ripristinali dal Cestino di Drive oppure eliminali qui per completare la sincronizzazione.</item>
+    <item quantity="other">I PDF %d non sono presenti su Google Drive, quindi sono stati mantenuti su questo telefono. Ripristinali dal Cestino di Drive oppure eliminali qui per completare la sincronizzazione.</item>
+  </plurals>
+
+  <string name="files_signin_failed">Accesso a Google non riuscito.</string>
+  <string name="files_signin_cancelled">L\'accesso a Google è stato annullato.</string>
+  <string name="files_no_account">Non è stato scelto nessun account.</string>
+  <string name="files_needs_consent">L\'accesso a Google Drive per %1$s deve essere autorizzato di nuovo.</string>
+  <string name="files_signin_not_setup">L\'accesso a Google non è configurato per questa build dell\'app. Aggiungi un client OAuth Android con questo nome pacchetto e l\'SHA-1 di firma in Google Cloud.</string>
+</resources>

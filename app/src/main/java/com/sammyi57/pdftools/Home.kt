@@ -49,6 +49,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.Placeholder
@@ -82,8 +84,8 @@ fun Home() {
   var section by rememberSaveable { mutableStateOf(-1) } // -1: every section
 
   Screen {
-    LargeTitle("Tools", "${TOOLS.size} tools. Everything runs on this phone.")
-    SearchField(q, { q = it }, "Merge, split, compress…")
+    LargeTitle(stringResource(R.string.app_home_title), stringResource(R.string.app_home_subtitle, TOOLS.size))
+    SearchField(q, { q = it }, stringResource(R.string.app_home_search))
 
     if (!searching) {
       Stagger(0) { Hero(files) { nav.scan() } }
@@ -92,19 +94,19 @@ fun Home() {
         Modifier.padding(top = 22.dp).horizontalScroll(rememberScrollState()),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
       ) {
-        Chip("All tools", section == -1) { section = -1 }
+        Chip(stringResource(R.string.app_home_all_tools), section == -1) { section = -1 }
         sections.forEach { si -> Chip(SECTIONS[si], section == si) { section = si } }
       }
     }
 
     if (found.isNotEmpty()) {
-      GroupLabel("Files", "All files", { nav.show(Tab.Files) })
+      GroupLabel(stringResource(R.string.app_files_title), stringResource(R.string.app_all_files), { nav.show(Tab.Files) })
       Group {
         found.take(5).forEachIndexed { i, f ->
           ListRow(
             stem(f.name), first = i == 0, lead = { DocGlyph(kindOf(f.name)) }, marquee = true,
             subtitle = "${fmtSize(f.size)} · ${fmtDate(f.modified)}", onClick = { openFile(f.path, f.name) },
-          ) { IconBtn(I.shareVariantOutline, 18.dp, c.sub, "Share") { share(f.path, f.name) } }
+          ) { IconBtn(I.shareVariantOutline, 18.dp, c.sub, stringResource(R.string.app_share)) { share(f.path, f.name) } }
         }
       }
     }
@@ -121,7 +123,7 @@ fun Home() {
     ) {
       // Grows and shrinks smoothly as cards are added or removed, so the sections below glide instead of jumping.
       Column(Modifier.animateContentSize(spring(0.85f, Spring.StiffnessMediumLow))) {
-        GroupLabel("Pinned · ${lastPins[0].size}")
+        GroupLabel(stringResource(R.string.app_home_pinned, lastPins[0].size))
         PinnedCards(lastPins[0]) { nav.tool(it.id) } // the section below owns the flying art
       }
     }
@@ -132,7 +134,7 @@ fun Home() {
       if (items.isEmpty()) return@forEachIndexed
       Stagger(si + 3) {
         Column {
-          GroupLabel("$name · ${items.size}")
+          GroupLabel(stringResource(R.string.app_home_section_count, name, items.size))
           ToolGrid(items) { nav.tool(it.id) }
         }
       }
@@ -141,31 +143,37 @@ fun Home() {
     if (tools.isEmpty() && found.isEmpty()) {
       Empty(
         { Illustration(R.drawable.illo_file_searching, Modifier.fillMaxWidth(0.6f)) },
-        "Nothing matches \"${q.trim()}\"", "No tool or saved file has that name. Try \"merge\", \"split\" or \"compress\".",
+        stringResource(R.string.app_home_empty_title, q.trim()), stringResource(R.string.app_home_empty_message),
       )
     }
   }
 }
 
-private fun greeting(): String = when (Calendar.getInstance().get(Calendar.HOUR_OF_DAY)) {
-  in 5..11 -> "Good morning!"
-  in 12..16 -> "Good afternoon!"
-  else -> "Good evening!"
-}
+@Composable
+private fun greeting(): String = stringResource(
+  when (Calendar.getInstance().get(Calendar.HOUR_OF_DAY)) {
+    in 5..11 -> R.string.app_greeting_morning
+    in 12..16 -> R.string.app_greeting_afternoon
+    else -> R.string.app_greeting_evening
+  },
+)
 
 // The loud card: a warm gradient and one plain sentence about what's on the phone, with little icons in the words.
 @Composable
 private fun Hero(files: List<Saved>, onScan: () -> Unit) {
   val shape = RoundedCornerShape(Radius.hero)
-  val today = files.count { dayLabel(it.modified).startsWith("Today") }
+  val today = files.count { isToday(it.modified) }
   val bytes = files.sumOf { it.size }
   val soft = c.quiet
+  val hello = greeting()
+  val ready = stringResource(R.string.app_hero_ready)
+  val scan = stringResource(R.string.app_hero_scan)
   // Short on purpose: the numbers sit in the stats row below, so the sentence only says hello and points at the camera.
   val sentence = buildAnnotatedString {
-    withStyle(SpanStyle(color = Color.White)) { append(greeting()) }
-    withStyle(SpanStyle(color = soft)) { append(" Ready to ") }
+    withStyle(SpanStyle(color = Color.White)) { append(hello) }
+    withStyle(SpanStyle(color = soft)) { append(ready) }
     appendInlineContent("cam", "[camera]")
-    withStyle(SpanStyle(color = Color.White)) { append(" scan?") }
+    withStyle(SpanStyle(color = Color.White)) { append(scan) }
   }
   // Sized in sp like the words, so it follows the font scale. The glyph's body spans 2..20 of its 24 box: dropping it by
   // 4/24 sits the camera on the baseline, about as tall as a capital.
@@ -182,7 +190,7 @@ private fun Hero(files: List<Saved>, onScan: () -> Unit) {
     },
   )
   Column(
-    Modifier.padding(top = 16.dp).fillMaxWidth().tap(shape = shape, scaleTo = 0.98f, label = "Scan a document", onClick = onScan)
+    Modifier.padding(top = 16.dp).fillMaxWidth().tap(shape = shape, scaleTo = 0.98f, label = stringResource(R.string.app_nav_scan), onClick = onScan)
       .clip(shape).glow(c.hero, 0.9f, 1.05f).padding(22.dp), // Black Cherry with Tangerine rising from the bottom right
   ) {
     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -191,7 +199,7 @@ private fun Hero(files: List<Saved>, onScan: () -> Unit) {
         Row(Modifier.background(Color.White.copy(alpha = 0.16f), CircleShape).padding(horizontal = 10.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
           Icon(I.googleDrive, 14.dp, Color.White)
           Spacer(Modifier.size(5.dp))
-          T(if (Backup.syncing) "Syncing" else "Synced", Type.num, Color.White)
+          T(stringResource(if (Backup.syncing) R.string.app_hero_syncing else R.string.app_hero_synced), Type.num, Color.White)
         }
       }
     }
@@ -199,14 +207,14 @@ private fun Hero(files: List<Saved>, onScan: () -> Unit) {
     Spacer(Modifier.height(26.dp))
     Row(verticalAlignment = Alignment.Bottom) {
       Row(Modifier.weight(1f), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-        Stat("Today", plural(today, "file"))
-        Stat("On phone", fmtSize(bytes).ifEmpty { "0 KB" })
+        Stat(stringResource(R.string.app_hero_stat_today), pluralStringResource(R.plurals.app_files, today, today))
+        Stat(stringResource(R.string.app_hero_stat_on_phone), fmtSize(bytes).ifEmpty { "0 KB" })
       }
       Row(
         Modifier.background(c.quiet, CircleShape).padding(start = 14.dp, end = 10.dp, top = 9.dp, bottom = 9.dp),
         verticalAlignment = Alignment.CenterVertically,
       ) {
-        T("Open camera", Type.label, c.onQuiet)
+        T(stringResource(R.string.app_hero_open_camera), Type.label, c.onQuiet)
         Spacer(Modifier.size(4.dp))
         Icon(I.arrowRight, 16.dp, c.onQuiet)
       }
@@ -255,7 +263,7 @@ private fun ToolCard(t: Tool, modifier: Modifier, onClick: () -> Unit) {
       Spacer(Modifier.weight(1f))
       // Always there, so pinning is found without a hidden long-press: faint outline off, solid accent on.
       Box(Modifier.offset(y = (-8).dp).graphicsLayer { scaleX = pop.value; scaleY = pop.value; rotationZ = (1f - pop.value) * -50f }) {
-        IconBtn(if (pinned) I.pin else I.pinOutline, 18.dp, pinTint, if (pinned) "Unpin ${t.title}" else "Pin ${t.title} to the top") {
+        IconBtn(if (pinned) I.pin else I.pinOutline, 18.dp, pinTint, stringResource(if (pinned) R.string.app_home_unpin else R.string.app_home_pin_top, t.title)) {
           haptics.performHapticFeedback(if (pinned) HapticFeedbackType.ToggleOff else HapticFeedbackType.ToggleOn)
           Pins.toggle(t.id)
         }
@@ -283,12 +291,12 @@ private fun RecentPanel(recent: List<Saved>, onAll: () -> Unit) {
   val dim = ink.copy(alpha = 0.62f)
   Column(Modifier.padding(top = 12.dp).fillMaxWidth().clip(shape).background(c.quiet, shape).grain().padding(start = 16.dp, end = 10.dp, top = 12.dp, bottom = 6.dp)) {
     Row(verticalAlignment = Alignment.CenterVertically) {
-      T("RECENT", Type.caption, dim, Modifier.weight(1f))
-      T("All files", Type.small, dim, Modifier.tap(scaleTo = 0.92f, onClick = onAll).padding(horizontal = 6.dp, vertical = 2.dp))
+      T(stringResource(R.string.app_home_recent), Type.caption, dim, Modifier.weight(1f))
+      T(stringResource(R.string.app_all_files), Type.small, dim, Modifier.tap(scaleTo = 0.92f, onClick = onAll).padding(horizontal = 6.dp, vertical = 2.dp))
     }
     recent.forEach { f ->
       Row(
-        Modifier.fillMaxWidth().tap(scaleTo = 0.98f, label = "Open ${stem(f.name)}") { openFile(f.path, f.name) }.padding(vertical = 6.dp),
+        Modifier.fillMaxWidth().tap(scaleTo = 0.98f, label = stringResource(R.string.app_home_open_named, stem(f.name))) { openFile(f.path, f.name) }.padding(vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
       ) {
         Column(Modifier.weight(1f)) {
@@ -296,7 +304,7 @@ private fun RecentPanel(recent: List<Saved>, onAll: () -> Unit) {
           T("${kindOf(f.name).name.uppercase()} · ${fmtSize(f.size)} · ${fmtDate(f.modified)}", Type.small.copy(fontSize = 11.5.sp, lineHeight = 15.sp), dim, maxLines = 1)
         }
         Spacer(Modifier.size(8.dp))
-        RoundBtn(I.shareVariantOutline, ink, c.quiet, 34.dp, "Share") { share(f.path, f.name) }
+        RoundBtn(I.shareVariantOutline, ink, c.quiet, 34.dp, stringResource(R.string.app_share)) { share(f.path, f.name) }
       }
     }
   }

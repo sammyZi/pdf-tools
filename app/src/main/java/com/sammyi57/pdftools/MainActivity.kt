@@ -27,9 +27,11 @@ var hostActivity: MainActivity? = null
   private set
 
 class MainActivity : ComponentActivity() {
+  override fun attachBaseContext(base: Context) = super.attachBaseContext(AppLanguage.wrap(base))
+
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
-    appContext = applicationContext
+    appContext = AppLanguage.wrap(applicationContext)
     hostActivity = this
     PDFBoxResourceLoader.init(applicationContext) // PdfBox's fonts and glyph lists
     preferFastestRefreshRate()

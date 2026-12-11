@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_share">Chia sẻ</string>
+  <string name="app_back">Quay lại</string>
+  <string name="app_close">Đóng</string>
+  <string name="app_clear">Xóa</string>
+  <string name="app_cancel">Hủy</string>
+  <string name="app_confirm">Xác nhận</string>
+  <string name="app_save">Lưu</string>
+  <string name="app_discard">Bỏ</string>
+  <string name="app_open">Mở</string>
+  <string name="app_today">Hôm nay</string>
+  <string name="app_yesterday">Hôm qua</string>
+  <string name="app_continue">Tiếp tục</string>
+  <string name="app_skip">Bỏ qua</string>
+  <string name="app_all_files">Tất cả tệp</string>
+  <string name="app_files_title">Tệp</string>
+  <plurals name="app_files">
+    <item quantity="other">%d tệp</item>
+  </plurals>
+
+  <string name="app_confirm_type_prompt">Để xác nhận, nhập “%1$s” bên dưới:</string>
+  <string name="app_confirm_type_placeholder">Nhập \"%1$s\"</string>
+  <string name="app_confirm_word">xác nhận</string>
+
+  <string name="app_nav_tools">Công cụ</string>
+  <string name="app_nav_scan">Quét tài liệu</string>
+  <string name="app_nav_files">Tệp</string>
+  <string name="app_nav_settings">Cài đặt</string>
+  <string name="app_star_title">Bạn thích PDF Tools?</string>
+  <string name="app_star_message">Bạn đã tạo 5 tệp PDF bằng ứng dụng này. Ứng dụng miễn phí và mã nguồn mở. Một lượt thích sao trên GitHub sẽ giúp nhiều người tìm thấy ứng dụng.</string>
+  <string name="app_star_action">Thích trên GitHub</string>
+  <string name="app_not_now">Để sau</string>
+  <string name="app_resume_discard_title">Bỏ %1$s?</string>
+  <plurals name="app_resume_discard_message">
+    <item quantity="other">%d tệp bạn đã chọn và các tùy chọn đã đặt sẽ bị xóa. Các tệp gốc của bạn không bị ảnh hưởng.</item>
+  </plurals>
+  <string name="app_resume_continue">Tiếp tục %1$s</string>
+  <plurals name="app_resume_still_open">
+    <item quantity="other">Đang mở · %d tệp</item>
+  </plurals>
+
+  <string name="app_home_title">Công cụ</string>
+  <string name="app_home_subtitle">%1$d công cụ. Mọi thứ đều chạy trên điện thoại này.</string>
+  <string name="app_home_search">Gộp, tách, nén…</string>
+  <string name="app_home_all_tools">Tất cả công cụ</string>
+  <string name="app_home_pinned">Đã ghim · %1$d</string>
+  <string name="app_home_section_count">%1$s · %2$d</string>
+  <string name="app_home_empty_title">Không có gì khớp với \"%1$s\"</string>
+  <string name="app_home_empty_message">Không có công cụ hay tệp đã lưu nào có tên này. Thử \"gộp\", \"tách\" hoặc \"nén\".</string>
+  <string name="app_greeting_morning">Chào buổi sáng!</string>
+  <string name="app_greeting_afternoon">Chào buổi chiều!</string>
+  <string name="app_greeting_evening">Chào buổi tối!</string>
+  <string name="app_hero_ready">" Sẵn sàng "</string>
+  <string name="app_hero_scan">" quét tài liệu?"</string>
+  <string name="app_hero_syncing">Đang đồng bộ</string>
+  <string name="app_hero_synced">Đã đồng bộ</string>
+  <string name="app_hero_stat_today">Hôm nay</string>
+  <string name="app_hero_stat_on_phone">Trên điện thoại</string>
+  <string name="app_hero_open_camera">Mở camera</string>
+  <string name="app_home_recent">GẦN ĐÂY</string>
+  <string name="app_home_open_named">Mở %1$s</string>
+  <string name="app_home_unpin">Bỏ ghim %1$s</string>
+  <string name="app_home_pin_top">Ghim %1$s lên đầu</string>
+
+  <string name="app_settings_title">Cài đặt</string>
+  <string name="app_settings_download">Tải %1$s từ GitHub</string>
+  <string name="app_settings_update_title">Có bản cập nhật · %1$s</string>
+  <string name="app_settings_update_message">Bạn đang dùng %1$s. Chạm để tải phiên bản mới từ GitHub.</string>
+  <string name="app_settings_appearance">Giao diện</string>
+  <string name="app_settings_language">Ngôn ngữ</string>
+  <string name="app_language_phone">Ngôn ngữ điện thoại</string>
+  <string name="app_settings_wallpaper">Màu theo hình nền</string>
+  <string name="app_settings_wallpaper_sub">Lấy màu của ứng dụng từ hình nền thay vì Tangerine và Black Cherry.</string>
+  <string name="app_settings_storage">Bộ nhớ</string>
+  <string name="app_settings_saved_files">Tệp đã lưu</string>
+  <string name="app_settings_space_used">Dung lượng đã dùng</string>
+  <string name="app_settings_delete_all">Xóa tất cả tệp đã lưu</string>
+  <string name="app_settings_deleting">Đang xóa…</string>
+  <string name="app_settings_opening_pdfs">Mở PDF</string>
+  <string name="app_settings_scanning">Quét</string>
+  <string name="app_settings_searchable">Làm cho bản quét có thể tìm kiếm</string>
+  <string name="app_settings_searchable_sub">Đọc văn bản khi bạn lưu một bản quét để có thể tìm kiếm và sao chép. Chạy trên điện thoại này; việc lưu sẽ lâu hơn một chút.</string>
+  <string name="app_settings_drive">Google Drive</string>
+  <string name="app_settings_privacy">Quyền riêng tư</string>
+  <string name="app_settings_processed_here">Xử lý trên điện thoại này</string>
+  <string name="app_settings_processed_here_sub">Mọi công cụ chạy trên thiết bị. PDF của bạn chỉ đồng bộ với Google Drive của chính bạn, và không ai khác có thể xem.</string>
+  <string name="app_settings_stay_here">Tệp ở lại trên điện thoại này</string>
+  <string name="app_settings_stay_here_sub">Mọi công cụ chạy trên thiết bị. PDF chỉ rời khỏi điện thoại nếu bạn bật đồng bộ Google Drive.</string>
+  <string name="app_settings_no_account">Không cần tài khoản, không theo dõi</string>
+  <string name="app_settings_no_account_sub">Không đăng ký, không phân tích, không quảng cáo.</string>
+  <string name="app_settings_offline">Hoạt động ngoại tuyến</string>
+  <string name="app_settings_offline_sub">Mọi công cụ hoạt động ở chế độ máy bay. Đồng bộ sẽ chờ đến khi bạn có mạng.</string>
+  <string name="app_settings_about">Thông tin</string>
+  <string name="app_settings_version">Phiên bản</string>
+  <string name="app_settings_newer_version">Có phiên bản mới hơn trên GitHub</string>
+  <string name="app_settings_latest_version">Phiên bản mới nhất</string>
+  <string name="app_settings_engine">Bộ xử lý PDF</string>
+  <string name="app_settings_terms">Chính sách quyền riêng tư &amp; Điều khoản</string>
+  <string name="app_settings_feedback">Gửi phản hồi</string>
+  <string name="app_settings_feedback_sub">Cho chúng tôi biết cần sửa hoặc thêm gì. Mở một biểu mẫu ngắn.</string>
+  <string name="app_settings_open_source">Mã nguồn mở</string>
+  <string name="app_settings_star">Thích PDF Tools trên GitHub</string>
+  <string name="app_settings_star_sub">Ứng dụng miễn phí và mã nguồn mở. Một lượt thích giúp nhiều người tìm thấy ứng dụng.</string>
+  <string name="app_settings_delete_title">Xóa tất cả tệp đã lưu?</string>
+  <plurals name="app_settings_delete_message">
+    <item quantity="other">%d tệp do PDF Tools tạo sẽ bị xóa. Các PDF bạn chọn làm đầu vào sẽ không bị ảnh hưởng.</item>
+  </plurals>
+  <string name="app_settings_delete_action">Xóa tất cả</string>
+  <plurals name="app_settings_choice_message">
+    <item quantity="other">%d tệp do PDF Tools tạo. Các tệp này cũng có trong Google Drive của bạn.</item>
+  </plurals>
+  <string name="app_settings_delete_phone_only">Chỉ xóa khỏi điện thoại này</string>
+  <string name="app_settings_delete_phone_drive">Xóa khỏi điện thoại và Drive</string>
+  <string name="app_settings_delete_choice_note">Chỉ xóa khỏi điện thoại sẽ giữ mọi thứ trong Drive; tải lại tệp từ Tệp → Google Drive. Xóa khỏi điện thoại và Drive sẽ chuyển các bản trong Drive vào Thùng rác của Drive trong 30 ngày.</string>
+  <string name="app_settings_drive_confirm_title">Xóa khỏi điện thoại và Drive?</string>
+  <plurals name="app_settings_drive_confirm_message">
+    <item quantity="other">%d tệp sẽ bị xóa khỏi điện thoại này. Mọi thứ trong thư mục PDF Tools trong Drive, kể cả thư mục và tệp chỉ có trên Drive, sẽ chuyển vào Thùng rác của Drive trong 30 ngày.</item>
+  </plurals>
+
+  <string name="app_drive_sign_in_failed">Đăng nhập Google không thành công.</string>
+  <string name="app_drive_status_off">Tắt</string>
+  <string name="app_drive_status_syncing">Đang đồng bộ…</string>
+  <string name="app_drive_status_attention">Cần xem xét</string>
+  <string name="app_drive_status_synced">Đã đồng bộ · %1$s</string>
+  <string name="app_drive_status_never">Chưa đồng bộ</string>
+  <string name="app_drive_sync">Đồng bộ PDF với Google Drive</string>
+  <string name="app_drive_signed_in">Đã đăng nhập</string>
+  <string name="app_drive_sync_sub">Giữ PDF và thư mục giống nhau trên điện thoại này và trong Drive của bạn</string>
+  <string name="app_drive_status">Trạng thái</string>
+  <string name="app_drive_sync_now">Đồng bộ ngay</string>
+  <string name="app_drive_change_account">Đổi tài khoản</string>
+  <string name="app_drive_change_account_sub">Đồng bộ với một tài khoản Google khác</string>
+  <string name="app_drive_note">Đồng bộ hai chiều mỗi khi bạn lưu, đổi tên, di chuyển hoặc xóa tệp, và khi bạn mở Tệp. Tệp đã xóa sẽ vào Thùng rác của Drive trong 30 ngày. Chỉ các tệp do PDF Tools tạo mới hiển thị trong ứng dụng từ Drive của bạn.</string>
+  <string name="app_drive_off_title">Tắt đồng bộ Drive?</string>
+  <string name="app_drive_off_message">PDF Tools sẽ đăng xuất khỏi Google Drive. Tệp của bạn vẫn ở trên điện thoại này và trong Drive, nhưng sẽ ngừng đồng bộ.</string>
+  <string name="app_drive_off_action">Tắt</string>
+
+  <string name="app_theme_system">Theo hệ thống</string>
+  <string name="app_theme_light">Sáng</string>
+  <string name="app_theme_dark">Tối</string>
+
+  <string name="app_default_pdf">Ứng dụng PDF mặc định</string>
+  <string name="app_default_pdf_us">Các PDF bạn chạm trong bất kỳ ứng dụng nào sẽ mở ở đây.</string>
+  <string name="app_default_pdf_nobody">Để PDF từ bất kỳ ứng dụng nào mở ở đây: chạm, chọn PDF Tools, rồi chọn Luôn.</string>
+  <string name="app_default_pdf_other">PDF hiện mở trong %1$s. Chạm để chuyển sang PDF Tools.</string>
+  <string name="app_default_pdf_switch_title">Chuyển khỏi %1$s</string>
+  <string name="app_default_pdf_switch_message">Chỉ bạn mới có thể đổi ứng dụng mở PDF. Trong cài đặt của %1$s, chạm Mở theo mặc định, rồi chạm Xóa mặc định. Quay lại và chạm lại Ứng dụng PDF mặc định.</string>
+  <string name="app_default_pdf_open_settings">Mở cài đặt %1$s</string>
+
+  <string name="app_consent_point_local">Mọi công cụ chạy trên điện thoại này</string>
+  <string name="app_consent_point_private">Không tài khoản, không theo dõi, không quảng cáo</string>
+  <string name="app_consent_point_drive">Sao lưu Google Drive là tùy chọn</string>
+  <string name="app_consent_point_offline">Hoạt động không cần kết nối</string>
+  <string name="app_consent_tagline">Tài liệu của bạn không bao giờ rời khỏi điện thoại này.</string>
+  <string name="app_consent_read">Tôi đã đọc</string>
+  <string name="app_consent_agree">Tôi đồng ý với</string>
+  <string name="app_consent_privacy_policy">Chính sách quyền riêng tư</string>
+  <string name="app_consent_terms_conditions">Điều khoản &amp; Điều kiện</string>
+  <string name="app_consent_updated">Cập nhật lần cuối %1$s</string>
+  <string name="app_consent_privacy_text">1. Dữ liệu chúng tôi thu thập\nKhông có gì. PDF Tools không có tài khoản, không phân tích, không quảng cáo và không báo cáo sự cố. Chúng tôi không thu thập, nhận hay lưu trữ tài liệu, tên, địa chỉ email hay bất kỳ mã định danh nào của bạn.\n\n2. Nơi lưu tệp của bạn\nMọi công cụ chạy hoàn toàn trên thiết bị này. Các PDF đã lưu được giữ trong bộ nhớ riêng của ứng dụng, nơi các ứng dụng khác không thể đọc. Chúng không bao giờ được gửi đến chúng tôi, vì không có nơi nào để gửi đến.\n\n3. Sao lưu Google Drive\nTắt trừ khi bạn bật. Khi bật, ứng dụng đăng nhập vào tài khoản Google bạn chọn và sao chép các PDF đã lưu vào Google Drive của chính bạn. Các tệp này truyền trực tiếp từ điện thoại này đến Google. Bạn có thể ngắt kết nối bất cứ lúc nào trong Cài đặt, việc này sẽ thu hồi quyền truy cập tài khoản của ứng dụng. Việc Google xử lý các tệp trong Drive được điều chỉnh bởi chính sách quyền riêng tư của Google.\n\n4. Quyền\nCamera chỉ được dùng khi bạn đang quét tài liệu. Ảnh chỉ được dùng khi bạn chọn một hình ảnh để chuyển thành PDF hoặc để đặt chữ ký. Không quyền nào được dùng ở chế độ nền, và ứng dụng sẽ hỏi lần đầu khi cần từng quyền.\n\n5. Đọc văn bản từ bản quét\nLàm cho PDF quét có thể tìm kiếm sử dụng mô hình nhận dạng văn bản có sẵn trong ứng dụng. Ảnh trang và văn bản đọc từ đó không bao giờ rời khỏi thiết bị, và không cần kết nối.\n\n6. Kiểm tra cập nhật\nKhi ứng dụng mở, ứng dụng hỏi API công khai của GitHub một lần xem có phiên bản mới được phát hành không. Yêu cầu không mang theo tài khoản, tệp hay mã định danh nào; GitHub thấy yêu cầu này như mọi lượt truy cập trang web, theo chính sách quyền riêng tư của GitHub. Khi không có kết nối, việc kiểm tra sẽ bị bỏ qua.\n\n7. Trẻ em\nỨng dụng không hướng đến trẻ em dưới 13 tuổi và không thu thập dữ liệu từ bất kỳ ai ở bất kỳ độ tuổi nào.\n\n8. Thay đổi\nNếu chính sách này thay đổi theo cách quan trọng, ứng dụng sẽ hiển thị lại cho bạn trước khi bạn tiếp tục.\n\n9. Liên hệ\nCâu hỏi về chính sách này: %1$s</string>
+  <string name="app_consent_terms_text">1. Ứng dụng\nPDF Tools được cung cấp miễn phí, theo nguyên trạng, để sử dụng trên thiết bị của bạn.\n\n2. Tệp của bạn do bạn chịu trách nhiệm\nỨng dụng thay đổi các tài liệu bạn chọn, và một số thay đổi không thể hoàn tác: che đen xóa nội dung vĩnh viễn, mật khẩu khóa tệp, cắt xén loại bỏ một phần trang. Hãy giữ bản sao riêng của mọi thứ bạn không thể để mất. Chúng tôi không có bản sao và không thể khôi phục giúp bạn.\n\n3. Sử dụng hợp lý\nKhông dùng ứng dụng để thay đổi tài liệu nhằm lừa dối ai đó, giả mạo chữ ký, hoặc cho bất kỳ mục đích bất hợp pháp nào tại nơi bạn sống. Đặt ảnh chữ ký lên tài liệu không phải là tuyên bố về giá trị pháp lý của tài liệu đó. Việc một PDF có chữ ký có ràng buộc ai đó hay không phụ thuộc vào luật địa phương và các bên liên quan.\n\n4. Không bảo hành\nỨng dụng được cung cấp không kèm bất kỳ bảo hành nào. Nhận diện trang, nhận dạng văn bản và nén về bản chất đều là ước lượng, và mọi công cụ đều có thể chứa lỗi. Hãy kiểm tra kết quả trước khi bạn dựa vào nó.\n\n5. Giới hạn trách nhiệm\nTrong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về dữ liệu bị mất, lợi nhuận bị mất, hay bất kỳ tổn thất gián tiếp hoặc hệ quả nào phát sinh từ việc bạn sử dụng ứng dụng.\n\n6. Dịch vụ bên thứ ba\nSao lưu Google Drive là tùy chọn và tuân theo điều khoản dịch vụ của Google.\n\n7. Thay đổi\nNếu các điều khoản này thay đổi, ứng dụng sẽ yêu cầu bạn chấp nhận lại. Tiếp tục sử dụng nghĩa là bạn chấp nhận phiên bản đang hiển thị.</string>
+
+  <string name="app_onb_get_started">Bắt đầu</string>
+  <string name="app_onb_my_look">Đây là giao diện của tôi</string>
+  <string name="app_onb_line_welcome">Không cần tài khoản. Mọi thứ đều ở lại trên điện thoại này.</string>
+  <string name="app_onb_line_pin">Ghim bao nhiêu tùy thích. Bạn có thể thay đổi bất cứ lúc nào.</string>
+  <string name="app_onb_line_look">Lựa chọn phù hợp có thể thay đổi. Đổi bất cứ lúc nào trong Cài đặt.</string>
+  <string name="app_onb_skip_intro">Bỏ qua phần giới thiệu</string>
+  <string name="app_onb_note_scans">Quét nhiều hơn.\nGiấy ít hơn.</string>
+  <string name="app_onb_note_contract">Đã gửi\nhợp đồng đó.</string>
+  <string name="app_onb_note_merge">đã gộp hết\nthành một.</string>
+  <string name="app_onb_note_compress">tệp nhỏ xíu,\nnhẹ cả người.</string>
+  <string name="app_onb_tagline">Mọi công cụ PDF.\nTất cả trên điện thoại của bạn.\nTất cả miễn phí.</string>
+  <string name="app_onb_pin_title">Ghim những\ncông cụ yêu thích</string>
+  <string name="app_onb_pin_sub">Công cụ đã ghim nằm ở đầu Trang chủ.</string>
+  <string name="app_onb_pin">Ghim %1$s</string>
+  <string name="app_onb_unpin">Bỏ ghim %1$s</string>
+  <string name="app_onb_look_title">Giao diện nào\nphù hợp với bạn?</string>
+  <string name="app_onb_look_light_chip">SÁNG</string>
+  <string name="app_onb_look_light_body">Trang sáng.\nGiấy trắng sạch.\nDễ đọc\nban ngày.</string>
+  <string name="app_onb_look_light_name">Ban ngày</string>
+  <string name="app_onb_look_light_sub">Luôn sáng</string>
+  <string name="app_onb_look_auto_chip">TỰ ĐỘNG</string>
+  <string name="app_onb_look_auto_body">Theo điện thoại của bạn.\nSáng ban ngày,\ntối ban đêm.\nKhông cần thiết lập gì.</string>
+  <string name="app_onb_look_auto_name">Tự động</string>
+  <string name="app_onb_look_auto_sub">Khớp với điện thoại</string>
+  <string name="app_onb_look_dark_chip">TỐI</string>
+  <string name="app_onb_look_dark_body">Ánh sáng dịu xuống.\nÊm mắt\nkhi đọc\nban đêm.</string>
+  <string name="app_onb_look_dark_name">Nửa đêm</string>
+  <string name="app_onb_look_dark_sub">Luôn tối</string>
+</resources>

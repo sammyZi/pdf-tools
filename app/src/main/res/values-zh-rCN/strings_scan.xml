@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_save_changes_title">保存更改？</string>
+  <string name="scan_save_scan_title">保存此扫描件？</string>
+  <string name="scan_edited_after_save">你在保存 PDF 后又编辑了此扫描件。</string>
+  <plurals name="scan_pages_unsaved">
+    <item quantity="other">%d 页，尚未保存为 PDF。</item>
+  </plurals>
+  <string name="scan_update_pdf">更新 PDF</string>
+  <string name="scan_save_pdf">保存 PDF</string>
+  <string name="scan_keep_draft">保留为草稿</string>
+  <string name="scan_discard_changes">放弃更改</string>
+  <string name="scan_discard_scan">放弃扫描件</string>
+  <string name="scan_drafts_note">草稿会保留在“扫描 → 最近的扫描”中，即使关闭应用后也是如此。</string>
+  <string name="scan_continue_title">继续未保存的扫描？</string>
+  <plurals name="scan_pages">
+    <item quantity="other">%d 页</item>
+  </plurals>
+  <string name="scan_name_pages">%1$s · %2$s</string>
+  <string name="scan_continue_editing">继续编辑</string>
+  <string name="scan_start_new">开始新扫描</string>
+  <string name="scan_discard_its_changes">放弃其更改</string>
+  <string name="scan_discard_it">放弃</string>
+  <string name="scan_save_failed_title">无法保存 PDF</string>
+  <string name="scan_ok">确定</string>
+  <string name="scan_error_generic">出错了。</string>
+  <string name="scan_error_no_pages">创建 PDF 至少需要一页。</string>
+  <string name="scan_default_name">扫描 %1$s</string>
+
+  <string name="scan_kind_whiteboard">白板</string>
+  <string name="scan_kind_book">书本</string>
+  <string name="scan_kind_document">文档</string>
+  <string name="scan_kind_id_card">身份证</string>
+  <string name="scan_kind_business_card">名片</string>
+
+  <string name="scan_status_whiteboard">将整个白板置于取景框内</string>
+  <string name="scan_status_capturing">拍摄中…</string>
+  <string name="scan_status_id_back">翻转卡片并拍摄背面</string>
+  <string name="scan_status_id_front">拍摄卡片正面</string>
+  <string name="scan_status_manual">对齐页面，然后点按快门</string>
+  <string name="scan_status_steady_capturing">拍摄中…请保持稳定</string>
+  <string name="scan_status_not_found">未找到文档。请手动拍摄。</string>
+  <string name="scan_status_hold_steady">请保持稳定</string>
+  <string name="scan_status_looking">正在查找文档</string>
+
+  <string name="scan_close">关闭</string>
+  <string name="scan_retake_page">重拍此页</string>
+  <string name="scan_recent_scans">最近的扫描</string>
+  <string name="scan_flash_off">闪光灯关</string>
+  <string name="scan_flash_auto">闪光灯自动</string>
+  <string name="scan_flash_on">闪光灯开</string>
+  <string name="scan_no_front_flash">前置摄像头没有闪光灯</string>
+  <string name="scan_switch_back">切换到后置摄像头</string>
+  <string name="scan_switch_front">切换到前置摄像头</string>
+  <string name="scan_auto_off_action">关闭自动拍摄</string>
+  <string name="scan_auto_on_action">开启自动拍摄</string>
+  <string name="scan_auto">自动</string>
+  <string name="scan_manual">手动</string>
+  <string name="scan_camera_access">请允许访问相机以扫描文档。</string>
+  <string name="scan_open_settings">打开设置</string>
+  <string name="scan_allow_camera">允许使用相机</string>
+  <string name="scan_front_captured">已拍摄正面</string>
+  <string name="scan_capture_back">现在请拍摄背面</string>
+  <string name="scan_retake">重拍</string>
+  <string name="scan_open">打开</string>
+  <string name="scan_share">分享</string>
+  <string name="scan_import_gallery">从相册导入</string>
+  <string name="scan_capture">拍摄</string>
+  <plurals name="scan_review_pages">
+    <item quantity="other">检查 %d 页</item>
+  </plurals>
+
+  <string name="scan_recent_empty">你创建的扫描件会显示在这里，方便之后再次编辑。</string>
+  <string name="scan_state_draft">草稿</string>
+  <string name="scan_state_unsaved">有未保存的更改</string>
+  <string name="scan_state_saved">已保存</string>
+  <string name="scan_recent_row">%1$s · %2$s · %3$s</string>
+  <string name="scan_open_pdf">打开 PDF</string>
+  <string name="scan_delete_scan">删除扫描件</string>
+  <string name="scan_delete_scan_title">删除此扫描件？</string>
+  <string name="scan_delete_scan_msg">照片和编辑内容将被删除。你已保存的 PDF 仍保留在“文件”中。</string>
+  <string name="scan_delete">删除</string>
+
+  <string name="scan_cancel_selection">取消选择</string>
+  <string name="scan_selected">已选择 %d 项</string>
+  <string name="scan_select_all">全选</string>
+  <string name="scan_back">返回</string>
+  <string name="scan_rename">重命名</string>
+  <string name="scan_rename_title">重命名扫描件</string>
+  <string name="scan_add_pages">添加页面</string>
+  <string name="scan_page_size">页面尺寸</string>
+  <string name="scan_apply_all">应用到所有页面</string>
+  <string name="scan_applied_all">已应用到所有页面</string>
+  <string name="scan_done">完成</string>
+  <string name="scan_cancel">取消</string>
+  <string name="scan_reset">重置</string>
+
+  <string name="scan_tool_add">添加</string>
+  <string name="scan_tool_crop">裁剪</string>
+  <string name="scan_tool_rotate">旋转</string>
+  <string name="scan_tool_filters">滤镜</string>
+  <string name="scan_tool_adjust">调整</string>
+  <string name="scan_tool_cleanup">清理</string>
+  <string name="scan_tool_markup">标注</string>
+  <string name="scan_tool_resize">调整大小</string>
+  <string name="scan_tool_reorder">排序</string>
+  <string name="scan_tool_delete">删除</string>
+
+  <string name="scan_reorder_title">调整页面顺序</string>
+  <string name="scan_reorder_hint">按住页面并拖动到新位置。</string>
+  <string name="scan_delete_page_title">删除此页？</string>
+  <plurals name="scan_delete_pages_title">
+    <item quantity="other">删除 %d 页？</item>
+  </plurals>
+  <string name="scan_delete_page_msg">这会将该页从扫描件中移除，且无法撤销。</string>
+  <string name="scan_reset_page_title">重置此页？</string>
+  <plurals name="scan_reset_pages_title">
+    <item quantity="other">重置 %d 页？</item>
+  </plurals>
+  <string name="scan_reset_msg">裁剪将恢复为检测到的边缘，旋转、滤镜、亮度、对比度、清理和标注都会被清除。</string>
+
+  <string name="scan_filter_original">原始颜色</string>
+  <string name="scan_filter_auto">自动颜色</string>
+  <string name="scan_filter_light">浅色文字</string>
+  <string name="scan_filter_gray">灰度</string>
+  <string name="scan_filter_whiteboard">白板</string>
+  <string name="scan_brightness">亮度</string>
+  <string name="scan_contrast">对比度</string>
+
+  <string name="scan_size_fit">原始尺寸</string>
+  <string name="scan_size_a4_portrait">A4 纵向</string>
+  <string name="scan_size_a4_landscape">A4 横向</string>
+  <string name="scan_size_a5_portrait">A5 纵向</string>
+  <string name="scan_size_a5_landscape">A5 横向</string>
+  <string name="scan_size_letter_portrait">Letter 纵向</string>
+  <string name="scan_size_letter_landscape">Letter 横向</string>
+  <string name="scan_size_legal_portrait">Legal 纵向</string>
+  <string name="scan_size_legal_landscape">Legal 横向</string>
+
+  <string name="scan_side_front">正面</string>
+  <string name="scan_side_back">背面</string>
+  <string name="scan_auto_detect">自动检测</string>
+  <string name="scan_no_crop">不裁剪</string>
+
+  <string name="scan_brush">画笔</string>
+  <string name="scan_area">区域</string>
+  <string name="scan_pen">笔</string>
+  <string name="scan_rectangle">矩形</string>
+  <string name="scan_ellipse">椭圆</string>
+  <string name="scan_undo">撤销</string>
+  <string name="scan_clear">清除</string>
+  <string name="scan_pen_size">粗细 %d</string>
+  <string name="scan_paper_color">纸张颜色</string>
+  <string name="scan_swatch_auto">自动</string>
+  <string name="scan_choose_color">选择颜色</string>
+  <string name="scan_pick_color">从页面中取色</string>
+  <string name="scan_hint_sampling">点按页面以使用其颜色。</string>
+  <string name="scan_hint_cleanup">涂抹掉污渍、手指或痕迹。“自动”会使用纸张颜色。</string>
+</resources>

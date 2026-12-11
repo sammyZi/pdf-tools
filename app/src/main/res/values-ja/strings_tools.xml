@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">スキャン</string>
+  <string name="tools_section_combine">結合と分割</string>
+  <string name="tools_section_arrange">ページの整理</string>
+  <string name="tools_section_fill">記入と注釈</string>
+  <string name="tools_section_protect">保護と圧縮</string>
+  <string name="tools_section_automate">自動化</string>
+
+  <string name="tools_scan_title">書類をスキャン</string>
+  <string name="tools_scan_desc">カメラで書類をスキャンし、PDF として書き出します。処理はお使いの端末内で行われます。</string>
+  <string name="tools_scan_cta">PDF を作成</string>
+  <string name="tools_scan_doing">PDF を作成中</string>
+
+  <string name="tools_workflow_title">PDF ワークフロー ビルダー</string>
+  <string name="tools_workflow_desc">PDF を 1 つ以上選び、ツールを順番に組み合わせます。結合、透かし、圧縮、分割などを一度にまとめて実行できます。</string>
+  <string name="tools_workflow_cta">ワークフローを実行</string>
+  <string name="tools_workflow_doing">手順を実行中</string>
+
+  <string name="tools_merge_title">PDF を結合</string>
+  <string name="tools_merge_desc">複数の PDF を 1 つの文書にまとめます。結合する前にファイルの順番を並べ替えられます。</string>
+  <string name="tools_merge_cta">PDF を結合</string>
+  <string name="tools_merge_doing">結合中</string>
+
+  <string name="tools_alternate_title">PDF を交互に混合</string>
+  <string name="tools_alternate_desc">2 つ以上の PDF のページを、各ファイルから 1 ページずつ交互に並べます。</string>
+  <string name="tools_alternate_cta">ページを混合</string>
+  <string name="tools_alternate_doing">ページを交互に並べています</string>
+
+  <string name="tools_compress_title">PDF を圧縮</string>
+  <string name="tools_compress_desc">PDF 内の写真やスキャン画像を縮小し、ファイルサイズを大幅に減らします。文字はくっきりと残ります。</string>
+  <string name="tools_compress_cta">PDF を圧縮</string>
+  <string name="tools_compress_doing">画像を再圧縮中</string>
+
+  <string name="tools_split_title">PDF を分割</string>
+  <string name="tools_split_desc">PDF を 1 ページずつに分けたり、指定した範囲のページを抽出したりします。</string>
+  <string name="tools_split_cta">PDF を分割</string>
+  <string name="tools_split_doing">分割中</string>
+
+  <string name="tools_split_text_title">テキストで PDF を分割</string>
+  <string name="tools_split_text_desc">指定したフレーズを含むページごとに、新しいファイルを開始します。</string>
+  <string name="tools_split_text_cta">テキストで分割</string>
+  <string name="tools_split_text_doing">全ページを読み取り中</string>
+
+  <string name="tools_split_bookmarks_title">しおりで PDF を分割</string>
+  <string name="tools_split_bookmarks_desc">章やしおりの付いたセクションを、それぞれ別の PDF ファイルにします。</string>
+  <string name="tools_split_bookmarks_cta">しおりで分割</string>
+  <string name="tools_split_bookmarks_doing">しおりを読み取り中</string>
+
+  <string name="tools_split_half_title">PDF を半分に分割</string>
+  <string name="tools_split_half_desc">PDF を 2 つのファイルに分けるか、書籍のスキャンの場合は各ページを中央で切ります。</string>
+  <string name="tools_split_half_cta">半分に分割</string>
+  <string name="tools_split_half_doing">ページを切断中</string>
+
+  <string name="tools_split_size_title">サイズで PDF を分割</string>
+  <string name="tools_split_size_desc">大きな PDF を、それぞれ指定したファイルサイズ以下のパートに分割します。</string>
+  <string name="tools_split_size_cta">サイズで分割</string>
+  <string name="tools_split_size_doing">パートのサイズを計算中</string>
+
+  <string name="tools_organize_title">ページを整理</string>
+  <string name="tools_organize_desc">PDF のページを回転、削除、並べ替え、再配置できます。</string>
+  <string name="tools_organize_cta">ページを保存</string>
+  <string name="tools_organize_doing">ページの順序を保存中</string>
+
+  <string name="tools_rotate_title">PDF を回転</string>
+  <string name="tools_rotate_desc">個々のページ、または PDF 全体を 90°、180°、270° 回転します。</string>
+  <string name="tools_rotate_cta">PDF を回転</string>
+  <string name="tools_rotate_doing">回転中</string>
+
+  <string name="tools_flip_title">PDF を反転</string>
+  <string name="tools_flip_desc">PDF の全ページを左右、上下、または両方向に反転します。</string>
+  <string name="tools_flip_cta">PDF を反転</string>
+  <string name="tools_flip_doing">ページを反転中</string>
+
+  <string name="tools_nup_title">1 枚に複数ページ</string>
+  <string name="tools_nup_desc">PDF の 2、4、6、9、16 ページを 1 枚の用紙に配置し、紙を節約します。</string>
+  <string name="tools_nup_cta">用紙に配置</string>
+  <string name="tools_nup_doing">用紙のレイアウト中</string>
+
+  <string name="tools_crop_title">トリミングとサイズ変更</string>
+  <string name="tools_crop_desc">余白を自動で削除するか、角をドラッグして必要な部分だけを残します。標準サイズ（A4、Letter）にすべてのページを合わせることもできます。</string>
+  <string name="tools_crop_cta">適用</string>
+  <string name="tools_crop_doing">ページのサイズを変更中</string>
+
+  <string name="tools_zip_title">PDF を ZIP に</string>
+  <string name="tools_zip_desc">複数の PDF を 1 つの圧縮 ZIP ファイルにまとめます。</string>
+  <string name="tools_zip_cta">ZIP を作成</string>
+  <string name="tools_zip_doing">圧縮中</string>
+
+  <string name="tools_fill_sign_title">記入と署名</string>
+  <string name="tools_fill_sign_desc">フォームに直接入力し、署名の画像をどのページの好きな位置にも配置できます。実際のフォームでもスキャンでも使えます。</string>
+  <string name="tools_fill_sign_cta">適用</string>
+  <string name="tools_fill_sign_doing">ページに書き込み中</string>
+
+  <string name="tools_watermark_title">透かしを追加</string>
+  <string name="tools_watermark_desc">すべてのページに「CONFIDENTIAL」や「DRAFT」のような斜めの文字を入れます。</string>
+  <string name="tools_watermark_cta">透かしを追加</string>
+  <string name="tools_watermark_doing">全ページに透かしを入れています</string>
+
+  <string name="tools_page_numbers_title">ページ番号を追加</string>
+  <string name="tools_page_numbers_desc">すべてのページの下部、左、中央、右のいずれかにページ番号を入れます。</string>
+  <string name="tools_page_numbers_cta">ページ番号を追加</string>
+  <string name="tools_page_numbers_doing">ページ番号を付けています</string>
+
+  <string name="tools_redact_title">PDF を黒塗り</string>
+  <string name="tools_redact_desc">氏名、番号、その他の非公開情報を完全に黒塗りし、コピー、検索、復元ができないようにします。</string>
+  <string name="tools_redact_cta">PDF を黒塗り</string>
+  <string name="tools_redact_doing">黒塗り中</string>
+
+  <string name="tools_ocr_title">スキャン PDF を OCR</string>
+  <string name="tools_ocr_desc">スキャンした PDF の文字を読み取り、ページの上に透明な文字として重ねます。検索、選択、コピーができるようになります。お使いの端末内で実行されます。</string>
+  <string name="tools_ocr_cta">検索可能にする</string>
+  <string name="tools_ocr_doing">全ページを読み取り中</string>
+
+  <string name="tools_unlock_title">パスワードを削除</string>
+  <string name="tools_unlock_desc">パスワードなしで開け、制限のないロックされた PDF のコピーを保存します。</string>
+  <string name="tools_unlock_cta">パスワードを削除</string>
+  <string name="tools_unlock_doing">ロック解除中</string>
+
+  <string name="tools_metadata_title">PDF の詳細を編集</string>
+  <string name="tools_metadata_desc">他のアプリや Drive に表示される、PDF のタイトル、作成者、件名、キーワードを変更します。</string>
+  <string name="tools_metadata_cta">詳細を保存</string>
+  <string name="tools_metadata_doing">詳細を保存中</string>
+
+  <string name="tools_password_title">パスワードを設定</string>
+  <string name="tools_password_desc">開くときにパスワードを求めるように PDF をロックします。</string>
+  <string name="tools_password_cta">パスワードを設定</string>
+  <string name="tools_password_doing">暗号化中</string>
+
+  <string name="tools_step_resize_pages">ページのサイズ変更</string>
+  <string name="tools_opt_compress_by">圧縮方法</string>
+  <string name="tools_opt_level">レベル</string>
+  <string name="tools_opt_fit_size">指定サイズ以下に収める</string>
+  <string name="tools_opt_compression_level">圧縮レベル</string>
+  <string name="tools_opt_light">弱</string>
+  <string name="tools_opt_balanced">標準</string>
+  <string name="tools_opt_strong">強</string>
+  <string name="tools_opt_fit_under_mb">指定サイズ (MB) 以下</string>
+  <string name="tools_opt_watermark_text">透かしの文字</string>
+  <string name="tools_opt_size">サイズ</string>
+  <string name="tools_opt_small">小</string>
+  <string name="tools_opt_medium">中</string>
+  <string name="tools_opt_large">大</string>
+  <string name="tools_opt_opacity">不透明度</string>
+  <string name="tools_opt_position">位置</string>
+  <string name="tools_opt_left">左</string>
+  <string name="tools_opt_center">中央</string>
+  <string name="tools_opt_right">右</string>
+  <string name="tools_opt_format">形式</string>
+  <string name="tools_opt_page_of_n">1 / N ページ</string>
+  <string name="tools_opt_rotate_by">時計回りに回転</string>
+  <string name="tools_opt_mirror">反転</string>
+  <string name="tools_opt_horizontal">左右</string>
+  <string name="tools_opt_vertical">上下</string>
+  <string name="tools_opt_both">両方</string>
+  <string name="tools_opt_pages_per_sheet">1 枚あたりのページ数</string>
+  <string name="tools_opt_mode">モード</string>
+  <string name="tools_opt_crop_pages">ページをトリミング</string>
+  <string name="tools_opt_page_size">ページサイズ</string>
+  <string name="tools_opt_reverse_later">後のファイルを逆順に（両面スキャンの裏面）</string>
+  <string name="tools_opt_split_into">分割方法</string>
+  <string name="tools_opt_every_page">全ページ</string>
+  <string name="tools_opt_custom_ranges">範囲を指定</string>
+  <string name="tools_opt_page_ranges">ページ範囲 — 範囲ごとに 1 ファイル</string>
+  <string name="tools_opt_phrase">次の文字列を含むページから新しいファイルを開始</string>
+  <string name="tools_opt_phrase_hint">例: 請求書番号</string>
+  <string name="tools_opt_how_to_split">分割の方法</string>
+  <string name="tools_opt_two_files">2 つのファイル</string>
+  <string name="tools_opt_left_right">左 | 右</string>
+  <string name="tools_opt_top_bottom">上 / 下</string>
+  <string name="tools_opt_max_part_mb">1 パートの最大サイズ (MB)</string>
+  <string name="tools_opt_pages_blank_all">ページ（空欄で全ページ）</string>
+  <string name="tools_opt_pages_hint">例: 1, 3-5</string>
+  <string name="tools_opt_thin_lines">ページ間の細い線</string>
+  <string name="tools_opt_password">パスワード</string>
+  <string name="tools_opt_password_hint">パスワードを入力</string>
+
+  <string name="tools_section_n">セクション %1$d</string>
+  <string name="tools_front_matter">前付け</string>
+
+  <string name="tools_mark_highlight">ハイライト</string>
+  <string name="tools_mark_underline">下線</string>
+  <string name="tools_mark_strike">取り消し線</string>
+  <string name="tools_mark_stop_drawing">描画を終了</string>
+  <string name="tools_mark_draw">描画</string>
+  <string name="tools_mark_pen_colour">ペンの色</string>
+
+  <string name="tools_err_add_step">手順を 1 つ以上追加してください。</string>
+  <string name="tools_err_step_gone">このワークフローの手順の一部が利用できなくなりました。削除して、もう一度お試しください。</string>
+  <string name="tools_err_open_scanner">「スキャン」ボタンからスキャナーを開いてください。</string>
+  <string name="tools_err_add_text_or_picture">先にページにテキストまたは画像を追加してください。</string>
+  <string name="tools_err_picture_gone">%1$d ページに追加した画像は利用できなくなりました。削除してから、もう一度追加してください。</string>
+  <string name="tools_err_redact_area">黒塗りするために、少なくとも 1 か所をドラッグで指定してください。</string>
+  <string name="tools_err_enter_password">パスワードを入力してください。</string>
+  <string name="tools_err_already_password">この PDF にはすでにパスワードが設定されています。</string>
+  <string name="tools_err_pdf_locked">この PDF はパスワードで保護されています。先にロックを解除してください。</string>
+  <string name="tools_err_pdf_unreadable">この PDF を読み込めませんでした。ファイルが破損している可能性があります。</string>
+  <string name="tools_err_enter_ranges">ページ範囲を入力してください。例: 1-3, 5</string>
+  <string name="tools_err_range_outside">「%1$s」は 1〜%2$d ページの範囲外です</string>
+  <string name="tools_err_enter_fit_size">指定するサイズを MB 単位で入力してください。</string>
+  <string name="tools_err_enter_phrase">分割に使う文字列を入力してください。</string>
+  <string name="tools_err_phrase_not_found">「%1$s」はどのページにも見つかりませんでした。スキャンの場合は、先に「スキャン PDF を OCR」を実行してください。</string>
+  <string name="tools_err_no_bookmarks">この PDF にはしおりがないため、しおりで分割できません。</string>
+  <string name="tools_err_need_two_pages">半分に分割するには 2 ページ以上必要です。</string>
+  <string name="tools_err_enter_size_limit">サイズの上限を MB 単位で入力してください。</string>
+  <string name="tools_err_per_sheet">1 枚あたりのページ数は 2、4、6、9、16 から選んでください。</string>
+  <string name="tools_err_crop_choose">残す範囲を選ぶために、ページの角をドラッグするか「自動トリミング」をタップしてください。</string>
+  <string name="tools_err_crop_small">%1$d ページのトリミング範囲が小さすぎます。</string>
+  <string name="tools_err_enter_watermark">透かしの文字を入力してください。</string>
+  <string name="tools_err_watermark_latin">透かしには、英字、数字、一般的な記号のみ使用できます。</string>
+  <string name="tools_err_keep_one_page">少なくとも 1 ページは残してください。</string>
+  <string name="tools_err_picture_unreadable">%1$d ページの画像を読み込めませんでした。</string>
+  <string name="tools_err_picture_type">%1$d ページの画像は JPEG または PNG ではありません。別の画像を選んでください。</string>
+  <string name="tools_err_read_file">%1$s を読み込めませんでした</string>
+  <string name="tools_err_ocr_has_text">この PDF にはすでにすべてのページにテキストがあります。ビューアーで開き、単語を長押しして選択とコピーができます。</string>
+  <string name="tools_err_ocr_none">ページから文字を読み取れませんでした。白紙、手書き、またはぼやけていたり小さすぎたりする可能性があります。</string>
+</resources>

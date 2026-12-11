@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="screen_options">Seçenekler</string>
+  <string name="screen_back">Geri</string>
+  <string name="screen_save">Kaydet</string>
+  <string name="screen_discard">Vazgeç</string>
+  <string name="screen_cancel">İptal</string>
+  <string name="screen_open">Aç</string>
+  <string name="screen_share">Paylaş</string>
+  <string name="screen_undo">Geri al</string>
+  <string name="screen_remove">Kaldır</string>
+  <string name="screen_password">Parola</string>
+  <string name="screen_err_read">Bu PDF okunamadı.</string>
+  <string name="screen_pw_title">Parola korumalı PDF</string>
+  <string name="screen_pw_wrong">Bu parola açmadı. Tekrar deneyin.</string>
+  <string name="screen_show_password">Parolayı göster</string>
+  <string name="screen_hide_password">Parolayı gizle</string>
+  <string name="screen_go_to_page">Sayfaya git</string>
+  <string name="screen_page_number">Sayfa numarası</string>
+  <string name="screen_go">Git</string>
+  <string name="screen_page_range">1 - %1$d</string>
+  <string name="screen_page_n">Sayfa %1$d</string>
+  <string name="screen_page_of">Sayfa %1$d / %2$d</string>
+
+  <plurals name="screen_pages_count">
+    <item quantity="one">%d sayfa</item>
+    <item quantity="other">%d sayfa</item>
+  </plurals>
+  <plurals name="screen_areas_count">
+    <item quantity="one">%d alan</item>
+    <item quantity="other">%d alan</item>
+  </plurals>
+  <plurals name="screen_marks_count">
+    <item quantity="one">%d işaret</item>
+    <item quantity="other">%d işaret</item>
+  </plurals>
+
+  <string name="screen_editor_organize">Sayfaları düzenle</string>
+  <string name="screen_editor_workflow">Adımlar ekle</string>
+  <string name="screen_editor_redact">Karartılacakları işaretleyin</string>
+  <string name="screen_editor_crop">Kırpın veya boyutlandırın</string>
+  <string name="screen_editor_fillsign">Doldurun ve imzalayın</string>
+  <string name="screen_editor_details">Ayrıntılar</string>
+
+  <string name="screen_detail_title">Başlık</string>
+  <string name="screen_detail_title_hint">Adsız</string>
+  <string name="screen_detail_author">Yazar</string>
+  <string name="screen_detail_author_hint">Adınız</string>
+  <string name="screen_detail_subject">Konu</string>
+  <string name="screen_detail_subject_hint">Konusu nedir</string>
+  <string name="screen_detail_keywords">Anahtar kelimeler</string>
+  <string name="screen_detail_keywords_hint">fatura, 2026, vergi</string>
+  <string name="screen_details_choose">Ayrıntılarını görmek ve değiştirmek için bir PDF seçin.</string>
+  <string name="screen_details_hint">Kaldırmak için bir alanı boş bırakın.</string>
+
+  <string name="screen_tools">Araçlar</string>
+  <string name="screen_unpin">Ana sayfadan kaldır</string>
+  <string name="screen_pin">Ana sayfanın en üstüne sabitle</string>
+  <string name="screen_choose_pdfs">PDF\'leri seçin</string>
+  <string name="screen_choose_pdf">Bir PDF seçin</string>
+  <string name="screen_device_storage">Cihaz depolaması</string>
+  <string name="screen_device_storage_sub">Drive, İndirilenler, Telefon</string>
+  <string name="screen_app_files">Uygulama dosyaları</string>
+  <string name="screen_app_files_sub_drive">Burada veya Drive\'da kaydedildi</string>
+  <string name="screen_app_files_sub">PDF Tools içinde kaydedildi</string>
+  <string name="screen_device">Cihaz</string>
+  <string name="screen_reorder_hint">Sırayı değiştirmek için okları kullanın veya bir dosyayı basılı tutup sürükleyin.</string>
+  <string name="screen_busy">%1$s…</string>
+  <string name="screen_preparing_preview">Önizleme hazırlanıyor…</string>
+  <string name="screen_preview_result">Sonuç önizlemesi</string>
+  <string name="screen_err_too_big">Bu PDF çok büyük; bu telefonda tek seferde işlenemez. Önce bölmeyi deneyin.</string>
+  <string name="screen_err_generic">Bu PDF ile ilgili bir sorun oluştu.</string>
+  <plurals name="screen_files_saved">
+    <item quantity="one">%d dosya kaydedildi</item>
+    <item quantity="other">%d dosya kaydedildi</item>
+  </plurals>
+  <string name="screen_saved">Kaydedildi</string>
+  <string name="screen_open_files">Dosyaları aç</string>
+  <string name="screen_share_zip">Hepsini tek ZIP olarak paylaş</string>
+  <string name="screen_use_another">Başka bir dosya kullan</string>
+  <string name="screen_preview">Önizleme</string>
+  <plurals name="screen_preview_makes">
+    <item quantity="one">Bu işlem %d dosya oluşturur. Açmak için birine dokunun.</item>
+    <item quantity="other">Bu işlem %d dosya oluşturur. Açmak için birine dokunun.</item>
+  </plurals>
+  <string name="screen_save_as">Farklı kaydet</string>
+  <plurals name="screen_save_prefix">
+    <item quantity="one">%d dosyanın her biri bu adla başlar.</item>
+    <item quantity="other">%d dosyanın her biri bu adla başlar.</item>
+  </plurals>
+  <string name="screen_saved_in_files">Dosyalar\'a kaydedildi.</string>
+  <string name="screen_file_name">Dosya adı</string>
+  <string name="screen_move_earlier">Öne taşı</string>
+  <string name="screen_move_later">Sona taşı</string>
+  <string name="screen_pw_unlock_body">Burada kullanmak için “%1$s” için parolayı girin.</string>
+  <string name="screen_skip">Atla</string>
+  <string name="screen_unlock">Kilidi aç</string>
+
+  <string name="screen_organize_empty">Bir PDF seçtiğinizde sayfalarınız burada görünür.</string>
+  <string name="screen_err_read_damaged">Bu PDF okunamadı. Bozuk veya parola korumalı olabilir.</string>
+  <plurals name="screen_keeping">
+    <item quantity="one">%1$d / %2$d sayfa tutuluyor. Sürüklemek için bir sayfayı basılı tutun.</item>
+    <item quantity="other">%1$d / %2$d sayfa tutuluyor. Sürüklemek için bir sayfayı basılı tutun.</item>
+  </plurals>
+  <string name="screen_reset">Sıfırla</string>
+  <string name="screen_keep_page">%1$d. sayfayı tut</string>
+  <string name="screen_rotate_page">%1$d. sayfayı döndür</string>
+  <string name="screen_remove_page">%1$d. sayfayı kaldır, konum %2$d</string>
+
+  <string name="screen_wm_choose">Filigranı ilk sayfada önizlemek için bir PDF seçin.</string>
+  <string name="screen_preview_page1">Önizleme · 1. sayfa</string>
+
+  <string name="screen_step_unavailable">Kullanılamayan adım</string>
+  <string name="screen_remove_step">Adımı kaldır</string>
+  <string name="screen_reorder">Sırala</string>
+  <string name="screen_workflow_hint_steps">Adımlar yukarıdan aşağıya çalışır. Birleştir ve Karıştır tüm dosyaları birleştirir; diğer adımlar her dosyada çalışır. Sırayı değiştirmek için tutamaçları sürükleyin. Bir tane daha ekleyin:</string>
+  <string name="screen_workflow_hint_empty">Çalıştırılacak adımları sırayla seçin. Önce birleştirmek için birden çok PDF seçin.</string>
+
+  <string name="screen_prev_page">Önceki sayfa</string>
+  <string name="screen_next_page">Sonraki sayfa</string>
+
+  <string name="screen_redact_choose">Bir PDF seçin, sonra karartılmasını istediğiniz her şeyin üzerinden sürükleyin.</string>
+  <string name="screen_clear_page">Sayfayı temizle</string>
+  <string name="screen_redact_summary">%2$s üzerindeki %1$s karartılacak. Kaldırmak için bir kutuya dokunun.</string>
+  <string name="screen_redact_drag">Karartılmasını istediğiniz her şeyin üzerinden sürükleyin.</string>
+  <string name="screen_redact_note">İşaretlediğiniz sayfalar görüntüye dönüşür; böylece bir kutunun altındaki hiçbir şey kopyalanamaz, aranamaz veya açığa çıkarılamaz.</string>
+
+  <string name="screen_crop_choose">Bir PDF seçin, sonra sayfanın yalnızca bir kısmını tutmak için köşeleri içeri çekin.</string>
+  <string name="screen_resize_note">Her sayfa, yukarıdaki boyuta şeklini koruyarak sığacak şekilde ölçeklenir. Hiçbir şey kesilmez.</string>
+  <string name="screen_auto_progress">%1$d / %2$d…</string>
+  <string name="screen_cropping">Kırpılıyor…</string>
+  <plurals name="screen_auto_trimmed_all">
+    <item quantity="one">Otomatik kırpma %2$d sayfanın %1$d tanesini kırptı. Ayarlamak için herhangi bir köşeyi sürükleyin.</item>
+    <item quantity="other">Otomatik kırpma %2$d sayfanın %1$d tanesini kırptı. Ayarlamak için herhangi bir köşeyi sürükleyin.</item>
+  </plurals>
+  <string name="screen_trimmed">Kırpıldı. Ayarlamak için herhangi bir köşeyi sürükleyin.</string>
+  <string name="screen_nothing_all">Kırpılacak bir şey yok: her sayfa zaten kenarlarına kadar uzanıyor.</string>
+  <string name="screen_nothing_page">Kırpılacak bir şey yok: bu sayfa zaten kenarlarına kadar uzanıyor.</string>
+  <string name="screen_err_auto_crop">Otomatik kırpma bu PDF\'i okuyamadı.</string>
+  <string name="screen_apply_all">Tümüne uygula</string>
+  <string name="screen_reset_page">Sayfayı sıfırla</string>
+  <string name="screen_auto_crop">Otomatik kırp</string>
+  <string name="screen_auto_crop_all">Tümünü otomatik kırp</string>
+  <plurals name="screen_cropped">
+    <item quantity="one">%d sayfa kırpıldı. Her sayfanın kendi çerçevesi vardır — tam hâlini korumak için bir sayfaya dokunmayın.</item>
+    <item quantity="other">%d sayfa kırpıldı. Her sayfanın kendi çerçevesi vardır — tam hâlini korumak için bir sayfaya dokunmayın.</item>
+  </plurals>
+  <string name="screen_crop_hint">Köşeleri içeri çekin veya kenar boşluklarını kırpmak için Otomatik kırp\'a dokunun. Her sayfanın kendi çerçevesi vardır.</string>
+
+  <string name="screen_fill_choose">Bir PDF seçin, sonra üzerine yazın ve imzanızı ait olduğu yere bırakın.</string>
+  <string name="screen_pen_black">Siyah</string>
+  <string name="screen_pen_blue">Mavi</string>
+  <string name="screen_pen_red">Kırmızı</string>
+  <string name="screen_pen_green">Yeşil</string>
+  <string name="screen_pen_grey">Gri</string>
+  <string name="screen_edit_text">Metni düzenle</string>
+  <string name="screen_smaller">Küçült</string>
+  <string name="screen_bigger">Büyüt</string>
+  <string name="screen_colour">Renk</string>
+  <string name="screen_opacity">Opaklık</string>
+  <string name="screen_rotate">Döndür</string>
+  <string name="screen_turn_left">Sola çevir</string>
+  <string name="screen_turn_right">Sağa çevir</string>
+  <string name="screen_straighten">Doğrult</string>
+  <string name="screen_text">Metin</string>
+  <string name="screen_signature">İmza</string>
+  <string name="screen_picture">Resim</string>
+  <string name="screen_err_picture_format">Bir JPEG veya PNG resmi seçin. HEIC, WebP ve diğer biçimler burada PDF\'e eklenemez.</string>
+  <plurals name="screen_items_added">
+    <item quantity="one">%d öğe eklendi. Taşımak için herhangi bir öğeyi sürükleyin; boyutunu, rengini, saydamlığını veya yönünü değiştirmek için dokunun.</item>
+    <item quantity="other">%d öğe eklendi. Taşımak için herhangi bir öğeyi sürükleyin; boyutunu, rengini, saydamlığını veya yönünü değiştirmek için dokunun.</item>
+  </plurals>
+  <string name="screen_fill_empty">Bir metin satırı veya imzanızın resmini ekleyin, sonra ait olduğu yere sürükleyin.</string>
+  <string name="screen_add_text">Metin ekle</string>
+  <string name="screen_text_placeholder">Sayfaya yazılacak metni yazın</string>
+  <string name="screen_add">Ekle</string>
+  <string name="screen_err_text_latin">Sayfadaki metinde yalnızca Latin harfleri, rakamlar ve yaygın simgeler kullanılabilir.</string>
+  <string name="screen_err_text_dropped">Bazı karakterler PDF sayfasına yazılamadığı için çıkarıldı.</string>
+
+  <string name="screen_sig_title">İmzanız</string>
+  <string name="screen_sig_drawing">Parmağınızla imzalayın. Bir sonraki sefer için bu telefonda kaydedilir.</string>
+  <string name="screen_sig_saved">Bu telefonda kaydedildi.</string>
+  <string name="screen_sign_here">Buraya imzalayın</string>
+  <string name="screen_sig_saved_desc">Kayıtlı imzanız</string>
+  <string name="screen_clear">Temizle</string>
+  <string name="screen_save_use">Kaydet &amp; kullan</string>
+  <string name="screen_draw_new">Yeni çiz</string>
+  <string name="screen_use_it">Kullan</string>
+
+  <string name="screen_err_open">Bu PDF açılamadı. Bozuk olabilir.</string>
+  <string name="screen_err_save_markup">İşaretleme kaydedilemedi: %1$s</string>
+  <string name="screen_unknown_error">bilinmeyen hata</string>
+  <string name="screen_close_markup">İşaretlemeyi kapat</string>
+  <string name="screen_select_or_draw">Metin seçin veya çizin</string>
+  <string name="screen_close_search">Aramayı kapat</string>
+  <string name="screen_search_hint">Bu PDF\'te ara</string>
+  <string name="screen_prev_match">Önceki eşleşme</string>
+  <string name="screen_next_match">Sonraki eşleşme</string>
+  <string name="screen_search">Ara</string>
+  <string name="screen_mark_up">İşaretle</string>
+  <string name="screen_pdf_tools">Bu PDF için araçlar</string>
+  <string name="screen_more">Diğer</string>
+  <string name="screen_page_thumbnails">Sayfa küçük resimleri</string>
+  <string name="screen_discard_markup">İşaretleme atılsın mı?</string>
+  <plurals name="screen_marks_unsaved">
+    <item quantity="one">Kaydetmediğiniz %d işaret kaybolacak.</item>
+    <item quantity="other">Kaydetmediğiniz %d işaret kaybolacak.</item>
+  </plurals>
+  <string name="screen_use_tool">Bu PDF\'te bir araç kullanın</string>
+  <string name="screen_print">Yazdır</string>
+  <string name="screen_open_other_app">Başka bir uygulamada aç</string>
+  <string name="screen_pw_open_body">Açmak için “%1$s” için parolayı girin.</string>
+</resources>

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="files_title">Tệp</string>
+  <string name="files_all_files">Tất cả tệp</string>
+  <string name="files_in_drive">Trong Google Drive</string>
+  <string name="files_sub_drive">Đã đồng bộ với Google Drive</string>
+  <string name="files_sub_phone">Mọi PDF trên điện thoại này</string>
+  <string name="files_place_saved">Đã lưu</string>
+  <string name="files_place_phone">Điện thoại</string>
+  <string name="files_place_drive">Drive</string>
+  <string name="files_search">Tìm tệp…</string>
+  <string name="files_search_phone">Tìm PDF trên điện thoại này…</string>
+  <string name="files_folders">Thư mục</string>
+  <string name="files_folders_n">Thư mục · %1$d</string>
+  <string name="files_outside_folder">Các tệp bạn lưu ngoài thư mục sẽ hiển thị ở đây.</string>
+  <string name="files_folder_empty">Thư mục này trống</string>
+  <string name="files_no_files_yet">Chưa có tệp nào</string>
+  <string name="files_folder_empty_hint">Chuyển tệp vào thư mục này hoặc tạo PDF mới.</string>
+  <string name="files_no_files_hint">PDF bạn gộp, tách, nén hoặc quét sẽ được lưu ở đây để bạn chia sẻ lại sau.</string>
+  <string name="files_back_to_all">Quay lại Tất cả tệp</string>
+  <string name="files_create_folder">Tạo thư mục</string>
+  <string name="files_scan_document">Quét tài liệu</string>
+  <string name="files_browse_tools">Xem công cụ</string>
+  <string name="files_no_match">Không có tệp nào khớp với \"%1$s\".</string>
+
+  <string name="files_filter_all">Tất cả</string>
+  <string name="files_filter_recent">Gần đây</string>
+  <string name="files_filter_on_phone">Trên điện thoại</string>
+  <string name="files_filter_drive_only">Chỉ trên Drive</string>
+  <string name="files_filter_large">Từ 5 MB</string>
+
+  <string name="files_sub_count_size">%1$s · %2$s</string>
+  <string name="files_sub_none_match">Không có tệp khớp</string>
+  <string name="files_sub_empty_folder">Thư mục trống</string>
+  <string name="files_sub_across">%1$s trong %2$s · %3$s trên điện thoại</string>
+  <string name="files_sub_on_phone">%1$s · %2$s trên điện thoại</string>
+  <plurals name="files_n_files">
+    <item quantity="other">%d tệp</item>
+  </plurals>
+  <plurals name="files_n_folders">
+    <item quantity="other">%d thư mục</item>
+  </plurals>
+  <plurals name="files_n_pdfs">
+    <item quantity="other">%d PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_found">
+    <item quantity="other">Tìm thấy %d PDF</item>
+  </plurals>
+  <plurals name="files_n_pdfs_selected">
+    <item quantity="other">Đã chọn %d PDF</item>
+  </plurals>
+  <plurals name="files_n_selected">
+    <item quantity="other">Đã chọn %d tệp</item>
+  </plurals>
+
+  <string name="files_more">Thêm</string>
+  <string name="files_edit_scan">Sửa bản quét</string>
+  <string name="files_share">Chia sẻ</string>
+  <string name="files_save_word">Lưu thành tài liệu Word</string>
+  <string name="files_save_jpeg">Lưu thành JPEG</string>
+  <string name="files_rename">Đổi tên</string>
+  <string name="files_move_to_folder">Chuyển vào thư mục</string>
+  <string name="files_delete">Xóa</string>
+  <string name="files_cancel">Hủy</string>
+  <string name="files_ok">OK</string>
+  <string name="files_save">Lưu</string>
+  <string name="files_create">Tạo</string>
+  <string name="files_new_folder_title">Thư mục mới</string>
+  <string name="files_new_folder_msg">Nhập tên cho thư mục này</string>
+  <string name="files_folder_name">Tên thư mục</string>
+  <string name="files_file_name">Tên tệp</string>
+  <string name="files_rename_file_title">Đổi tên tệp</string>
+  <string name="files_rename_folder_title">Đổi tên thư mục</string>
+  <string name="files_rename_quoted">Đổi tên \"%1$s\"</string>
+  <string name="files_delete_file_q">Xóa tệp này?</string>
+  <string name="files_delete_file_msg">\"%1$s\" sẽ bị xóa khỏi điện thoại này. Các bản bạn đã chia sẻ không bị ảnh hưởng.</string>
+  <string name="files_delete_folder_q">Xóa thư mục?</string>
+  <string name="files_folder_and_files">\"%1$s\" và %2$s bên trong</string>
+  <string name="files_delete_folder_msg">\"%1$s\" và %2$s bên trong sẽ bị xóa vĩnh viễn.</string>
+  <string name="files_delete_folder_msg_empty">\"%1$s\" và mọi tệp bên trong sẽ bị xóa vĩnh viễn.</string>
+  <plurals name="files_also_in_drive">
+    <item quantity="other">%1$s cũng có trong Google Drive của bạn.</item>
+  </plurals>
+  <string name="files_delete_phone_only">Chỉ xóa khỏi điện thoại này</string>
+  <string name="files_delete_phone_and_drive">Xóa khỏi điện thoại và Drive</string>
+  <string name="files_delete_explain">Chỉ xóa khỏi điện thoại sẽ giữ bản trong Drive; bạn có thể tải lại từ Tệp → Google Drive. Xóa khỏi điện thoại và Drive sẽ chuyển bản trong Drive vào Thùng rác của Drive trong 30 ngày.</string>
+  <string name="files_move_file">Chuyển tệp</string>
+  <string name="files_move_root">Tất cả tệp (Gốc)</string>
+  <string name="files_move_out">Chuyển ra khỏi thư mục này</string>
+  <string name="files_no_folders">Chưa có thư mục nào. Hãy tạo thư mục trước để sắp xếp tệp.</string>
+  <string name="files_new_folder_card">Thư mục mới</string>
+  <string name="files_open_folder">Mở %1$s</string>
+
+  <string name="files_export_failed">Không thể chuyển PDF này</string>
+  <string name="files_export_failed_hint">Có thể tệp được bảo vệ bằng mật khẩu hoặc bị hỏng.</string>
+  <string name="files_saving_word">Đang lưu thành tài liệu Word…</string>
+  <string name="files_saving_jpeg">Đang lưu thành JPEG…</string>
+  <string name="files_saving_hint">Mỗi trang được chuyển đổi trên điện thoại này.</string>
+  <string name="files_word_saved">Đã lưu tài liệu Word</string>
+  <string name="files_jpegs_saved">Đã lưu các tệp JPEG</string>
+  <string name="files_jpeg_saved">Đã lưu JPEG</string>
+  <string name="files_saved_sub">%1$s · %2$s · trong Tệp</string>
+  <string name="files_open">Mở</string>
+  <string name="files_open_word_sub">Trong ứng dụng Word hoặc tài liệu</string>
+  <string name="files_open_zip_sub">Một tệp ZIP với một JPEG cho mỗi trang</string>
+  <string name="files_open_jpeg_sub">Trong thư viện ảnh hoặc ứng dụng ảnh</string>
+  <string name="files_save_device">Lưu vào thiết bị</string>
+  <string name="files_save_device_sub">Chọn thư mục, ví dụ Tải xuống</string>
+  <string name="files_saved_to">Đã lưu vào %1$s</string>
+  <string name="files_save_drive">Lưu vào Google Drive</string>
+  <string name="files_save_drive_sub">Thư mục PDF Tools · %1$s</string>
+  <string name="files_save_drive_off">Hãy bật đồng bộ Drive trong Cài đặt trước</string>
+  <string name="files_uploaded_drive">Đã tải lên PDF Tools trong Drive của bạn</string>
+  <string name="files_share_sub">Gửi đến một ứng dụng hoặc liên hệ</string>
+  <string name="files_something_wrong">Đã xảy ra lỗi.</string>
+
+  <string name="files_google_drive">Google Drive</string>
+  <string name="files_drive_off_title">Đồng bộ Google Drive đang tắt</string>
+  <string name="files_drive_off_hint">Bật để giữ PDF và thư mục giống nhau trên điện thoại này và trong Google Drive của bạn.</string>
+  <string name="files_turn_on_settings">Bật trong Cài đặt</string>
+  <string name="files_cancel_selection">Hủy chọn</string>
+  <string name="files_to_download">%1$s để tải xuống</string>
+  <string name="files_to_download_some">%1$s để tải xuống · %2$d đã có sẵn</string>
+  <string name="files_already_on_phone">Đã có trên điện thoại này</string>
+  <string name="files_download">Tải xuống</string>
+  <string name="files_downloading">Đang tải xuống…</string>
+  <string name="files_downloading_n">Đang tải %1$d trên %2$d…</string>
+  <string name="files_syncing">Đang đồng bộ…</string>
+  <string name="files_sync_now">Đồng bộ ngay</string>
+  <string name="files_deselect">Bỏ chọn</string>
+  <string name="files_select_all">Chọn tất cả</string>
+  <string name="files_none_here">Không có tệp %1$s nào ở đây.</string>
+  <string name="files_drive_no_match">Không có tệp Drive nào khớp với \"%1$s\".</string>
+  <string name="files_drive_folder_empty">Thư mục này chưa có PDF nào trong Drive.</string>
+  <string name="files_drive_empty">Thư mục Drive của bạn chưa có PDF nào.</string>
+  <string name="files_download_all">Tải tất cả</string>
+  <string name="files_renamed_in_drive">Đã đổi tên trong Drive và trên điện thoại này.</string>
+  <string name="files_delete_drive_folder_msg">\"%1$s\" và %2$s bên trong sẽ chuyển vào Thùng rác của Drive trong 30 ngày, và bị xóa khỏi điện thoại này.</string>
+  <string name="files_hint_selecting">Chạm vào tệp để thêm hoặc bỏ.</string>
+  <string name="files_hint_hold">Nhấn giữ một tệp để chọn nhiều tệp.</string>
+
+  <string name="files_getting_from_drive">Đang lấy “%1$s” từ Drive…</string>
+  <string name="files_back">Quay lại</string>
+  <string name="files_close">Đóng</string>
+  <string name="files_select_pdfs">Chọn PDF</string>
+  <string name="files_select_pdf">Chọn một PDF</string>
+  <string name="files_search_in_app">Tìm trong tệp của ứng dụng</string>
+  <string name="files_pick_sub_drive">Google Drive · Thư mục PDF Tools</string>
+  <string name="files_pick_sub_app">Tệp ứng dụng · Tài liệu đã lưu</string>
+  <string name="files_this_phone">Điện thoại này</string>
+  <string name="files_search_drive_pdfs">Tìm PDF trong Drive…</string>
+  <string name="files_search_saved_pdfs">Tìm PDF đã lưu…</string>
+  <string name="files_browse_storage">Duyệt bộ nhớ điện thoại</string>
+  <string name="files_browse_storage_sub">Tải xuống, tài liệu và các thư mục khác</string>
+  <string name="files_in_root">Tệp ở thư mục gốc</string>
+  <string name="files_all_saved_pdfs">Tất cả PDF đã lưu</string>
+  <string name="files_deselect_all">Bỏ chọn tất cả</string>
+  <string name="files_no_matching_pdfs">Không có PDF khớp</string>
+  <string name="files_no_saved_pdfs">Không tìm thấy PDF đã lưu</string>
+  <string name="files_pdfs_none_match">Không tìm thấy tệp PDF nào khớp với \"%1$s\".</string>
+  <string name="files_pdfs_will_appear_folder">PDF được lưu hoặc chuyển vào thư mục này sẽ hiển thị ở đây.</string>
+  <string name="files_pdfs_will_appear_drive">PDF trong thư mục PDF Tools của Google Drive sẽ hiển thị ở đây.</string>
+  <string name="files_pdfs_will_appear">PDF được lưu từ các công cụ sẽ hiển thị ở đây.</string>
+  <string name="files_none_selected">Chưa chọn gì</string>
+  <string name="files_clear_all">Xóa tất cả</string>
+  <string name="files_add_n">Thêm (%1$d)</string>
+
+  <string name="files_phone_title">Xem mọi PDF trên điện thoại này</string>
+  <string name="files_phone_legacy">Chọn một PDF từ tệp của điện thoại và nó sẽ mở ngay tại đây.</string>
+  <string name="files_phone_allow_hint">Cho phép truy cập tệp một lần, và mọi PDF trên điện thoại này (Tải xuống, WhatsApp, Tài liệu) sẽ hiển thị ở đây, có thể tìm kiếm. Không có gì rời khỏi điện thoại của bạn.</string>
+  <string name="files_browse_pdf">Duyệt tìm PDF</string>
+  <string name="files_allow_access">Cho phép truy cập</string>
+  <string name="files_looking">Đang tìm PDF…</string>
+  <string name="files_phone_none">Không tìm thấy PDF nào trên điện thoại này.</string>
+  <string name="files_phone_no_match">Không có PDF nào khớp với \"%1$s\".</string>
+  <string name="files_scanning">Đang quét…</string>
+  <string name="files_rescan">Quét lại</string>
+  <string name="files_showing_newest">Đang hiển thị %1$d mới nhất trong số %2$d. Tìm kiếm để thu hẹp.</string>
+
+  <string name="files_cant_save_there">Không thể lưu ở đó. Hãy chọn thư mục khác.</string>
+  <string name="files_your_folder">thư mục của bạn</string>
+
+  <string name="files_err_signin_expired">Phiên đăng nhập Google đã hết hạn. Hãy tắt rồi bật lại đồng bộ trong Cài đặt.</string>
+  <string name="files_err_rate_limit">Google Drive đang giới hạn yêu cầu. Đồng bộ sẽ thử lại sau.</string>
+  <string name="files_err_drive">Google Drive gặp sự cố (lỗi %1$d). Đồng bộ sẽ thử lại sau.</string>
+  <string name="files_err_offline">Không thể kết nối Google Drive. Kiểm tra kết nối; đồng bộ sẽ thử lại khi bạn mở Tệp hoặc lưu một tệp.</string>
+  <string name="files_err_sync_off">Đồng bộ Google Drive đang tắt.</string>
+  <string name="files_err_bad_folder_name">Tên này không thể dùng cho thư mục.</string>
+  <string name="files_err_folder_exists">Đã có thư mục tên \"%1$s\".</string>
+  <string name="files_err_folder_gone">Thư mục này không còn trong Drive.</string>
+  <plurals name="files_err_missing_in_drive">
+    <item quantity="other">%d PDF không có trong Google Drive nên được giữ lại trên điện thoại này. Khôi phục từ Thùng rác của Drive, hoặc xóa tại đây để hoàn tất đồng bộ.</item>
+  </plurals>
+
+  <string name="files_signin_failed">Đăng nhập Google không thành công.</string>
+  <string name="files_signin_cancelled">Đã hủy đăng nhập Google.</string>
+  <string name="files_no_account">Chưa chọn tài khoản nào.</string>
+  <string name="files_needs_consent">Cần cho phép lại quyền truy cập Google Drive cho %1$s.</string>
+  <string name="files_signin_not_setup">Đăng nhập Google chưa được thiết lập cho bản build này. Hãy thêm một OAuth client Android trong Google Cloud với tên gói và SHA-1 chữ ký này.</string>
+</resources>

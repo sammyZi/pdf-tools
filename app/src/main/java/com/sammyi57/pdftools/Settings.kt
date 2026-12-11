@@ -1,5 +1,16 @@
 package com.sammyi57.pdftools
 
+import android.app.LocaleManager
+import android.content.Context
+import android.content.res.Configuration
+import android.content.res.Resources
+import android.os.Build
+import android.os.LocaleList
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import java.io.File
+import java.util.Locale
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.tween
@@ -24,6 +35,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Dispatchers
@@ -43,6 +56,7 @@ fun SettingsTab() {
   var driveConfirm by remember { mutableStateOf(false) }
   var wiping by remember { mutableStateOf(false) }
   var terms by remember { mutableStateOf(false) }
+  var language by remember { mutableStateOf(false) }
   val scope = rememberCoroutineScope()
   // Drive goes first: if it fails, the phone keeps its files and the error shows under Google Drive.
   val wipeBoth = {
@@ -61,114 +75,136 @@ fun SettingsTab() {
   val version = remember { runCatching { appContext.packageManager.getPackageInfo(appContext.packageName, 0).versionName }.getOrNull() ?: "" }
 
   Screen {
-    LargeTitle("Settings")
+    LargeTitle(stringResource(R.string.app_settings_title))
 
     Updates.latest?.let { (tag, url) ->
       // A newer release on GitHub: a tonal card at the top, the same place the tab's dot points to.
       val shape = RoundedCornerShape(Radius.group)
       Row(
-        Modifier.padding(bottom = 6.dp).fillMaxWidth().tap(shape = shape, scaleTo = 0.98f, label = "Download $tag from GitHub") { openUrl(url) }
+        Modifier.padding(bottom = 6.dp).fillMaxWidth().tap(shape = shape, scaleTo = 0.98f, label = stringResource(R.string.app_settings_download, tag)) { openUrl(url) }
           .background(c.accentSoft, shape).padding(16.dp),
         verticalAlignment = Alignment.CenterVertically,
       ) {
         Icon(I.downloadOutline, 24.dp, c.accentInk)
         Column(Modifier.weight(1f).padding(horizontal = 14.dp)) {
-          T("Update available · $tag", Type.bold, c.accentInk)
-          T("You have $version. Tap to get the new version from GitHub.", Type.small, c.accentInk.copy(alpha = 0.8f))
+          T(stringResource(R.string.app_settings_update_title, tag), Type.bold, c.accentInk)
+          T(stringResource(R.string.app_settings_update_message, version), Type.small, c.accentInk.copy(alpha = 0.8f))
         }
         Icon(I.openInNew, 18.dp, c.accentInk)
       }
     }
 
-    GroupLabel("Appearance", first = true)
+    GroupLabel(stringResource(R.string.app_settings_appearance), first = true)
     ThemePicker()
     if (ThemeState.wallpaperSupported) Group(Modifier.padding(top = 14.dp)) {
       ListRow(
-        "Wallpaper colours", first = true, lead = { Lead(I.paletteOutline) },
-        subtitle = "Take the app's colours from your wallpaper instead of Tangerine and Black Cherry.",
+        stringResource(R.string.app_settings_wallpaper), first = true, lead = { Lead(I.paletteOutline) },
+        subtitle = stringResource(R.string.app_settings_wallpaper_sub),
         onClick = { ThemeState.useWallpaper(!ThemeState.wallpaper) },
       ) { Toggle(ThemeState.wallpaper) { ThemeState.useWallpaper(it) } }
     }
 
-    GroupLabel("Storage")
-    Group {
-      ListRow("Saved files", first = true, lead = { Lead(I.folderOutline) }, value = files.size.toString())
-      ListRow("Space used", lead = { Lead(I.harddisk) }, value = fmtSize(files.sumOf { it.size }))
+    Group(Modifier.padding(top = 14.dp)) {
+      val tag = remember { AppLanguage.current() }
       ListRow(
-        "Delete all saved files", lead = { Lead(I.trashCanOutline, true) }, danger = true, value = if (wiping) "Deleting…" else null,
+        stringResource(R.string.app_settings_language), first = true, lead = { Lead(I.translate) },
+        value = if (tag.isEmpty()) stringResource(R.string.app_language_phone) else AppLanguage.name(tag),
+        chevron = true, onClick = { language = true },
+      )
+    }
+
+    GroupLabel(stringResource(R.string.app_settings_storage))
+    Group {
+      ListRow(stringResource(R.string.app_settings_saved_files), first = true, lead = { Lead(I.folderOutline) }, value = files.size.toString())
+      ListRow(stringResource(R.string.app_settings_space_used), lead = { Lead(I.harddisk) }, value = fmtSize(files.sumOf { it.size }))
+      ListRow(
+        stringResource(R.string.app_settings_delete_all), lead = { Lead(I.trashCanOutline, true) }, danger = true, value = if (wiping) stringResource(R.string.app_settings_deleting) else null,
         onClick = if (files.isEmpty() || wiping) null else ({ if (Backup.hasDriveCopies(files.map { it.path })) clearChoice = true else clearConfirm = true }),
       )
     }
 
     if (Viewer.supported) {
-      GroupLabel("Opening PDFs")
+      GroupLabel(stringResource(R.string.app_settings_opening_pdfs))
       Group { DefaultPdfRow() }
     }
 
-    GroupLabel("Scanning")
+    GroupLabel(stringResource(R.string.app_settings_scanning))
     Group {
       ListRow(
-        "Make scans searchable", first = true, lead = { Lead(I.textRecognition) },
-        subtitle = "Reads the text when you save a scan, so you can search and copy it. Runs on this phone; saving takes a little longer.",
+        stringResource(R.string.app_settings_searchable), first = true, lead = { Lead(I.textRecognition) },
+        subtitle = stringResource(R.string.app_settings_searchable_sub),
         onClick = { ScanPrefs.save(!ScanPrefs.searchable) },
       ) { Toggle(ScanPrefs.searchable) { ScanPrefs.save(it) } }
     }
 
-    GroupLabel("Google Drive")
+    GroupLabel(stringResource(R.string.app_settings_drive))
     DriveBackup()
 
-    GroupLabel("Privacy")
+    GroupLabel(stringResource(R.string.app_settings_privacy))
     Group {
       if (Backup.state.enabled) {
-        ListRow("Processed on this phone", first = true, lead = { Lead(I.cellphoneLock) }, subtitle = "Every tool runs on the device. Your PDFs sync only with your own Google Drive, and nobody else sees them.")
+        ListRow(stringResource(R.string.app_settings_processed_here), first = true, lead = { Lead(I.cellphoneLock) }, subtitle = stringResource(R.string.app_settings_processed_here_sub))
       } else {
-        ListRow("Files stay on this phone", first = true, lead = { Lead(I.cellphoneLock) }, subtitle = "Every tool runs on the device. PDFs leave it only if you turn on Google Drive sync.")
+        ListRow(stringResource(R.string.app_settings_stay_here), first = true, lead = { Lead(I.cellphoneLock) }, subtitle = stringResource(R.string.app_settings_stay_here_sub))
       }
-      ListRow("No account needed, no tracking", lead = { Lead(I.accountOffOutline) }, subtitle = "No sign-up, no analytics, no ads.")
-      ListRow("Works offline", lead = { Lead(I.airplane) }, subtitle = "Every tool works in airplane mode. Syncing waits until you're online.")
+      ListRow(stringResource(R.string.app_settings_no_account), lead = { Lead(I.accountOffOutline) }, subtitle = stringResource(R.string.app_settings_no_account_sub))
+      ListRow(stringResource(R.string.app_settings_offline), lead = { Lead(I.airplane) }, subtitle = stringResource(R.string.app_settings_offline_sub))
     }
 
-    GroupLabel("About")
+    GroupLabel(stringResource(R.string.app_settings_about))
     Group {
       ListRow(
-        "Version", first = true, lead = { Lead(I.informationOutline) }, value = version,
-        subtitle = if (Updates.latest != null) "A newer version is on GitHub" else if (Updates.checked) "Latest version" else null,
+        stringResource(R.string.app_settings_version), first = true, lead = { Lead(I.informationOutline) }, value = version,
+        subtitle = if (Updates.latest != null) stringResource(R.string.app_settings_newer_version) else if (Updates.checked) stringResource(R.string.app_settings_latest_version) else null,
         onClick = { openUrl("${Star.REPO}/releases") },
       )
-      ListRow("PDF engine", lead = { Lead(I.codeTags) }, value = "PdfBox")
-      ListRow("Privacy Policy & Terms", lead = { Lead(I.shieldCheckOutline) }, chevron = true, onClick = { terms = true })
+      ListRow(stringResource(R.string.app_settings_engine), lead = { Lead(I.codeTags) }, value = "PdfBox")
+      ListRow(stringResource(R.string.app_settings_terms), lead = { Lead(I.shieldCheckOutline) }, chevron = true, onClick = { terms = true })
       ListRow(
-        "Send feedback", lead = { Lead(I.messageTextOutline) }, subtitle = "Tell us what to fix or add. Opens a short form.",
+        stringResource(R.string.app_settings_feedback), lead = { Lead(I.messageTextOutline) }, subtitle = stringResource(R.string.app_settings_feedback_sub),
         onClick = { openUrl(FEEDBACK_FORM) },
       ) { Icon(I.openInNew, 18.dp, c.faint) }
     }
 
-    GroupLabel("Open source")
+    GroupLabel(stringResource(R.string.app_settings_open_source))
     Group {
       ListRow("GitHub", first = true, lead = { Lead(I.github) }, subtitle = "github.com/${Star.ACCOUNT}", onClick = { openUrl("https://github.com/${Star.ACCOUNT}") }) {
         Icon(I.openInNew, 18.dp, c.faint)
       }
       ListRow(
-        "Star PDF Tools on GitHub", lead = { Lead(I.starOutline) }, subtitle = "It's free and open source. A star helps other people find it.",
+        stringResource(R.string.app_settings_star), lead = { Lead(I.starOutline) }, subtitle = stringResource(R.string.app_settings_star_sub),
         onClick = { openUrl(Star.REPO) },
       ) { Icon(I.openInNew, 18.dp, c.faint) }
     }
   }
 
   if (terms) FullSheet({ terms = false }) { Consent(onClose = { terms = false }) }
+  if (language) {
+    val now = remember { AppLanguage.current() }
+    AppDialog({ language = false }, stringResource(R.string.app_settings_language)) {
+      Column(Modifier.padding(top = 12.dp).heightIn(max = 440.dp).verticalScroll(rememberScrollState())) {
+        (listOf("") + AppLanguage.tags).forEachIndexed { i, tag ->
+          ListRow(
+            if (tag.isEmpty()) stringResource(R.string.app_language_phone) else AppLanguage.name(tag), first = i == 0,
+            onClick = { language = false; AppLanguage.set(tag) },
+          ) { if (AppLanguage.same(tag, now)) Icon(I.check, 20.dp, c.accent, Modifier.padding(end = 12.dp)) }
+        }
+      }
+    }
+  }
   if (clearConfirm) {
     ConfirmDialog(
-      "Delete all saved files?", "${plural(files.size, "file")} made in PDF Tools will be removed. The PDFs you picked as input are not touched.",
-      "Delete all", danger = true, requireTyping = "confirm", onDismiss = { clearConfirm = false },
+      stringResource(R.string.app_settings_delete_title), pluralStringResource(R.plurals.app_settings_delete_message, files.size, files.size),
+      stringResource(R.string.app_settings_delete_action), danger = true, requireTyping = stringResource(R.string.app_confirm_word), onDismiss = { clearConfirm = false },
     ) { clearFiles() }
   }
   if (clearChoice) {
-    AppDialog({ clearChoice = false }, "Delete all saved files?", "${plural(files.size, "file")} made in PDF Tools. They're also in your Google Drive.") {
+    AppDialog({ clearChoice = false }, stringResource(R.string.app_settings_delete_title), pluralStringResource(R.plurals.app_settings_choice_message, files.size, files.size)) {
       Column(Modifier.padding(top = 18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Btn("Delete from this phone only", Modifier.fillMaxWidth(), I.cellphoneRemove, BtnKind.Secondary) { clearAll(true) }
-        Btn("Delete from phone and Drive", Modifier.fillMaxWidth(), I.deleteOutline, BtnKind.Danger) { clearChoice = false; driveConfirm = true }
+        Btn(stringResource(R.string.app_settings_delete_phone_only), Modifier.fillMaxWidth(), I.cellphoneRemove, BtnKind.Secondary) { clearAll(true) }
+        Btn(stringResource(R.string.app_settings_delete_phone_drive), Modifier.fillMaxWidth(), I.deleteOutline, BtnKind.Danger) { clearChoice = false; driveConfirm = true }
         T(
-          "Phone only keeps everything in Drive; download files again from Files → Google Drive. Phone and Drive moves the Drive copies to Drive's Trash for 30 days.",
+          stringResource(R.string.app_settings_delete_choice_note),
           Type.small, c.sub, align = TextAlign.Center,
         )
       }
@@ -176,8 +212,8 @@ fun SettingsTab() {
   }
   if (driveConfirm) {
     ConfirmDialog(
-      "Delete from phone and Drive?", "${plural(files.size, "file")} will be removed from this phone. Everything in the PDF Tools folder in your Drive, folders and Drive-only files included, goes to Drive's Trash for 30 days.",
-      "Delete all", danger = true, requireTyping = "confirm", onDismiss = { driveConfirm = false },
+      stringResource(R.string.app_settings_drive_confirm_title), pluralStringResource(R.plurals.app_settings_drive_confirm_message, files.size, files.size),
+      stringResource(R.string.app_settings_delete_action), danger = true, requireTyping = stringResource(R.string.app_confirm_word), onDismiss = { driveConfirm = false },
     ) { wipeBoth() }
   }
 }
@@ -200,29 +236,29 @@ private fun DriveBackup() {
     scope.launch {
       busy = true
       error = ""
-      try { Backup.connect() } catch (e: Exception) { error = e.message ?: "Google sign-in failed." }
+      try { Backup.connect() } catch (e: Exception) { error = e.message ?: str(R.string.app_drive_sign_in_failed) }
       busy = false
     }
     Unit
   }
   val status = when {
-    !state.enabled -> "Off"
-    syncing -> "Syncing…"
-    state.error != null -> "Needs attention"
-    state.lastSync != null -> "Synced · ${fmtDate(state.lastSync)}"
-    else -> "Not synced yet"
+    !state.enabled -> stringResource(R.string.app_drive_status_off)
+    syncing -> stringResource(R.string.app_drive_status_syncing)
+    state.error != null -> stringResource(R.string.app_drive_status_attention)
+    state.lastSync != null -> stringResource(R.string.app_drive_status_synced, fmtDate(state.lastSync))
+    else -> stringResource(R.string.app_drive_status_never)
   }
   Group {
     ListRow(
-      "Sync PDFs with Google Drive", first = true, lead = { Lead(I.googleDrive) },
-      subtitle = if (state.enabled) state.email ?: "Signed in" else "Keeps your PDFs and folders the same on this phone and in your Drive",
+      stringResource(R.string.app_drive_sync), first = true, lead = { Lead(I.googleDrive) },
+      subtitle = if (state.enabled) state.email ?: stringResource(R.string.app_drive_signed_in) else stringResource(R.string.app_drive_sync_sub),
     ) {
       if (busy) Spinner(c.accent) else Toggle(state.enabled) { on -> if (on) connect() else confirmOff = true }
     }
     if (state.enabled) {
-      ListRow("Status", lead = { Lead(I.cloudSyncOutline) }, value = status)
-      ListRow("Sync now", lead = { Lead(I.sync) }, onClick = if (syncing) null else ({ Backup.syncNow(); Unit }))
-      ListRow("Change account", lead = { Lead(I.accountSwitchOutline) }, subtitle = "Sync with a different Google account", onClick = if (busy) null else connect)
+      ListRow(stringResource(R.string.app_drive_status), lead = { Lead(I.cloudSyncOutline) }, value = status)
+      ListRow(stringResource(R.string.app_drive_sync_now), lead = { Lead(I.sync) }, onClick = if (syncing) null else ({ Backup.syncNow(); Unit }))
+      ListRow(stringResource(R.string.app_drive_change_account), lead = { Lead(I.accountSwitchOutline) }, subtitle = stringResource(R.string.app_drive_change_account_sub), onClick = if (busy) null else connect)
     }
   }
   // The last run's problem is hidden while a new run is trying again.
@@ -230,14 +266,14 @@ private fun DriveBackup() {
   if (problem.isNotEmpty()) T(problem, Type.small, c.accent, Modifier.padding(top = 8.dp))
   if (state.enabled) {
     T(
-      "Syncs both ways whenever you save, rename, move or delete a file, and when you open Files. Deleted files go to Drive's Trash for 30 days. Only files made by PDF Tools are visible to the app in your Drive.",
+      stringResource(R.string.app_drive_note),
       Type.small, c.sub, Modifier.padding(top = 8.dp),
     )
   }
   if (confirmOff) {
     ConfirmDialog(
-      "Turn off Drive sync?", "PDF Tools signs out of Google Drive. Your files stay on this phone and in your Drive, but stop syncing.",
-      "Turn off", onDismiss = { confirmOff = false },
+      stringResource(R.string.app_drive_off_title), stringResource(R.string.app_drive_off_message),
+      stringResource(R.string.app_drive_off_action), onDismiss = { confirmOff = false },
     ) { scope.launch { busy = true; Backup.disable(); busy = false } }
   }
 }
@@ -245,7 +281,11 @@ private fun DriveBackup() {
 @Composable
 private fun ThemePicker() {
   Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-    listOf(ThemePref.System to "System", ThemePref.Light to "Light", ThemePref.Dark to "Dark").forEach { (p, label) ->
+    listOf(
+      ThemePref.System to stringResource(R.string.app_theme_system),
+      ThemePref.Light to stringResource(R.string.app_theme_light),
+      ThemePref.Dark to stringResource(R.string.app_theme_dark),
+    ).forEach { (p, label) ->
       val on = ThemeState.pref == p
       val border by animateColorAsState(if (on) c.accent else c.lineStrong, tween(220), label = "theme")
       val width by animateDpAsState(if (on) 2.5.dp else 1.dp, tween(220), label = "themeW")
@@ -270,6 +310,45 @@ private fun Mini(p: Palette, modifier: Modifier) {
     Box(Modifier.height(6.dp).fillMaxWidth(0.65f).background(p.ink, RoundedCornerShape(3.dp)))
     Box(Modifier.weight(1f).fillMaxWidth().background(androidx.compose.ui.graphics.Brush.verticalGradient(p.hero), RoundedCornerShape(5.dp)))
     Box(Modifier.height(7.dp).fillMaxWidth(0.8f).align(Alignment.CenterHorizontally).background(p.panel, RoundedCornerShape(4.dp)))
+  }
+}
+
+/**
+ * The app's language: the phone's unless one is picked in Settings. Android 13+ keeps the choice itself (it's the same
+ * setting as the system's App languages page); older phones keep it in a file and apply it to every context we make.
+ */
+object AppLanguage {
+  // Every values-* folder with strings; "id" is Indonesian (values-in).
+  val tags = listOf("en", "ar", "bn", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "pt-BR", "ru", "tr", "ur", "vi", "zh-CN")
+  private fun file(ctx: Context) = File(ctx.filesDir, "language.txt")
+
+  /** "" means the phone's language. */
+  fun current(): String =
+    if (Build.VERSION.SDK_INT >= 33) appContext.getSystemService(LocaleManager::class.java).applicationLocales.toLanguageTags()
+    else runCatching { file(appContext).readText().trim() }.getOrDefault("")
+
+  fun set(tag: String) {
+    if (Build.VERSION.SDK_INT >= 33) {
+      appContext.getSystemService(LocaleManager::class.java).applicationLocales = LocaleList.forLanguageTags(tag) // the system recreates the screen
+    } else {
+      runCatching { file(appContext).writeText(tag) }
+      hostActivity?.recreate()
+    }
+  }
+
+  /** Each language in its own words: "Deutsch", "Português (Brasil)". */
+  fun name(tag: String): String = Locale.forLanguageTag(tag).let { it.getDisplayName(it).replaceFirstChar { ch -> ch.titlecase(it) } }
+
+  // Locale objects, not strings: "in" and "id" are both Indonesian.
+  fun same(a: String, b: String) = if (a.isEmpty() || b.isEmpty()) a == b else Locale.forLanguageTag(a) == Locale.forLanguageTag(b)
+
+  /** Before Android 13: the saved language over the phone's. */
+  fun wrap(base: Context): Context {
+    if (Build.VERSION.SDK_INT >= 33) return base
+    val tag = runCatching { file(base).readText().trim() }.getOrDefault("")
+    val locale = if (tag.isEmpty()) Resources.getSystem().configuration.locales[0] else Locale.forLanguageTag(tag)
+    Locale.setDefault(locale) // dates and numbers follow too
+    return if (tag.isEmpty()) base else base.createConfigurationContext(Configuration(base.resources.configuration).apply { setLocale(locale) })
   }
 }
 

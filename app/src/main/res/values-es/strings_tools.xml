@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tools_section_capture">Capturar</string>
+  <string name="tools_section_combine">Unir y dividir</string>
+  <string name="tools_section_arrange">Ordenar páginas</string>
+  <string name="tools_section_fill">Rellenar y anotar</string>
+  <string name="tools_section_protect">Proteger y reducir</string>
+  <string name="tools_section_automate">Automatizar</string>
+
+  <string name="tools_scan_title">Escanear documento</string>
+  <string name="tools_scan_desc">Usa la cámara para escanear cualquier documento y exportarlo como PDF, procesado en tu teléfono.</string>
+  <string name="tools_scan_cta">Crear PDF</string>
+  <string name="tools_scan_doing">Creando PDF</string>
+
+  <string name="tools_workflow_title">Creador de flujos de PDF</string>
+  <string name="tools_workflow_desc">Elige uno o varios PDF y encadena las herramientas en orden: unir, marca de agua, comprimir, dividir y más, todo de una vez.</string>
+  <string name="tools_workflow_cta">Ejecutar flujo</string>
+  <string name="tools_workflow_doing">Ejecutando tus pasos</string>
+
+  <string name="tools_merge_title">Unir PDF</string>
+  <string name="tools_merge_desc">Combina varios PDF en un solo documento. Reordena los archivos antes de unirlos.</string>
+  <string name="tools_merge_cta">Unir PDF</string>
+  <string name="tools_merge_doing">Uniendo</string>
+
+  <string name="tools_alternate_title">Alternar y mezclar PDF</string>
+  <string name="tools_alternate_desc">Intercala las páginas de dos o más PDF, una página de cada uno por turno.</string>
+  <string name="tools_alternate_cta">Mezclar páginas</string>
+  <string name="tools_alternate_doing">Intercalando páginas</string>
+
+  <string name="tools_compress_title">Comprimir PDF</string>
+  <string name="tools_compress_desc">Reduce las fotos y los escaneos de un PDF para que el archivo pese mucho menos. El texto sigue nítido.</string>
+  <string name="tools_compress_cta">Comprimir PDF</string>
+  <string name="tools_compress_doing">Recomprimiendo imágenes</string>
+
+  <string name="tools_split_title">Dividir PDF</string>
+  <string name="tools_split_desc">Separa un PDF en páginas individuales o extrae rangos específicos.</string>
+  <string name="tools_split_cta">Dividir PDF</string>
+  <string name="tools_split_doing">Dividiendo</string>
+
+  <string name="tools_split_text_title">Dividir PDF por texto</string>
+  <string name="tools_split_text_desc">Empieza un archivo nuevo en cada página que contenga una frase que elijas.</string>
+  <string name="tools_split_text_cta">Dividir por texto</string>
+  <string name="tools_split_text_doing">Leyendo cada página</string>
+
+  <string name="tools_split_bookmarks_title">Dividir PDF por marcadores</string>
+  <string name="tools_split_bookmarks_desc">Convierte cada capítulo o sección con marcador en su propio archivo PDF.</string>
+  <string name="tools_split_bookmarks_cta">Dividir por marcadores</string>
+  <string name="tools_split_bookmarks_doing">Leyendo marcadores</string>
+
+  <string name="tools_split_half_title">Dividir PDF por la mitad</string>
+  <string name="tools_split_half_desc">Corta un PDF en dos archivos, o parte cada página por el centro en escaneos de libros.</string>
+  <string name="tools_split_half_cta">Dividir por la mitad</string>
+  <string name="tools_split_half_doing">Cortando páginas</string>
+
+  <string name="tools_split_size_title">Dividir PDF por tamaño</string>
+  <string name="tools_split_size_desc">Divide un PDF grande en partes que pesen menos de un límite de tamaño.</string>
+  <string name="tools_split_size_cta">Dividir por tamaño</string>
+  <string name="tools_split_size_doing">Calculando partes</string>
+
+  <string name="tools_organize_title">Organizar páginas</string>
+  <string name="tools_organize_desc">Gira, borra, reordena o reorganiza las páginas de un PDF fácilmente.</string>
+  <string name="tools_organize_cta">Guardar páginas</string>
+  <string name="tools_organize_doing">Guardando el orden de las páginas</string>
+
+  <string name="tools_rotate_title">Girar PDF</string>
+  <string name="tools_rotate_desc">Gira páginas individuales o todo el PDF: 90°, 180°, 270°.</string>
+  <string name="tools_rotate_cta">Girar PDF</string>
+  <string name="tools_rotate_doing">Girando</string>
+
+  <string name="tools_flip_title">Voltear PDF</string>
+  <string name="tools_flip_desc">Refleja cada página de un PDF en horizontal, en vertical o en ambas direcciones.</string>
+  <string name="tools_flip_cta">Voltear PDF</string>
+  <string name="tools_flip_doing">Reflejando páginas</string>
+
+  <string name="tools_nup_title">Varias páginas por hoja</string>
+  <string name="tools_nup_desc">Coloca 2, 4, 6, 9 o 16 páginas de PDF en una sola hoja para ahorrar papel.</string>
+  <string name="tools_nup_cta">Organizar en hojas</string>
+  <string name="tools_nup_doing">Diseñando hojas</string>
+
+  <string name="tools_crop_title">Recortar y cambiar tamaño</string>
+  <string name="tools_crop_desc">Recorta los márgenes automáticamente o arrastra las esquinas para conservar solo la parte que quieras, o cambia todas las páginas a un tamaño estándar (A4, Letter).</string>
+  <string name="tools_crop_cta">Aplicar</string>
+  <string name="tools_crop_doing">Cambiando el tamaño de las páginas</string>
+
+  <string name="tools_zip_title">PDF a ZIP</string>
+  <string name="tools_zip_desc">Agrupa varios PDF en un único archivo ZIP comprimido.</string>
+  <string name="tools_zip_cta">Crear ZIP</string>
+  <string name="tools_zip_doing">Comprimiendo en ZIP</string>
+
+  <string name="tools_fill_sign_title">Rellenar y firmar</string>
+  <string name="tools_fill_sign_desc">Escribe directamente en un formulario y coloca una imagen de tu firma en cualquier página: un formulario real o un escaneo de uno.</string>
+  <string name="tools_fill_sign_cta">Aplicar</string>
+  <string name="tools_fill_sign_doing">Escribiendo en las páginas</string>
+
+  <string name="tools_watermark_title">Añadir marca de agua</string>
+  <string name="tools_watermark_desc">Estampa texto diagonal como CONFIDENCIAL o BORRADOR en todas las páginas.</string>
+  <string name="tools_watermark_cta">Añadir marca de agua</string>
+  <string name="tools_watermark_doing">Estampando cada página</string>
+
+  <string name="tools_page_numbers_title">Añadir números de página</string>
+  <string name="tools_page_numbers_desc">Numera cada página abajo, a la izquierda, en el centro o a la derecha.</string>
+  <string name="tools_page_numbers_cta">Añadir números de página</string>
+  <string name="tools_page_numbers_doing">Numerando páginas</string>
+
+  <string name="tools_redact_title">Ocultar PDF</string>
+  <string name="tools_redact_desc">Tapa de negro nombres, números o cualquier dato privado de forma permanente, para que no se pueda copiar, buscar ni descubrir.</string>
+  <string name="tools_redact_cta">Ocultar PDF</string>
+  <string name="tools_redact_doing">Tapando de negro</string>
+
+  <string name="tools_ocr_title">Reconocer PDF escaneado (OCR)</string>
+  <string name="tools_ocr_desc">Lee el texto de un PDF escaneado y lo coloca de forma invisible sobre las páginas, para que se pueda buscar, seleccionar y copiar. Se ejecuta en tu teléfono.</string>
+  <string name="tools_ocr_cta">Hacer buscable</string>
+  <string name="tools_ocr_doing">Leyendo cada página</string>
+
+  <string name="tools_unlock_title">Quitar contraseña</string>
+  <string name="tools_unlock_desc">Guarda una copia de un PDF bloqueado que se abre sin su contraseña y sin restricciones.</string>
+  <string name="tools_unlock_cta">Quitar contraseña</string>
+  <string name="tools_unlock_doing">Desbloqueando</string>
+
+  <string name="tools_metadata_title">Editar datos del PDF</string>
+  <string name="tools_metadata_desc">Cambia el título, el autor, el asunto y las palabras clave que muestran otras apps y Drive para un PDF.</string>
+  <string name="tools_metadata_cta">Guardar datos</string>
+  <string name="tools_metadata_doing">Guardando datos</string>
+
+  <string name="tools_password_title">Poner contraseña</string>
+  <string name="tools_password_desc">Bloquea un PDF para que pida una contraseña antes de abrirse.</string>
+  <string name="tools_password_cta">Poner contraseña</string>
+  <string name="tools_password_doing">Cifrando</string>
+
+  <string name="tools_step_resize_pages">Cambiar tamaño de páginas</string>
+  <string name="tools_opt_compress_by">Comprimir por</string>
+  <string name="tools_opt_level">Nivel</string>
+  <string name="tools_opt_fit_size">Ajustar a un tamaño</string>
+  <string name="tools_opt_compression_level">Nivel de compresión</string>
+  <string name="tools_opt_light">Ligera</string>
+  <string name="tools_opt_balanced">Equilibrada</string>
+  <string name="tools_opt_strong">Fuerte</string>
+  <string name="tools_opt_fit_under_mb">Ajustar por debajo de (MB)</string>
+  <string name="tools_opt_watermark_text">Texto de la marca de agua</string>
+  <string name="tools_opt_size">Tamaño</string>
+  <string name="tools_opt_small">Pequeño</string>
+  <string name="tools_opt_medium">Mediano</string>
+  <string name="tools_opt_large">Grande</string>
+  <string name="tools_opt_opacity">Opacidad</string>
+  <string name="tools_opt_position">Posición</string>
+  <string name="tools_opt_left">Izquierda</string>
+  <string name="tools_opt_center">Centro</string>
+  <string name="tools_opt_right">Derecha</string>
+  <string name="tools_opt_format">Formato</string>
+  <string name="tools_opt_page_of_n">Página 1 de N</string>
+  <string name="tools_opt_rotate_by">Girar en el sentido de las agujas del reloj</string>
+  <string name="tools_opt_mirror">Reflejar</string>
+  <string name="tools_opt_horizontal">Horizontal</string>
+  <string name="tools_opt_vertical">Vertical</string>
+  <string name="tools_opt_both">Ambas</string>
+  <string name="tools_opt_pages_per_sheet">Páginas por hoja</string>
+  <string name="tools_opt_mode">Modo</string>
+  <string name="tools_opt_crop_pages">Recortar páginas</string>
+  <string name="tools_opt_page_size">Tamaño de página</string>
+  <string name="tools_opt_reverse_later">Invertir los archivos siguientes (reverso de un escaneo a doble cara)</string>
+  <string name="tools_opt_split_into">Dividir en</string>
+  <string name="tools_opt_every_page">Cada página</string>
+  <string name="tools_opt_custom_ranges">Rangos personalizados</string>
+  <string name="tools_opt_page_ranges">Rangos de páginas: un archivo por rango</string>
+  <string name="tools_opt_phrase">Empezar un archivo nuevo en las páginas que contengan</string>
+  <string name="tools_opt_phrase_hint">p. ej. Factura n.º</string>
+  <string name="tools_opt_how_to_split">Cómo dividir</string>
+  <string name="tools_opt_two_files">Dos archivos</string>
+  <string name="tools_opt_left_right">Izquierda | Derecha</string>
+  <string name="tools_opt_top_bottom">Arriba / Abajo</string>
+  <string name="tools_opt_max_part_mb">Tamaño máximo por parte (MB)</string>
+  <string name="tools_opt_pages_blank_all">Páginas (déjalo en blanco para todas)</string>
+  <string name="tools_opt_pages_hint">p. ej. 1, 3-5</string>
+  <string name="tools_opt_thin_lines">Líneas finas entre páginas</string>
+  <string name="tools_opt_password">Contraseña</string>
+  <string name="tools_opt_password_hint">Escribe una contraseña</string>
+
+  <string name="tools_section_n">Sección %1$d</string>
+  <string name="tools_front_matter">Portada y preliminares</string>
+
+  <string name="tools_mark_highlight">Resaltar</string>
+  <string name="tools_mark_underline">Subrayar</string>
+  <string name="tools_mark_strike">Tachar</string>
+  <string name="tools_mark_stop_drawing">Dejar de dibujar</string>
+  <string name="tools_mark_draw">Dibujar</string>
+  <string name="tools_mark_pen_colour">Color del bolígrafo</string>
+
+  <string name="tools_err_add_step">Añade al menos un paso.</string>
+  <string name="tools_err_step_gone">Un paso de este flujo ya no está disponible. Quítalo e inténtalo de nuevo.</string>
+  <string name="tools_err_open_scanner">Abre el escáner con el botón Escanear.</string>
+  <string name="tools_err_add_text_or_picture">Primero añade texto o una imagen a una página.</string>
+  <string name="tools_err_picture_gone">Una imagen que añadiste en la página %1$d ya no está disponible. Quítala y vuelve a añadirla.</string>
+  <string name="tools_err_redact_area">Arrastra sobre al menos un área para taparla de negro.</string>
+  <string name="tools_err_enter_password">Escribe una contraseña.</string>
+  <string name="tools_err_already_password">Este PDF ya tiene contraseña.</string>
+  <string name="tools_err_pdf_locked">Este PDF está protegido con contraseña. Desbloquéalo primero.</string>
+  <string name="tools_err_pdf_unreadable">No se pudo leer este PDF. Puede que el archivo esté dañado.</string>
+  <string name="tools_err_enter_ranges">Escribe rangos de páginas, p. ej. 1-3, 5</string>
+  <string name="tools_err_range_outside">\"%1$s\" está fuera de las páginas 1–%2$d</string>
+  <string name="tools_err_enter_fit_size">Escribe el tamaño máximo, en MB.</string>
+  <string name="tools_err_enter_phrase">Escribe la frase en la que dividir.</string>
+  <string name="tools_err_phrase_not_found">\"%1$s\" no se encontró en ninguna página. Si es un escaneo, aplica primero OCR a PDF escaneado.</string>
+  <string name="tools_err_no_bookmarks">Este PDF no tiene marcadores para dividirlo.</string>
+  <string name="tools_err_need_two_pages">Se necesitan al menos 2 páginas para dividir por la mitad.</string>
+  <string name="tools_err_enter_size_limit">Escribe un límite de tamaño en MB.</string>
+  <string name="tools_err_per_sheet">Elige 2, 4, 6, 9 o 16 páginas por hoja.</string>
+  <string name="tools_err_crop_choose">Arrastra las esquinas de una página, o toca Recorte automático, para elegir qué conservar.</string>
+  <string name="tools_err_crop_small">El recorte de la página %1$d es demasiado pequeño.</string>
+  <string name="tools_err_enter_watermark">Escribe el texto de la marca de agua.</string>
+  <string name="tools_err_watermark_latin">Las marcas de agua solo pueden usar letras latinas, números y símbolos comunes.</string>
+  <string name="tools_err_keep_one_page">Conserva al menos una página.</string>
+  <string name="tools_err_picture_unreadable">No se pudo leer la imagen de la página %1$d.</string>
+  <string name="tools_err_picture_type">La imagen de la página %1$d no es JPEG ni PNG. Elige otra.</string>
+  <string name="tools_err_read_file">No se pudo leer %1$s</string>
+  <string name="tools_err_ocr_has_text">Este PDF ya tiene texto en todas las páginas. Ábrelo en el visor y mantén pulsada una palabra para seleccionarla y copiarla.</string>
+  <string name="tools_err_ocr_none">No se pudo leer texto en las páginas. Pueden estar en blanco, escritas a mano o ser demasiado borrosas o pequeñas para leerlas.</string>
+</resources>

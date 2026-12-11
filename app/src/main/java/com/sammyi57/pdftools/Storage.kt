@@ -10,6 +10,7 @@ import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.core.content.FileProvider
 import kotlinx.coroutines.Dispatchers
@@ -126,7 +127,24 @@ fun saveBytes(base: String, ext: String, bytes: ByteArray, folder: String? = nul
   val f = freeFile(base, ext, folder?.let(::File) ?: rootFolder())
   f.writeBytes(bytes)
   Store.changed()
+  if (ext == "pdf") Star.made()
   return f.toSaved()
+}
+
+// Asks once for a GitHub star, after the fifth PDF made in the app. Settings links there any time.
+object Star {
+  const val ACCOUNT = "sammyZi"
+  const val REPO = "https://github.com/$ACCOUNT/pdf-tools"
+  private const val AFTER = 5
+  private val file get() = File(appContext.filesDir, "star.txt") // "<PDFs made> <asked 0/1>"
+  var ask by mutableStateOf(false)
+
+  @Synchronized fun made() = try {
+    val (n, asked) = (file.takeIf { it.exists() }?.readText()?.trim()?.split(" ") ?: listOf("0", "0")).map { it.toIntOrNull() ?: 0 }
+    val now = asked == 0 && n + 1 >= AFTER
+    if (now) ask = true
+    file.writeText("${n + 1} ${if (asked == 1 || now) 1 else 0}")
+  } catch (_: Exception) {}
 }
 
 /** saveBytes() for output already written to the cache: moved in under a free name. */
@@ -134,6 +152,7 @@ fun adoptTemp(tmp: File, base: String, ext: String, folder: String? = null): Sav
   val f = freeFile(base, ext, folder?.let(::File) ?: rootFolder())
   if (!tmp.renameTo(f)) { tmp.copyTo(f); tmp.delete() }
   Store.changed()
+  if (ext == "pdf") Star.made()
   return f.toSaved()
 }
 

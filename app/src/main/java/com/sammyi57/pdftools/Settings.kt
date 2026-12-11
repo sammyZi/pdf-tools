@@ -116,6 +116,17 @@ fun SettingsTab() {
         onClick = { openUrl(FEEDBACK_FORM) },
       ) { Icon(I.openInNew, 18.dp, c.faint) }
     }
+
+    GroupLabel("Open source")
+    Group {
+      ListRow("GitHub", first = true, lead = { Lead(I.github) }, subtitle = "github.com/${Star.ACCOUNT}", onClick = { openUrl("https://github.com/${Star.ACCOUNT}") }) {
+        Icon(I.openInNew, 18.dp, c.faint)
+      }
+      ListRow(
+        "Star PDF Tools on GitHub", lead = { Lead(I.starOutline) }, subtitle = "It's free and open source. A star helps other people find it.",
+        onClick = { openUrl(Star.REPO) },
+      ) { Icon(I.openInNew, 18.dp, c.faint) }
+    }
   }
 
   if (terms) FullSheet({ terms = false }) { Consent(onClose = { terms = false }) }

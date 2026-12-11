@@ -275,6 +275,13 @@ private fun MainShell() {
       NavPill(haze)
     }
   }
+  // Shown back on the tabs rather than over a tool, so it never interrupts the job that triggered it.
+  if (Star.ask) AppDialog({ Star.ask = false }, "Enjoying PDF Tools?", "You've made 5 PDFs with it. It's free and open source, and a star on GitHub helps other people find it.") {
+    Column(Modifier.padding(top = 18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+      Btn("Star on GitHub", Modifier.fillMaxWidth(), I.starOutline) { Star.ask = false; openUrl(Star.REPO) }
+      Btn("Not now", Modifier.fillMaxWidth(), kind = BtnKind.Secondary) { Star.ask = false }
+    }
+  }
 }
 
 // A tool left open when the app closed: pick up where you were, or throw it away.

@@ -11,8 +11,6 @@ import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -57,6 +55,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
@@ -200,7 +200,7 @@ fun Scanner(id: String?) {
 
 // ── Capture ─────────────────────────────────────────────────────────────────
 
-private val MODES = listOf("whiteboard", "book", "doc", "id", "card")
+private val MODES = listOf("doc", "whiteboard", "book", "id", "card") // Document first: it's the default and the common case
 private const val STEADY_MS = 1100L // corners must hold still this long before auto-capture fires
 private const val NOT_FOUND_MS = 6000L
 private fun moved(a: List<Float>, b: List<Float>) = a.indices.maxOf { abs(a[it] - b[it]) }
@@ -370,10 +370,17 @@ private fun Capture(
       }
       if (hasFrontLens) Tap(I.cameraFlipOutline, if (selfie) "Switch to back camera" else "Switch to front camera") { selfie = !selfie }
       if (detecting) {
+        // A Material filter chip: tonal Tangerine when auto-capture is on, an outline when it's off.
         val tint by animateColorAsState(if (auto) ScanUi.accent else ScanUi.text, label = "auto")
-        Row(Modifier.tap(scaleTo = 0.92f) { auto = !auto }.padding(horizontal = 10.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-          Icon(if (auto) I.cameraIris else I.gestureTap, 20.dp, tint)
-          Spacer(Modifier.size(4.dp))
+        val fill by animateColorAsState(if (auto) ScanUi.accentSoft else Color.Transparent, label = "autoFill")
+        val edge by animateColorAsState(if (auto) Color.Transparent else ScanUi.dim.copy(alpha = 0.5f), label = "autoEdge")
+        Row(
+          Modifier.padding(start = 4.dp, end = 6.dp).tap(shape = CircleShape, scaleTo = 0.92f, label = if (auto) "Turn off auto-capture" else "Turn on auto-capture") { auto = !auto }
+            .background(fill, CircleShape).border(1.dp, edge, CircleShape).padding(start = 10.dp, end = 14.dp, top = 7.dp, bottom = 7.dp),
+          verticalAlignment = Alignment.CenterVertically,
+        ) {
+          Icon(if (auto) I.cameraIris else I.gestureTap, 18.dp, tint)
+          Spacer(Modifier.size(6.dp))
           T(if (auto) "Auto" else "Manual", Type.med, tint)
         }
       }
@@ -381,10 +388,25 @@ private fun Capture(
 
     // The preview fills all the space, cropping the 3:4 camera frame at its edges like a camera app (the photo keeps
     // the whole frame). The page outline is in fractions of that full frame, so it's mapped through the same crop.
-    Box(Modifier.fillMaxWidth().weight(1f)) {
+    // A rounded viewfinder card inset from the edges, like current camera apps, rather than a hard full-bleed rectangle.
+    Box(Modifier.fillMaxWidth().weight(1f).padding(horizontal = 8.dp).clip(RoundedCornerShape(Radius.card))) {
       Box(Modifier.fillMaxSize().background(ScanUi.panel)) {
         if (granted) {
           AndroidView({ camera.preview }, Modifier.fillMaxSize())
+          // Before a page is found, corner guides show where to put it (a sheet's proportions, centred).
+          if (detecting && corners == null && !busy) Canvas(Modifier.fillMaxSize()) {
+            val w = size.width * 0.78f
+            val h = minOf(w * 1.414f, size.height * 0.8f)
+            val l = (size.width - w) / 2
+            val t = (size.height - h) / 2
+            val arm = 28.dp.toPx()
+            val guide = Color.White.copy(alpha = 0.75f)
+            val st = Stroke(3.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
+            listOf(Offset(l, t) to Offset(1f, 1f), Offset(l + w, t) to Offset(-1f, 1f), Offset(l, t + h) to Offset(1f, -1f), Offset(l + w, t + h) to Offset(-1f, -1f))
+              .forEach { (p, d) ->
+                drawPath(Path().apply { moveTo(p.x, p.y + d.y * arm); lineTo(p.x, p.y); lineTo(p.x + d.x * arm, p.y) }, guide, style = st)
+              }
+          }
           corners?.let { cs ->
             Canvas(Modifier.fillMaxSize()) {
               val fw = max(size.width, size.height * 3 / 4) // the frame as shown, before the crop
@@ -447,24 +469,29 @@ private fun Capture(
     }
 
     if (retake == null) {
+      // Capture modes as pills: the open one is filled Tangerine, like the app's chips.
       Row(
-        Modifier.fillMaxWidth().height(58.dp).horizontalScroll(rememberScrollState()).padding(horizontal = 24.dp),
-        horizontalArrangement = Arrangement.spacedBy(26.dp), verticalAlignment = Alignment.CenterVertically,
+        Modifier.fillMaxWidth().height(62.dp).horizontalScroll(rememberScrollState()).padding(horizontal = 14.dp),
+        horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically,
       ) {
         MODES.forEach { m ->
           val on = m == kind
-          val color by animateColorAsState(if (on) ScanUi.accent else ScanUi.text, label = "mode")
-          Column(Modifier.tap(scaleTo = 0.92f) { kind = m }, horizontalAlignment = Alignment.CenterHorizontally) {
-            T(KIND_LABEL.getValue(m), (if (on) Type.bold else Type.med).copy(fontSize = 15.5.sp), color)
-            val dot by animateFloatAsState(if (on) 1f else 0f, spring(0.5f), label = "dot")
-            Box(Modifier.padding(top = 3.dp).size(5.dp).graphicsLayer { scaleX = dot; scaleY = dot }.background(ScanUi.accent, CircleShape))
-          }
+          val fg by animateColorAsState(if (on) ScanUi.onAccent else ScanUi.text, label = "mode")
+          val bg by animateColorAsState(if (on) ScanUi.accent else Color.Transparent, label = "modeBg")
+          T(
+            KIND_LABEL.getValue(m), (if (on) Type.bold else Type.med).copy(fontSize = 15.sp), fg,
+            Modifier.tap(shape = CircleShape, scaleTo = 0.92f, label = KIND_LABEL.getValue(m)) { kind = m }
+              .background(bg, CircleShape).padding(horizontal = 16.dp, vertical = 8.dp),
+            maxLines = 1,
+          )
         }
       }
     }
 
     Row(Modifier.fillMaxWidth().height(110.dp).padding(bottom = 6.dp), horizontalArrangement = Arrangement.SpaceAround, verticalAlignment = Alignment.CenterVertically) {
-      Tap(I.imageMultipleOutline, "Import from gallery", 28, onClick = importPhotos)
+      Box(Modifier.size(56.dp).background(ScanUi.raised, CircleShape), contentAlignment = Alignment.Center) { // a tonal icon button
+        Tap(I.imageMultipleOutline, "Import from gallery", 24, onClick = importPhotos)
+      }
       val inner by animateColorAsState(if (steady) ScanUi.accent else Color.White, label = "shutter")
       Box(
         Modifier.size(78.dp).tap(enabled = !busy && granted, shape = CircleShape, scaleTo = 0.9f, label = "Capture", onClick = shoot).border(4.dp, Color.White, CircleShape),

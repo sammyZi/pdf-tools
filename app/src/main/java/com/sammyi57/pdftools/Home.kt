@@ -1,6 +1,21 @@
 package com.sammyi57.pdftools
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
+import androidx.compose.animation.animateContentSize
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -10,7 +25,9 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.runtime.key
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -94,12 +111,18 @@ fun Home() {
 
     // Pinned tools first, in the order they were pinned (hold any tool, or use the pin on its screen).
     val pinned = Pins.ids.mapNotNull { toolById(it) }
-    if (!searching && section == -1 && pinned.isNotEmpty()) {
-      Stagger(2) {
-        Column {
-          GroupLabel("Pinned · ${pinned.size}")
-          ToolGrid(pinned, shared = false) { nav.tool(it.id) } // the section below owns the flying art
-        }
+    // The section grows open on the first pin and folds away on the last unpin; the last list stays drawn while it folds.
+    val lastPins = remember { arrayOf(pinned) }
+    if (pinned.isNotEmpty()) lastPins[0] = pinned
+    AnimatedVisibility(
+      !searching && section == -1 && pinned.isNotEmpty(),
+      enter = expandVertically(spring(0.8f, Spring.StiffnessMediumLow)) + fadeIn(tween(220, 80)),
+      exit = shrinkVertically(spring(1f, Spring.StiffnessMedium)) + fadeOut(tween(140)),
+    ) {
+      // Grows and shrinks smoothly as cards are added or removed, so the sections below glide instead of jumping.
+      Column(Modifier.animateContentSize(spring(0.85f, Spring.StiffnessMediumLow))) {
+        GroupLabel("Pinned · ${lastPins[0].size}")
+        PinnedCards(lastPins[0]) { nav.tool(it.id) } // the section below owns the flying art
       }
     }
 
@@ -116,7 +139,10 @@ fun Home() {
     }
 
     if (tools.isEmpty() && found.isEmpty()) {
-      T("No tools or files match \"${q.trim()}\". Try \"merge\", \"split\" or \"compress\".", Type.body, c.sub, Modifier.fillMaxWidth().padding(top = 40.dp, start = 24.dp, end = 24.dp), align = TextAlign.Center)
+      Empty(
+        { Illustration(R.drawable.illo_file_searching, Modifier.fillMaxWidth(0.6f)) },
+        "Nothing matches \"${q.trim()}\"", "No tool or saved file has that name. Try \"merge\", \"split\" or \"compress\".",
+      )
     }
   }
 }
@@ -133,7 +159,7 @@ private fun Hero(files: List<Saved>, onScan: () -> Unit) {
   val shape = RoundedCornerShape(Radius.hero)
   val today = files.count { dayLabel(it.modified).startsWith("Today") }
   val bytes = files.sumOf { it.size }
-  val soft = Brand.cool
+  val soft = c.quiet
   // Short on purpose: the numbers sit in the stats row below, so the sentence only says hello and points at the camera.
   val sentence = buildAnnotatedString {
     withStyle(SpanStyle(color = Color.White)) { append(greeting()) }
@@ -177,12 +203,12 @@ private fun Hero(files: List<Saved>, onScan: () -> Unit) {
         Stat("On phone", fmtSize(bytes).ifEmpty { "0 KB" })
       }
       Row(
-        Modifier.background(Brand.cool, CircleShape).padding(start = 14.dp, end = 10.dp, top = 9.dp, bottom = 9.dp),
+        Modifier.background(c.quiet, CircleShape).padding(start = 14.dp, end = 10.dp, top = 9.dp, bottom = 9.dp),
         verticalAlignment = Alignment.CenterVertically,
       ) {
-        T("Open camera", Type.label, Brand.cherry)
+        T("Open camera", Type.label, c.onQuiet)
         Spacer(Modifier.size(4.dp))
-        Icon(I.arrowRight, 16.dp, Brand.cherry)
+        Icon(I.arrowRight, 16.dp, c.onQuiet)
       }
     }
   }
@@ -190,34 +216,53 @@ private fun Hero(files: List<Saved>, onScan: () -> Unit) {
 
 // Two cards a row, each the height of the taller one, so titles and descriptions line up across the grid.
 @Composable
-private fun ToolGrid(items: List<Tool>, shared: Boolean = true, onOpen: (Tool) -> Unit) {
+private fun ToolGrid(items: List<Tool>, onOpen: (Tool) -> Unit) {
   Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
     items.chunked(2).forEach { pair ->
       Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        pair.forEach { t -> ToolCard(t, Modifier.weight(1f), shared) { onOpen(t) } }
+        pair.forEach { t -> ToolCard(t, Modifier.weight(1f)) { onOpen(t) } }
         if (pair.size == 1) Spacer(Modifier.weight(1f))
       }
     }
   }
 }
 
+// A Material outlined card: outline-variant edge, 16dp inside, the picture and pin sharing the top row so the title
+// and description get the card's full width.
 @Composable
-private fun ToolCard(t: Tool, modifier: Modifier, shared: Boolean, onClick: () -> Unit) {
+private fun ToolCard(t: Tool, modifier: Modifier, onClick: () -> Unit) {
   val shape = RoundedCornerShape(Radius.group)
   val pinned = t.id in Pins.ids
-  Box(
+  val haptics = LocalHapticFeedback.current
+  // Pinned cards keep a warm edge, so the grid shows what's pinned; the change eases rather than snaps.
+  val edge by animateColorAsState(if (pinned) c.accent.copy(alpha = 0.55f) else c.line, tween(260), label = "pinEdge")
+  val pinTint by animateColorAsState(if (pinned) c.accent else c.faint, tween(200), label = "pinTint")
+  // The pin pops on a toggle: squashed small and tilted, then springing back with a little overshoot.
+  val pop = remember { Animatable(1f) }
+  val was = remember { booleanArrayOf(pinned) }
+  LaunchedEffect(pinned) {
+    if (was[0] == pinned) return@LaunchedEffect // not on first show, or when the card comes back into view
+    was[0] = pinned
+    pop.snapTo(0.55f)
+    pop.animateTo(1f, spring(0.32f, Spring.StiffnessMedium))
+  }
+  Column(
     modifier.fillMaxHeight().tap(shape = shape, scaleTo = 0.96f, label = t.title, onClick = onClick)
-      .background(c.surface, shape).border(0.6.dp, c.lineStrong, shape),
+      .background(c.surface, shape).border(1.dp, edge, shape).padding(start = 16.dp, top = 16.dp, end = 6.dp, bottom = 16.dp),
   ) {
-    Column(Modifier.padding(14.dp)) {
-      ArtTile(t.id, 46.dp, if (shared) Modifier.sharedArt(t.id) else Modifier)
-      T(t.title, Type.bold, modifier = Modifier.padding(top = 12.dp), maxLines = 2)
-      T(t.desc, Type.small.copy(fontSize = 12.sp, lineHeight = 17.sp), c.sub, Modifier.padding(top = 4.dp), maxLines = 2)
+    Row {
+      ArtTile(t.id, 48.dp, Modifier.sharedArt(t.id))
+      Spacer(Modifier.weight(1f))
+      // Always there, so pinning is found without a hidden long-press: faint outline off, solid accent on.
+      Box(Modifier.offset(y = (-8).dp).graphicsLayer { scaleX = pop.value; scaleY = pop.value; rotationZ = (1f - pop.value) * -50f }) {
+        IconBtn(if (pinned) I.pin else I.pinOutline, 18.dp, pinTint, if (pinned) "Unpin ${t.title}" else "Pin ${t.title} to the top") {
+          haptics.performHapticFeedback(if (pinned) HapticFeedbackType.ToggleOff else HapticFeedbackType.ToggleOn)
+          Pins.toggle(t.id)
+        }
+      }
     }
-    // Always there, so pinning is found without a hidden long-press: faint outline off, solid Tangerine on.
-    Box(Modifier.align(Alignment.TopEnd).padding(4.dp)) {
-      IconBtn(if (pinned) I.pin else I.pinOutline, 18.dp, if (pinned) c.accent else c.faint, if (pinned) "Unpin ${t.title}" else "Pin ${t.title} to the top") { Pins.toggle(t.id) }
-    }
+    T(t.title, Type.bold, modifier = Modifier.padding(top = 14.dp, end = 10.dp), maxLines = 2)
+    T(t.desc, Type.small.copy(fontSize = 12.sp, lineHeight = 17.sp), c.sub, Modifier.padding(top = 4.dp, end = 10.dp), maxLines = 2)
   }
 }
 
@@ -234,9 +279,9 @@ private fun Stat(label: String, value: String) {
 @Composable
 private fun RecentPanel(recent: List<Saved>, onAll: () -> Unit) {
   val shape = RoundedCornerShape(Radius.card)
-  val ink = Brand.cherry
+  val ink = c.onQuiet
   val dim = ink.copy(alpha = 0.62f)
-  Column(Modifier.padding(top = 12.dp).fillMaxWidth().clip(shape).background(Brand.cool, shape).grain().padding(start = 16.dp, end = 10.dp, top = 12.dp, bottom = 6.dp)) {
+  Column(Modifier.padding(top = 12.dp).fillMaxWidth().clip(shape).background(c.quiet, shape).grain().padding(start = 16.dp, end = 10.dp, top = 12.dp, bottom = 6.dp)) {
     Row(verticalAlignment = Alignment.CenterVertically) {
       T("RECENT", Type.caption, dim, Modifier.weight(1f))
       T("All files", Type.small, dim, Modifier.tap(scaleTo = 0.92f, onClick = onAll).padding(horizontal = 6.dp, vertical = 2.dp))
@@ -251,7 +296,32 @@ private fun RecentPanel(recent: List<Saved>, onAll: () -> Unit) {
           T("${kindOf(f.name).name.uppercase()} · ${fmtSize(f.size)} · ${fmtDate(f.modified)}", Type.small.copy(fontSize = 11.5.sp, lineHeight = 15.sp), dim, maxLines = 1)
         }
         Spacer(Modifier.size(8.dp))
-        RoundBtn(I.shareVariantOutline, ink, Brand.cool, 34.dp, "Share") { share(f.path, f.name) }
+        RoundBtn(I.shareVariantOutline, ink, c.quiet, 34.dp, "Share") { share(f.path, f.name) }
+      }
+    }
+  }
+}
+
+// Pinned tools as compact shortcut cards that wrap onto as many lines as they need, so every pin is on screen.
+// A new pin springs in; hold one to unpin it.
+@Composable
+private fun PinnedCards(items: List<Tool>, onOpen: (Tool) -> Unit) {
+  val haptics = LocalHapticFeedback.current
+  FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    items.forEach { t ->
+      key(t.id) {
+        val shape = RoundedCornerShape(Radius.group)
+        val shown = remember { Animatable(0f) }
+        LaunchedEffect(Unit) { shown.animateTo(1f, spring(0.6f, Spring.StiffnessMediumLow)) }
+        Row(
+          Modifier.graphicsLayer { alpha = shown.value.coerceIn(0f, 1f); scaleX = 0.8f + 0.2f * shown.value; scaleY = scaleX }
+            .tap(shape = shape, scaleTo = 0.95f, label = t.title, onLongClick = { haptics.performHapticFeedback(HapticFeedbackType.LongPress); Pins.toggle(t.id) }) { onOpen(t) }
+            .background(c.accentSoft, shape).padding(start = 8.dp, end = 16.dp, top = 8.dp, bottom = 8.dp),
+          verticalAlignment = Alignment.CenterVertically,
+        ) {
+          ArtTile(t.id, 36.dp, bg = c.surface)
+          T(t.title, Type.bold, c.accentInk, Modifier.padding(start = 10.dp), maxLines = 1)
+        }
       }
     }
   }

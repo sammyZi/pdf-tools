@@ -61,6 +61,7 @@ object I {
   const val cloudUploadOutline = 0xF0B7E
   const val codeTags = 0xF0174
   const val cogOutline = 0xF08BB
+  const val paletteOutline = 0xF0E0C
   const val contentSaveOutline = 0xF0818
   const val crop = 0xF019E
   const val deleteOutline = 0xF09E7
@@ -106,6 +107,8 @@ object I {
   const val menuDown = 0xF035D
   const val messageTextOutline = 0xF036A
   const val openInNew = 0xF03CC
+  const val github = 0xF02A4
+  const val starOutline = 0xF04D2
   const val pin = 0xF0403
   const val heart = 0xF08D0
   const val heartOutline = 0xF18A0

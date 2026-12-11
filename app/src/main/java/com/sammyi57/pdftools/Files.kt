@@ -167,7 +167,7 @@ fun FilesTab() {
             "Files you save outside a folder appear here.", Type.small, c.sub, Modifier.fillMaxWidth().padding(top = 28.dp), align = TextAlign.Center,
           )
           files.isEmpty() && needle.isEmpty() -> Empty(
-            { ToolArt("files", 112.dp) },
+            { Illustration(R.drawable.illo_add_files, Modifier.fillMaxWidth(0.56f)) },
             if (folder != null) "This folder is empty" else "No files yet",
             if (folder != null) "Move files into this folder or generate new PDFs." else "PDFs you merge, split, compress or scan are saved here, so you can share them again later.",
           ) {
@@ -401,7 +401,7 @@ private fun ColumnScope.DriveFiles(query: String, folder: String?, onOpenFolder:
   BackHandler(picked != null) { picked = null } // back leaves selection before it leaves a folder
 
   if (!state.enabled) {
-    Empty({ Icon(I.googleDrive, 56.dp, c.faint) }, "Google Drive sync is off", "Turn it on to keep your PDFs and folders the same on this phone and in your own Google Drive.") {
+    Empty({ Illustration(R.drawable.illo_cloud_sync, Modifier.fillMaxWidth(0.66f)) }, "Google Drive sync is off", "Turn it on to keep your PDFs and folders the same on this phone and in your own Google Drive.") {
       Btn("Turn on in Settings", Modifier.fillMaxWidth(), I.cogOutline) { nav.show(Tab.Settings) }
     }
     return

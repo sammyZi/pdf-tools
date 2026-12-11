@@ -3,6 +3,17 @@ package com.sammyi57.pdftools
 import android.graphics.Paint
 import android.graphics.Typeface
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
+import androidx.compose.runtime.remember
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.lerp
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.VectorGroup
+import androidx.compose.ui.graphics.vector.VectorPath
+import androidx.compose.ui.graphics.vector.rememberVectorPainter
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.vectorResource
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.size
@@ -257,6 +268,44 @@ fun ArtTile(id: String, size: Dp = 44.dp, modifier: Modifier = Modifier, bg: Col
     modifier.size(size).background(bg, RoundedCornerShape(if (size > 50.dp) Radius.card else Radius.tile)),
     contentAlignment = Alignment.Center,
   ) { ToolArt(id, size * 0.8f) }
+}
+
+// Empty-state illustrations: unDraw (undraw.co, free to use without attribution), converted to vector drawables. Their
+// greys are remapped onto ink→paper and their purple onto the accent, so they follow light, dark and wallpaper colours.
+private val UNDRAW_ACCENT = Color(0xFF6C63FF)
+
+private fun recolor(v: ImageVector, ink: Color, paper: Color, accent: Color): ImageVector {
+  fun map(b: Brush?): Brush? {
+    val col = (b as? SolidColor)?.value ?: return b
+    if (col == UNDRAW_ACCENT) return SolidColor(accent)
+    val hi = maxOf(col.red, col.green, col.blue)
+    if (hi - minOf(col.red, col.green, col.blue) > 0.11f) return b // skin and hair tones stay as drawn
+    return SolidColor(lerp(ink, paper, (col.red + col.green + col.blue) / 3f))
+  }
+  fun ImageVector.Builder.copy(g: VectorGroup) {
+    g.forEach { n ->
+      when (n) {
+        is VectorGroup -> {
+          addGroup(n.name, n.rotation, n.pivotX, n.pivotY, n.scaleX, n.scaleY, n.translationX, n.translationY, n.clipPathData)
+          copy(n)
+          clearGroup()
+        }
+        is VectorPath -> addPath(
+          n.pathData, n.pathFillType, n.name, map(n.fill), n.fillAlpha, map(n.stroke), n.strokeAlpha, n.strokeLineWidth,
+          n.strokeLineCap, n.strokeLineJoin, n.strokeLineMiter, n.trimPathStart, n.trimPathEnd, n.trimPathOffset,
+        )
+      }
+    }
+  }
+  return ImageVector.Builder(v.name, v.defaultWidth, v.defaultHeight, v.viewportWidth, v.viewportHeight).apply { copy(v.root) }.build()
+}
+
+@Composable
+fun Illustration(res: Int, modifier: Modifier = Modifier) {
+  val src = ImageVector.vectorResource(res)
+  val p = c
+  val v = remember(src, p) { recolor(src, p.ink, p.page, p.accent) }
+  Image(rememberVectorPainter(v), null, modifier, contentScale = ContentScale.Fit)
 }
 
 enum class DocKind { Pdf, Zip, Doc, Jpg }

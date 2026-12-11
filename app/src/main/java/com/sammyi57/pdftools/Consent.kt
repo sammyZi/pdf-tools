@@ -69,13 +69,16 @@ Camera is used only while you are scanning a document. Photos is used only when 
 5. Reading text from scans
 Making a scanned PDF searchable uses a text recognition model built into the app. The page images and the text read from them never leave the device, and it needs no connection.
 
-6. Children
+6. Update check
+When the app opens, it asks GitHub's public API once whether a newer version has been published. The request carries no account, file or identifier; GitHub sees it like any website visit, under GitHub's own privacy statement. Without a connection the check is simply skipped.
+
+7. Children
 The app is not directed at children under 13, and collects no data from anyone of any age.
 
-7. Changes
+8. Changes
 If this policy changes in a way that matters, the app will show it to you again before you carry on.
 
-8. Contact
+9. Contact
 Questions about this policy: $CONTACT"""
 
 private val TERMS = """1. The app

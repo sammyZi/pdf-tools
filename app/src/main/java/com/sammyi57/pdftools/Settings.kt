@@ -26,7 +26,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
+import java.net.HttpURLConnection
+import java.net.URL
 
 private const val FEEDBACK_FORM = "https://forms.gle/Fc3RHMTXAiA8fT5VA"
 
@@ -58,8 +63,32 @@ fun SettingsTab() {
   Screen {
     LargeTitle("Settings")
 
+    Updates.latest?.let { (tag, url) ->
+      // A newer release on GitHub: a tonal card at the top, the same place the tab's dot points to.
+      val shape = RoundedCornerShape(Radius.group)
+      Row(
+        Modifier.padding(bottom = 6.dp).fillMaxWidth().tap(shape = shape, scaleTo = 0.98f, label = "Download $tag from GitHub") { openUrl(url) }
+          .background(c.accentSoft, shape).padding(16.dp),
+        verticalAlignment = Alignment.CenterVertically,
+      ) {
+        Icon(I.downloadOutline, 24.dp, c.accentInk)
+        Column(Modifier.weight(1f).padding(horizontal = 14.dp)) {
+          T("Update available · $tag", Type.bold, c.accentInk)
+          T("You have $version. Tap to get the new version from GitHub.", Type.small, c.accentInk.copy(alpha = 0.8f))
+        }
+        Icon(I.openInNew, 18.dp, c.accentInk)
+      }
+    }
+
     GroupLabel("Appearance", first = true)
     ThemePicker()
+    if (ThemeState.wallpaperSupported) Group(Modifier.padding(top = 14.dp)) {
+      ListRow(
+        "Wallpaper colours", first = true, lead = { Lead(I.paletteOutline) },
+        subtitle = "Take the app's colours from your wallpaper instead of Tangerine and Black Cherry.",
+        onClick = { ThemeState.useWallpaper(!ThemeState.wallpaper) },
+      ) { Toggle(ThemeState.wallpaper) { ThemeState.useWallpaper(it) } }
+    }
 
     GroupLabel("Storage")
     Group {
@@ -101,12 +130,27 @@ fun SettingsTab() {
 
     GroupLabel("About")
     Group {
-      ListRow("Version", first = true, lead = { Lead(I.informationOutline) }, value = version)
+      ListRow(
+        "Version", first = true, lead = { Lead(I.informationOutline) }, value = version,
+        subtitle = if (Updates.latest != null) "A newer version is on GitHub" else if (Updates.checked) "Latest version" else null,
+        onClick = { openUrl("${Star.REPO}/releases") },
+      )
       ListRow("PDF engine", lead = { Lead(I.codeTags) }, value = "PdfBox")
       ListRow("Privacy Policy & Terms", lead = { Lead(I.shieldCheckOutline) }, chevron = true, onClick = { terms = true })
       ListRow(
         "Send feedback", lead = { Lead(I.messageTextOutline) }, subtitle = "Tell us what to fix or add. Opens a short form.",
         onClick = { openUrl(FEEDBACK_FORM) },
+      ) { Icon(I.openInNew, 18.dp, c.faint) }
+    }
+
+    GroupLabel("Open source")
+    Group {
+      ListRow("GitHub", first = true, lead = { Lead(I.github) }, subtitle = "github.com/${Star.ACCOUNT}", onClick = { openUrl("https://github.com/${Star.ACCOUNT}") }) {
+        Icon(I.openInNew, 18.dp, c.faint)
+      }
+      ListRow(
+        "Star PDF Tools on GitHub", lead = { Lead(I.starOutline) }, subtitle = "It's free and open source. A star helps other people find it.",
+        onClick = { openUrl(Star.REPO) },
       ) { Icon(I.openInNew, 18.dp, c.faint) }
     }
   }
@@ -227,4 +271,43 @@ private fun Mini(p: Palette, modifier: Modifier) {
     Box(Modifier.weight(1f).fillMaxWidth().background(androidx.compose.ui.graphics.Brush.verticalGradient(p.hero), RoundedCornerShape(5.dp)))
     Box(Modifier.height(7.dp).fillMaxWidth(0.8f).align(Alignment.CenterHorizontally).background(p.panel, RoundedCornerShape(4.dp)))
   }
+}
+
+// A newer release on GitHub: checked once per launch with one request to GitHub's public API (no account, nothing
+// about the user sent). `latest` is set only when that release is newer than this build.
+object Updates {
+  var latest by mutableStateOf<Pair<String, String>?>(null) // tag, release page
+    private set
+  var checked by mutableStateOf(false)
+    private set
+
+  suspend fun check() {
+    if (checked) return
+    val found = withContext(Dispatchers.IO) {
+      runCatching {
+        val conn = URL("https://api.github.com/repos/${Star.ACCOUNT}/pdf-tools/releases/latest").openConnection() as HttpURLConnection
+        conn.connectTimeout = 8000
+        conn.readTimeout = 8000
+        conn.setRequestProperty("Accept", "application/vnd.github+json")
+        try { JSONObject(conn.inputStream.bufferedReader().use { it.readText() }) } finally { conn.disconnect() }
+      }.getOrNull()
+    } ?: return // offline or rate-limited: try again next launch
+    val current = runCatching { appContext.packageManager.getPackageInfo(appContext.packageName, 0).versionName }.getOrNull() ?: return
+    val tag = found.optString("tag_name")
+    if (isNewer(tag, current)) latest = tag to found.optString("html_url", "${Star.REPO}/releases")
+    checked = true
+  }
+}
+
+/** "v2.2.0" against "2.1.0": numeric part by part, a missing part counts as 0, a "v" prefix is ignored. */
+fun isNewer(tag: String, current: String): Boolean {
+  fun parts(s: String) = s.trim().trimStart('v', 'V').substringBefore('-').split('.').map { it.toIntOrNull() ?: 0 }
+  val a = parts(tag)
+  val b = parts(current)
+  for (i in 0 until maxOf(a.size, b.size)) {
+    val x = a.getOrElse(i) { 0 }
+    val y = b.getOrElse(i) { 0 }
+    if (x != y) return x > y
+  }
+  return false
 }
